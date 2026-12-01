@@ -61,6 +61,17 @@ COURSES = {
         "xeus_lite": "https://dubois-ctds.github.io/data6-xeus-lite/",
         "otter_version": "6.1.6",
     },
+    "data88c": {
+        "title": "Data C88C",
+        "hub_url": "datahub.berkeley.edu",
+        "materials_repo": "https://github.com/ucb-dsus-adopters/materials-csds",
+        "materials_repo_name": "ucb-dsus-adopters/materials-csds",
+        "solutions_repo": "https://github.com/ucb-dsus-adopters/materials-csds-private",
+        "solutions_repo_name": "ucb-dsus-adopters/materials-csds-private",
+        "interest_form": "https://docs.google.com/forms/d/e/1FAIpQLSfwW-Q_qvF7OAxztiqLS0dTVreW4nAP8iFLcgUyinjPAsZZKQ/viewform",
+        "canvas_template": "https://drive.google.com/file/d/1WXTyPlBnTU4UV2D3EJyRigyfHQOjk-in/view?usp=sharing",
+        "otter_version": None,
+    },
     # Data 9 (Practical Data Science / CS9): public student materials and a private
     # instructor repo; full adoption package still in progress.
     "data9": {

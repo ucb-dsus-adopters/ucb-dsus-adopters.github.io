@@ -2,6 +2,11 @@
 
 A record of notable changes to this adoption site.
 
+## 2026-12
+
+- **Data C88C (Computational Structures in Data Science)** added as a full adoption
+  package: Canvas shell with module, lecture-video, and quiz pages, plus Otter-graded labs.
+
 ## 2026-07
 
 - **Canvas JupyterHub Rewriter** added as its own top-level tab, embedding the

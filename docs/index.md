@@ -35,6 +35,15 @@ provision a hub independently of curriculum adoption.
 
     [:octicons-arrow-right-24: Adopt Data 8](courses/data8/adoption.md)
 
+-   ![Data C88C](assets/data88c_logo.png){ .card-logo } **Data C88C: Computational Structures in Data Science**
+
+    ---
+
+    Programming structures, recursion, OOP, data structures, and SQL in 19 video modules
+    with quizzes and Otter-graded labs. Full adoption package.
+
+    [:octicons-arrow-right-24: Adopt Data C88C](courses/data88c.md)
+
 -   ![Data 100](assets/data100_logo.png){ .card-logo } **Data 100: Principles and Techniques of Data Science**
 
     ---

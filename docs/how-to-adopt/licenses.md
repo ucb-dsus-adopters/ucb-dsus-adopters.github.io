@@ -11,6 +11,8 @@ each content type within a course) carries its own license. Find the specifics h
   licensed differently.
 - **[Data 6](../courses/data6.md#license):** course notes are licensed under
   CC-BY-NC-SA 4.0.
+- **[Data C88C](../courses/data88c.md#license):** student materials are licensed under
+  CC BY-NC 4.0.
 
 Always confirm the license on the course or module page before adapting or redistributing
 materials.
