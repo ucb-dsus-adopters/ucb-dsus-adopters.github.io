@@ -70,6 +70,7 @@ COURSES = {
         "solutions_repo_name": "ucb-dsus-adopters/materials-csds-private",
         "interest_form": "https://docs.google.com/forms/d/e/1FAIpQLSfwW-Q_qvF7OAxztiqLS0dTVreW4nAP8iFLcgUyinjPAsZZKQ/viewform",
         "canvas_template": "https://drive.google.com/file/d/1WXTyPlBnTU4UV2D3EJyRigyfHQOjk-in/view?usp=sharing",
+        "xeus_lite": "https://ucb-dsus-adopters.github.io/materials-csds/",
         "otter_version": None,
     },
     # Data 9 (Practical Data Science / CS9): public student materials and a private

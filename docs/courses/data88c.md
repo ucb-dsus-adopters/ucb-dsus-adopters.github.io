@@ -12,9 +12,9 @@ course is organized as 19 modules of short lecture videos, each with slides, a q
 (for most modules) a Jupyter lab notebook. The full set of materials is available to adopt.
 
 - Optional textbook: [Composing Programs](https://composingprograms.com/3ed/)
-- Public student materials (12 labs): [{{ c.materials_repo_name }}]({{ c.materials_repo }})
-- Browse the labs as a Jupyter Book:
-  [edx-berkeley.github.io/88C-student](https://edx-berkeley.github.io/88C-student/)
+- Labs as a Jupyter Book: [edx-berkeley.github.io/88C-student](https://edx-berkeley.github.io/88C-student/)
+- Browse notebooks in your browser: [{{ c.title }} xeus-lite]({{ c.xeus_lite }})
+- Public student materials: [{{ c.materials_repo_name }}]({{ c.materials_repo }})
 
 !!! tip "Quick start"
 
@@ -74,6 +74,10 @@ opens in JupyterHub.
 ### Instructor grading checklist
 
 {% include 'github-access.md' %}
+
+## Explore the materials in your browser
+
+{% include 'in-browser-notebooks.md' %}
 
 ## License
 
