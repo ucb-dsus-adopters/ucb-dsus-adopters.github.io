@@ -31,8 +31,8 @@ course-specific notes.
 
     ---
 
-    Full adoption package. Programming structures, recursion, OOP, data structures, and
-    SQL, organized as 19 video modules with quizzes and Otter-graded labs.
+    Full adoption package. Programming, data structures, and SQL through video modules
+    and labs.
 
 -   ![Data 100](../assets/data100_logo.png){ .card-logo } **[Data 100: Principles and Techniques of Data Science](data100.md)**
 

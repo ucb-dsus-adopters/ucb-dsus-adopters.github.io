@@ -36,8 +36,9 @@ When you adopt a course you can expect:
    a partner-provisioned hub via [Cloudbank](https://www.cloudbank.org/) or
    [Cal-ICOR](https://www.cal-icor.org/), or alternatives like Colab/Binder). See
    [Infrastructure & Tools](infrastructure.md).
-2. **Get access:** create a GitHub account, complete the course's instructor interest
-   form, fork the student materials, and accept the solutions + grading invitations.
+2. **Get access:** create a [GitHub account](https://github.com/signup), complete the
+   course's instructor interest form, fork the student materials, and accept the
+   solutions + grading invitations.
 3. **Set up Canvas:** download the course's Canvas template, point its links at your
    hub, and import it. See [Canvas Import](canvas-import.md).
 4. **Grade with Otter:** use the web-based Otter Service Standalone (or Gradescope /

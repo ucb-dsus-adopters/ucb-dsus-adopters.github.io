@@ -46,7 +46,7 @@ continuity. The variable values on this page reflect Version 2 (Spring 2026).
 
 ## 2. Get access
 
-Create a GitHub account if needed, then complete the
+Create a [GitHub account](https://github.com/signup) if needed, then complete the
 [Instructor Interest Form]({{ c.interest_form }}) (indicate which version you'll use). Fork
 the student materials at [{{ c.materials_repo_name }}]({{ c.materials_repo }}), and accept
 the invitations to the private solutions repository

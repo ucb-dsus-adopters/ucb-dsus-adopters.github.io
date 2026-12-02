@@ -39,8 +39,8 @@ provision a hub independently of curriculum adoption.
 
     ---
 
-    Programming structures, recursion, OOP, data structures, and SQL in 19 video modules
-    with quizzes and Otter-graded labs. Full adoption package.
+    Programming, data structures, and SQL through video modules and labs. Full adoption
+    package.
 
     [:octicons-arrow-right-24: Adopt Data C88C](courses/data88c.md)
 

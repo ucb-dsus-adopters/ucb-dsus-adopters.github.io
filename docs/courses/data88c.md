@@ -13,6 +13,8 @@ course is organized as 19 modules of short lecture videos, each with slides, a q
 
 - Optional textbook: [Composing Programs](https://composingprograms.com/3ed/)
 - Public student materials (12 labs): [{{ c.materials_repo_name }}]({{ c.materials_repo }})
+- Browse the labs as a Jupyter Book:
+  [edx-berkeley.github.io/88C-student](https://edx-berkeley.github.io/88C-student/)
 
 !!! tip "Quick start"
 
@@ -25,7 +27,7 @@ course is organized as 19 modules of short lecture videos, each with slides, a q
 
 ## 1. Get access
 
-Create a GitHub account if needed, then complete the
+Create a [GitHub account](https://github.com/signup) if needed, then complete the
 [Instructor Interest Form]({{ c.interest_form }}). Fork the student materials at
 [{{ c.materials_repo_name }}]({{ c.materials_repo }}), and accept the invitations to the
 private solutions repository ([{{ c.solutions_repo_name }}]({{ c.solutions_repo }})) and
@@ -47,11 +49,6 @@ template.
 The template includes a home page, one overview page per module, a page for every lecture
 video with its slides and transcript, a quiz for each module, and a link to each lab that
 opens in JupyterHub.
-
-!!! warning "The template includes quiz answer keys"
-
-    The module quizzes are imported as Canvas quizzes with their answers. Do not post the
-    template file publicly.
 
 ### Point labs at your JupyterHub
 

@@ -28,7 +28,7 @@ available to adopt.
 
 ## 1. Get access
 
-Create a GitHub account if needed, then complete the
+Create a [GitHub account](https://github.com/signup) if needed, then complete the
 [Instructor Interest Form]({{ c.interest_form }}) (expect a response within ~24 hours).
 Fork the student materials at [{{ c.materials_repo_name }}]({{ c.materials_repo }}), and
 accept the invitations to the private solutions repository

@@ -43,7 +43,7 @@ platforms such as NRP, Jetstream, Vocareum, and Codespaces may also be supported
 
 ## What you need
 
-- A **GitHub account** (free): [create one here](https://github.com)
+- A **GitHub account** (free): [create one here](https://github.com/signup)
 - A way for students to **run notebooks** (one of the delivery modes above)
 - An **LMS such as Canvas** if you want to use our cartridge (the notebooks also work with
   other LMSs)
