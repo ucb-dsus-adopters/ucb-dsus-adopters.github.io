@@ -93,11 +93,11 @@ Data 8 content is released under **two different licenses**. Check which applies
 you adapt or redistribute:
 
 - **The Data 8 textbook** (*Inferential Thinking*) is licensed
-  [CC-BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/2.0/). You may use it at
+  [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). You may use it at
   [inferentialthinking.com](https://inferentialthinking.com), but you **may not modify or
   redistribute** it without permission from the textbook authors.
 - **Data 8 course materials** (notebooks, exercises, and other materials) are licensed
-  [CC-BY-NC](https://creativecommons.org/licenses/by-nc/2.0/). You are free to **modify and
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You are free to **modify and
   distribute** them.
 - **Private course materials** (exams and answers) are kept private to protect course
   integrity; request access via the [instructor interest form]({{ c.interest_form }}).

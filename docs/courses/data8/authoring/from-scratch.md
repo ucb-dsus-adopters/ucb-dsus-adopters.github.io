@@ -1,4 +1,4 @@
-# Authoring Notebooks: Start to Finish
+# Authoring From Scratch
 
 Here are a series of recordings that lead through how to author Jupyter Notebooks as well as Otter-Graded based notebooks.
 

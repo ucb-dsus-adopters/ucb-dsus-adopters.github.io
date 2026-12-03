@@ -26,14 +26,14 @@ course:
     instructor resources are available now; the standardized
     [adoption workflow](../../how-to-adopt/index.md) will apply once the package is complete.
 
+!!! abstract "Preview the course"
+
+    See every lecture, demo, reading, and lab week by week in the
+    [course calendar](calendar.md), and find the textbook, the Data Science Modules, and
+    the course catalog entry in [Useful Links](useful-links.md).
+
 ## Materials
 
-- **CSCI 9 Textbook:**
-  [ds-modules.github.io/ecc-cs9-textbook](https://ds-modules.github.io/ecc-cs9-textbook/)
-- **Data Science Modules:**
-  [ds-modules.github.io/ecc-textbook](https://ds-modules.github.io/ecc-textbook/ecc-calenviroscreen/)
-- **Course calendar:** every lecture, demo, reading, and lab week by week in the
-  [CSCI 9 calendar](calendar.md)
 - **Public student materials:**
   [{{ c.materials_repo_name }}]({{ c.materials_repo }})
 - **Private instructor repo** (solutions and course-development materials):

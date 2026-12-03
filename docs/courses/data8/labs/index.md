@@ -1,4 +1,4 @@
-# Worksheets and Discussions
+# Labs & Discussions
 
 So far in this guide, we have gone over the [Syllabus and Lectures](../syllabus/index.md), as well as the [Jupyter Notebook Environment](../jupyter/index.md) and the hosting of assignments and projects. This section will cover the other forms of engagement between course staff and the students: **labs and discussions**.
 

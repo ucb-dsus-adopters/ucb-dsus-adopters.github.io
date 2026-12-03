@@ -1,4 +1,5 @@
 ---
+section_button: false
 description: "Standalone Jupyter notebook modules for any course: Cal-ICOR and UC Berkeley Data Science Modules on ethnic studies, AI, calculus, chemistry, and more."
 ---
 <div class="hero--section" markdown>

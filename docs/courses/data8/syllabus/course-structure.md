@@ -1,4 +1,4 @@
-# Course structure
+# Course Structure
 
 The following is a general description of the course structure for Data 8.
 It covers how to build your course syllabus and is a reflection of the content that is covered in the Data 8

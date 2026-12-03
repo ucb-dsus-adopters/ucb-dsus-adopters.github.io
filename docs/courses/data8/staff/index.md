@@ -1,4 +1,4 @@
-# Data 8 Course Staff Structure
+# Course Staff
 
 ## Motivation
 

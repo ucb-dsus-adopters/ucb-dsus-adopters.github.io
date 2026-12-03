@@ -1,12 +1,19 @@
+<div class="hero--section" markdown>
+
 # Canvas Import
+
+Stand up your course in Canvas.
+
+</div>
 
 Each course ships a **Canvas common-cartridge template** with the week-by-week structure,
 assignment links, embedded reading quizzes, and gradebook already set up. Importing it is
 the fastest way to stand up the course.
 
 The steps below are the standardized flow. For the **exact Canvas template download and
-materials repo to fork**, open your course page ([Data 8](../courses/data8/adoption.md) or
-[Data 6](../courses/data6/index.md)), where these same steps render with your course's values.
+materials repo to fork**, open your course page ([Data 6](../courses/data6/index.md),
+[Data 8](../courses/data8/adoption.md), or [Data C88C](../courses/data88c/index.md)), where
+these same steps render with your course's values.
 
 ## 1. Download the Canvas template
 

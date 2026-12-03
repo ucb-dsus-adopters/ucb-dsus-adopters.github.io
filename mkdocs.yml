@@ -34,7 +34,6 @@ theme:
   features:
     - navigation.tabs
     - navigation.top
-    - navigation.footer
     - content.code.copy
     - content.tabs.link
     - search.suggest
@@ -130,7 +129,7 @@ nav:
               - Otter Service Standalone: courses/data8/grading/otter-service-standalone.md
               - GradeScope: courses/data8/grading/gradescope.md
               - Grading Locally: courses/data8/grading/local.md
-          - Jupyter Notebook Assignments:
+          - Notebook Assignments:
               - Overview: courses/data8/jupyter/index.md
               - Assignments: courses/data8/jupyter/assignments.md
               - Distributing Notebooks: courses/data8/jupyter/distribution.md
@@ -149,6 +148,8 @@ nav:
       - ECC CSCI 9:
           - Overview: courses/csci9/index.md
           - Calendar: courses/csci9/calendar.md
+          - Useful Links: courses/csci9/useful-links.md
+      - Compare Courses: courses/compare.md
   - Modules:
       - Overview: modules/index.md
       - Cal-ICOR: modules/cal-icor.md

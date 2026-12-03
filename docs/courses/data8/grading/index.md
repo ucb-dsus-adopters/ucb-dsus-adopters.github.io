@@ -1,4 +1,4 @@
-# Grading Otterized Notebooks
+# Grading
 
 There are three ways to grade otterized notebooks. Each page details and provides references:
 

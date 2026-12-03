@@ -1,4 +1,4 @@
-# Minor Changes to existing Otterized Notebooks
+# Minor Changes
 
 Many of the users of Data 8 want to make minor changes to existing notebooks. These changes might include minor changes to problems, changes to numbers used to calculate answers, and possibly even adding questions and datasets.
 

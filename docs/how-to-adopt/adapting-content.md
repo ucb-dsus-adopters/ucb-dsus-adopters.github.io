@@ -1,4 +1,10 @@
+<div class="hero--section" markdown>
+
 # Adapting Content
+
+Customize materials for your students.
+
+</div>
 
 A major benefit of adopting is that you can **customize the materials for your
 institution**, within the bounds of each course's license.

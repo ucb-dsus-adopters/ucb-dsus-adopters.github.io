@@ -5,7 +5,10 @@ description: "Data science courses to adopt: UC Berkeley Data 6, Data 8, Data C8
 
 # Courses
 
-Browse courses available for adoption and follow each course's page for repositories, hub, and license details.
+Proven data science courses for your institution. The curriculum and hubs are entirely
+free to adopt.
+
+[:material-table-large: Compare courses](compare.md){ .md-button .hero-action }
 
 </div>
 

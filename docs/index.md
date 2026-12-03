@@ -13,8 +13,10 @@ hide:
 
 Instructors, course coordinators, and institutions, especially community colleges, who
 want proven, NSF-funded data science courses and modules they can stand up in a couple of
-hours and adapt to their students. If you only need computing infrastructure (a JupyterHub),
-see [Infrastructure & Tools](how-to-adopt/infrastructure.md) - Cal-ICOR and Cloudbank can
+hours and adapt to their students. The curriculum and hubs are entirely free to adopt.
+
+If you only need computing infrastructure (a JupyterHub), see
+[Infrastructure & Tools](how-to-adopt/infrastructure.md) - Cal-ICOR and Cloudbank can
 provision a hub independently of curriculum adoption.
 
 ## UC Berkeley Courses

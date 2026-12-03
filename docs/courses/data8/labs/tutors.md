@@ -1,4 +1,4 @@
-# Tutor Sessions and Office Hours
+# Tutors & Office Hours
 
 *The following text is adopted from the "UC Berkeley Data 8 Tutor Handbook" written by Jiayi Huang.*
 

@@ -1,11 +1,18 @@
+<div class="hero--section" markdown>
+
 # Otter Autograding
+
+Grade notebook assignments with Otter.
+
+</div>
 
 Assignments are [Otter](https://otter-grader.readthedocs.io/)-graded Jupyter notebooks.
 You have four ways to grade them; **Otter Service** (in your browser or as the hosted
 Standalone service) needs no local installation.
 
 For the exact private solutions repository and any pinned otter-grader version, see your
-course page, [Data 8](../courses/data8/adoption.md) or [Data 6](../courses/data6/index.md).
+course page: [Data 6](../courses/data6/index.md), [Data 8](../courses/data8/adoption.md), or
+[Data C88C](../courses/data88c/index.md).
 
 ## Option 1: Otter Service In-Browser
 

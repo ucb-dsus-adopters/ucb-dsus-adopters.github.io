@@ -1,11 +1,16 @@
-# The Data 8 Textbook
+# Textbook
 
 The Data 8 course supplements every lecture with a corresponding few chapters in its textbook, [Inferential Thinking](https://inferentialthinking.com). Written by [Ani Adhikari](https://statistics.berkeley.edu/people/ani-adhikari) and [John Denero](http://denero.org/), every new semester of Data 8 utilizes its interactive capabilities to help cement topics of the class for all students.
 
-!!! warning
+!!! warning "License: CC BY-NC-ND 4.0"
 
-    The textbook is provided under a CC-BY-ND-NC clause - see
-    [Types of content in Data 8](pedagogy.md#types-of-content-in-data-8) for more information.
+    The textbook is licensed
+    [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (see its
+    [license file](https://github.com/data-8/textbook/blob/main/LICENSE.md)). You may use it
+    at [inferentialthinking.com](https://inferentialthinking.com) and link to it from your
+    course, but you **may not modify or redistribute** it without permission from the
+    authors. Data 8's notebooks and other course materials are licensed separately, under
+    CC BY-NC 4.0, and can be adapted; see [License](adoption.md#license).
 
 ## The Book's Software
 

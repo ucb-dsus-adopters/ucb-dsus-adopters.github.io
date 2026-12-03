@@ -1,4 +1,4 @@
-# Data 8 Notebooks in Various Forms
+# Notebook Platforms
 
 The following are the notebooks used in Data 8 but created for different platforms in the case you are not using a JupyterHub instance. The first line contains a normal set of notebooks with all the data files in the distribution. The second set, marked "-no-footprint", is the exact same notebooks but the data files used in the notebooks are loaded via a URL instead of being stored with the notebooks themselves.
 

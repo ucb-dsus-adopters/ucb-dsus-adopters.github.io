@@ -1,4 +1,10 @@
+<div class="hero--section" markdown>
+
 # Infrastructure & Tools
+
+Choose how students run notebooks.
+
+</div>
 
 Decide **how your students will run notebooks**. The materials on this site are
 platform-independent Jupyter notebooks, so several options work.

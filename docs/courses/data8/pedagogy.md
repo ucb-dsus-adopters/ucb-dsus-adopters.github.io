@@ -1,4 +1,4 @@
-# The Data 8 Pedagogy Guide
+# Pedagogy Guide
 
 Data 8 is a "The Foundations of Data Science" course taught to first-year students at UC Berkeley. It combines principles and skills from statistics and computer science, such as inference, modeling, hypothesis testing, visualization, and others. It provides a foundation in the many disciplines encompassed by "data science", and gives students a practical introduction to the field.
 
@@ -15,8 +15,8 @@ All of the tools that Data 8 uses are available for the community to use (either
 
 There are many kinds of content associated with Data 8, released under two different licenses. Here is a quick breakdown:
 
-- [**The Data 8 textbook**](textbook.md) is the textbook used by Data 8, with material that complements each topic in the class. It is licensed [CC-BY-ND-NC](https://creativecommons.org/licenses/by-nc-nd/2.0/), you are welcome to use the textbook at [inferentialthinking.com](https://inferentialthinking.com), but you may not modify or distribute it yourself without permission from the textbook authors.
-- **Data 8 course materials** include notebooks, exercises, and other course materials, licensed [CC-BY-NC](https://creativecommons.org/licenses/by-nc/2.0/). You are free to modify and distribute as you wish. We offer two adoption tracks:
+- [**The Data 8 textbook**](textbook.md) is the textbook used by Data 8, with material that complements each topic in the class. It is licensed [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), you are welcome to use the textbook at [inferentialthinking.com](https://inferentialthinking.com), but you may not modify or distribute it yourself without permission from the textbook authors.
+- **Data 8 course materials** include notebooks, exercises, and other course materials, licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You are free to modify and distribute as you wish. We offer two adoption tracks:
     - [**Version 1: materials-fds**](https://github.com/data-8/materials-fds) — the original adoption package (Spring 2022 basis)
     - [**Version 2: materials-fds-v2**](https://github.com/data-8/materials-fds-v2) — updated materials with tutoring worksheets, updated assignment datasets, multiple linear regression, and an improved Canvas shell. See the [Data 8 adoption guide](adoption.md) for step-by-step setup.
 - **Private course materials**, including exams and answers. These are kept private in order to protect the integrity of the Data 8 courses at Berkeley and being run elsewhere. If you'd like access to these materials, please [fill out this Google form](https://forms.gle/iKLcryjZXit5913k7).

@@ -1,4 +1,4 @@
-# Creating Data 8 Assignments
+# Creating Assignments
 
 Screen recordings with examples and more details on the process of creating and editing notebooks is found in the [Authoring Notebooks](../authoring/index.md) section.
 

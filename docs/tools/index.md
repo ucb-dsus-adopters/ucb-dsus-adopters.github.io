@@ -1,4 +1,5 @@
 ---
+section_button: false
 description: "Free browser-based tools for data science instructors: rewrite Canvas course links for your JupyterHub and autograde Otter notebooks. No uploads or accounts."
 ---
 <div class="hero--section" markdown>

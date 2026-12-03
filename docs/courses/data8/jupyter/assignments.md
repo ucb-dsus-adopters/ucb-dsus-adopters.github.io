@@ -1,4 +1,4 @@
-# Assignments in Data 8
+# Assignments
 
 The assignments in Data 8 consist of **Labs**, **Homeworks**, and **Group Projects**. Labs are mostly used as a guide through the class material, whereas homeworks and projects are also used for course grading. All of the assignments use a package called [Otter-Grader](https://otter-grader.readthedocs.io/) for auto-grading. This can be used in two primary ways:
 
