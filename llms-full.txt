@@ -1,0 +1,3035 @@
+# UC Berkeley Data Science Curriculum Adoption
+
+> Courses, modules, and computing infrastructure for data science adoption. Developed by UC Berkeley and partner institutions, with standardized setup, Canvas import, hub provisioning, and Otter autograding.
+
+
+---
+
+Page: Home
+Source: https://ucb-dsus-adopters.github.io/
+
+## Who this is for
+
+Instructors, course coordinators, and institutions, especially community colleges, who
+want proven, NSF-funded data science courses and modules they can stand up in a couple of
+hours and adapt to their students. If you only need computing infrastructure (a JupyterHub),
+see [Infrastructure & Tools](how-to-adopt/infrastructure.md) - Cal-ICOR and Cloudbank can
+provision a hub independently of curriculum adoption.
+
+## UC Berkeley Courses
+
+<div class="grid cards cards-2x2" markdown>
+
+-   ![Data 6](assets/data6_logo.png){ .card-logo } **Data 6: Computational Thinking with Data Science and Society**
+
+    ---
+
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Interdisciplinary introduction with course notes and grading infrastructure.
+
+    [:octicons-arrow-right-24: Adopt Data 6](courses/data6.md)
+
+-   ![Data 8](assets/data8logo.png){ .card-logo } **Data 8: Foundations of Data Science**
+
+    ---
+
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Inference, computing, and statistics for first-year students. Available in two
+    versions.
+
+    [:octicons-arrow-right-24: Adopt Data 8](courses/data8/adoption.md)
+
+-   ![Data C88C](assets/data88c_logo.png){ .card-logo } **Data C88C: Computational Structures in Data Science**
+
+    ---
+
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Programming, data structures, and SQL through video modules and labs.
+
+    [:octicons-arrow-right-24: Adopt Data C88C](courses/data88c.md)
+
+-   ![Data 100](assets/data100_logo.png){ .card-logo } **Data 100: Principles and Techniques of Data Science**
+
+    ---
+
+    <span class="card-tag card-tag--progress">In progress</span>
+
+    The data science lifecycle, modeling, and machine learning, building on Data 8. Course
+    resources are available now while adoption materials are developed.
+
+    [:octicons-arrow-right-24: Data 100 resources](courses/data100.md)
+
+</div>
+
+## Modules
+
+Standalone Jupyter notebooks you can drop into an existing course - no full course adoption
+required.
+
+<div class="grid cards cards-2x2" markdown>
+
+-   ![Cal-ICOR](assets/cal-icor-mark.png#only-light){ .card-logo }![Cal-ICOR](assets/cal-icor-mark-dark.png#only-dark){ .card-logo } **Cal-ICOR Modules**
+
+    ---
+
+    Computational notebooks for courses across California higher education. Contribute or
+    adopt notebooks.
+
+    [:octicons-arrow-right-24: Cal-ICOR](modules/cal-icor.md)
+
+-   ![DSUS](assets/dsus_modules.png){ .card-logo } **Data Science Modules**
+
+    ---
+
+    Multidisciplinary Jupyter notebooks from UC Berkeley DSUS - ethnic studies, AI,
+    calculus, chemistry, and more.
+
+    [:octicons-arrow-right-24: Data Science Modules](modules/ds-modules.md)
+
+</div>
+
+## Partner Courses
+
+Courses developed outside UC Berkeley that share the same open-source infrastructure and
+adoption workflow.
+
+<div class="grid cards cards-2x2" markdown>
+
+-   ![El Camino College](assets/ecc.png){ .card-logo } **El Camino College CSCI 9: Practical Data Science**
+
+    ---
+
+    <span class="card-tag card-tag--partner">Partner course</span> <span class="card-tag card-tag--progress">In progress</span>
+
+    A collaboration with UC Berkeley Data Science Modules. Course resources are available
+    now.
+
+    [:octicons-arrow-right-24: CSCI 9 resources](courses/csci9.md)
+
+</div>
+
+---
+
+Page: About
+Source: https://ucb-dsus-adopters.github.io/about/
+
+<div class="hero--section" markdown>
+
+# About
+
+The central home for adopting data science curriculum and computing infrastructure.
+
+</div>
+
+This site brings courses, modules, and infrastructure developed by UC Berkeley and partner
+institutions (notebooks, solutions, slides, worksheets, Canvas templates, and autograding)
+to instructors and institutions everywhere.
+
+## Why adopt
+
+- **Complete course and module packages:** notebooks, slides, and assignments ready to use.
+- **Proven pedagogy:** refined over many semesters at UC Berkeley and partner institutions
+  including El Camino College.
+- **Full support:** access to grading infrastructure, Canvas templates, and our team.
+- **Computing infrastructure:** hub provisioning through Cal-ICOR (California) and
+  Cloudbank (nationwide), even without adopting curriculum.
+- **Open and adaptable:** modify the materials to fit your institution (within each
+  course's or module's license).
+- **NSF-funded:** supported by the National Science Foundation and partners such as
+  [Cloudbank](https://www.cloudbank.org/) and the California Learning Lab.
+
+## Acknowledgments
+
+This work is supported by the U.S. National Science Foundation and partners including
+Cloudbank and the California Learning Lab. Many faculty, instructors, and teaching
+assistants at UC Berkeley and partner institutions have contributed to these courses and
+modules across the years.
+
+## Contact
+
+Questions about adopting? Email [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu).
+
+---
+
+Page: Overview
+Source: https://ucb-dsus-adopters.github.io/how-to-adopt/
+
+<div class="hero--section" markdown>
+
+# How to Adopt
+
+The standardized workflow for bringing data science curriculum and infrastructure to your institution.
+
+</div>
+
+Every course on this site follows the **same adoption workflow**. Modules have a lighter
+process (download notebooks and go). This guide is the standardized, single source of
+truth for the course workflow; each [course page](../courses/index.md) then composes these
+steps with its own repositories, hub, license, and any course-specific notes. For modules,
+see the [Modules](../modules/index.md) section.
+
+Most instructors are up and running in **a couple of hours** once they have GitHub access
+and import the Canvas template. If a JupyterHub is being provisioned for you (for example
+through [Cloudbank](https://www.cloudbank.org/) or
+[Cal-ICOR](https://www.cal-icor.org/)), that step can take longer depending on
+scheduling. We will tell you what to expect when you get in touch.
+
+## What you'll get
+
+When you adopt a course you can expect:
+
+- The Jupyter notebooks for labs, homeworks, and projects
+- The solutions to all the notebooks (private)
+- Lecture slides and, where available, videos
+- Worksheets (and solutions) used in discussion/lab sessions
+- A Canvas template customized to use JupyterHub for your institution
+- Access to a JupyterHub instance configured to your campus single sign-on
+- Access to a grading service that grades student notebooks and returns a CSV of grades
+
+## The workflow at a glance
+
+1. **Choose a delivery mode:** pick how students will run notebooks (campus JupyterHub,
+   a partner-provisioned hub via [Cloudbank](https://www.cloudbank.org/) or
+   [Cal-ICOR](https://www.cal-icor.org/), or alternatives like Colab/Binder). See
+   [Infrastructure & Tools](infrastructure.md).
+2. **Get access:** create a [GitHub account](https://github.com/signup), complete the
+   course's instructor interest form, fork the student materials, and accept the
+   solutions + grading invitations.
+3. **Set up Canvas:** download the course's Canvas template, point its links at your
+   hub, and import it. See [Canvas Import](canvas-import.md).
+4. **Grade with Otter:** use the web-based Otter Service Standalone (or Gradescope /
+   local). See [Otter Autograding](autograding.md).
+5. **Adapt content:** customize within the bounds of each course's license. See
+   [Adapting Content](adapting-content.md) and [Understanding Licenses](licenses.md).
+6. **Get support:** see [Support](support.md) when you need help.
+
+!!! tip "Start with your course or module page"
+
+    The steps below are for full course adoption. For the exact repository URLs, Canvas
+    template, license, and grader settings, open your course page:
+    [Data 6](../courses/data6.md) · [Data 8](../courses/data8/adoption.md) ·
+    [Data C88C](../courses/data88c.md) · [Data 100](../courses/data100.md) · [ECC CSCI 9](../courses/csci9.md).
+    For modules, see [Cal-ICOR](../modules/cal-icor.md) ·
+    [Data Science Modules](../modules/ds-modules.md).
+
+---
+
+Page: Infrastructure & Tools
+Source: https://ucb-dsus-adopters.github.io/how-to-adopt/infrastructure/
+
+# Infrastructure & Tools
+
+Decide **how your students will run notebooks**. The materials on this site are
+platform-independent Jupyter notebooks, so several options work.
+
+!!! tip "Need a hub without adopting curriculum?"
+
+    Cal-ICOR and Cloudbank can provision computing infrastructure independently - you
+    don't need to adopt a course or module to get a JupyterHub. For Cal-ICOR, email
+    [calicor@berkeley.edu](mailto:calicor@berkeley.edu) or fill out the
+    [interest form](https://forms.gle/fH5HSAqzDyGpKVXs6). For Cloudbank, email
+    [Sean Morris](mailto:sean.smorris@berkeley.edu).
+
+## Notebook delivery options
+
+### Campus JupyterHub
+
+If your institution already runs a JupyterHub, students sign in with campus single sign-on
+and notebooks open directly. You'll use the
+[Canvas JupyterHub rewriter](canvas-import.md#2-point-assignments-at-your-jupyterhub) to
+point assignment links at your hub.
+
+### Cal-ICOR
+
+[Cal-ICOR](https://www.cal-icor.org/) (California Interactive Computing Open Resource) provides cloud-hosted computing infrastructure for California public colleges
+and universities. If your institution is in California and doesn't already run its own hub,
+Cal-ICOR can provision one configured to your campus sign-on. Provisioning is scheduled, so
+start early. Email [calicor@berkeley.edu](mailto:calicor@berkeley.edu) or fill out the
+[interest form](https://forms.gle/fH5HSAqzDyGpKVXs6).
+
+### Cloudbank
+
+[Cloudbank](https://www.cloudbank.org/) is an NSF-funded program that provisions cloud
+computing infrastructure, including JupyterHubs, for institutions nationwide. If your
+institution is outside California or needs broader cloud resources, Cloudbank is a good
+fit. Provisioning is scheduled, so start early.
+
+### Other options
+
+For piloting or smaller deployments, the notebooks also run on Google Colab or Binder.
+These are good temporary options while a hub is being prepared. Longer term, other
+platforms such as NRP, Jetstream, Vocareum, and Codespaces may also be supported.
+
+## What you need
+
+- A **GitHub account** (free): [create one here](https://github.com/signup)
+- A way for students to **run notebooks** (one of the delivery modes above)
+- An **LMS such as Canvas** if you want to use our cartridge (the notebooks also work with
+  other LMSs)
+- A commitment **not to distribute solutions** publicly
+
+## Privacy and accessibility documentation
+
+Your institution may need documentation related to privacy (HECVAT) and accessibility
+(VPAT). The student information required is minimal (an email address). Accessibility is an
+ongoing effort across UC Berkeley and the Jupyter community; ask us for the current HECVAT
+and accessibility statements when you adopt.
+
+## A deeper technical reference
+
+For a thorough overview of the infrastructure needed to run a data science course, see
+[The Data Science Educator's Guide to Technical Infrastructure](https://ucbds-infra.github.io/ds-course-infra-guide/intro.html).
+
+---
+
+Page: Canvas Import
+Source: https://ucb-dsus-adopters.github.io/how-to-adopt/canvas-import/
+
+# Canvas Import
+
+Each course ships a **Canvas common-cartridge template** with the week-by-week structure,
+assignment links, embedded reading quizzes, and gradebook already set up. Importing it is
+the fastest way to stand up the course.
+
+The steps below are the standardized flow. For the **exact Canvas template download and
+materials repo to fork**, open your course page ([Data 8](../courses/data8/adoption.md) or
+[Data 6](../courses/data6.md)), where these same steps render with your course's values.
+
+## 1. Download the Canvas template
+
+Download the common-cartridge (`.imscc`) template linked from your course page.
+
+## 2. Point assignments at your JupyterHub
+
+By default the template links assignments to `datahub.berkeley.edu`. If your institution
+uses a different JupyterHub, run the template through the
+[Canvas JupyterHub rewriter](../tools/canvas-rewriter.md) to
+rewrite the hub URL and your **forked** materials repository **before** importing. Fork
+the student materials repo on your course page first, then enter that fork URL in the
+rewriter.
+
+## 3. Import into Canvas
+
+Import the cartridge into a **new** Canvas course, then copy that course term-to-term
+rather than re-importing (re-importing can duplicate items). After importing, click an
+assignment and confirm the link points at your JupyterHub.
+
+## 4. The student workflow
+
+Once Canvas is set up, this is how students interact with assignments:
+
+<!-- Shared block: how students interact with assignments. Identical across courses. -->
+Here is how students will interact with assignments:
+
+1. **Access:** Students log into Canvas and click on an assignment link
+2. **Open notebook:** The notebook opens in JupyterHub (in a new tab)
+3. **Work:** Students complete the notebook, checking answers as they go
+4. **Export:** Students use the "export" cell at the bottom to download their completed notebook
+5. **Submit:** Students upload the downloaded file to Canvas
+
+!!! tip "Other LMS platforms"
+
+    Not using Canvas? The core notebooks are platform-independent and can be linked from
+    any LMS. Only the cartridge import is Canvas-specific.
+
+---
+
+Page: Otter Autograding
+Source: https://ucb-dsus-adopters.github.io/how-to-adopt/autograding/
+
+# Otter Autograding
+
+Assignments are [Otter](https://otter-grader.readthedocs.io/)-graded Jupyter notebooks.
+You have four ways to grade them; **Otter Service** (in your browser or as the hosted
+Standalone service) needs no local installation.
+
+For the exact private solutions repository and any pinned otter-grader version, see your
+course page, [Data 8](../courses/data8/adoption.md) or [Data 6](../courses/data6.md).
+
+## Option 1: Otter Service In-Browser
+
+[Otter Service In-Browser](../tools/otter-grader.md) is the in-browser version of the
+Standalone service below: upload the assignment's `autograder.zip` plus the student
+notebooks (or a Canvas submissions zip), add a batch per assignment, and download a grades
+CSV per batch. No login, no server, and nothing leaves your computer.
+
+## Option 2: Otter Service Standalone
+
+A web-based grader at [grader.datahub.berkeley.edu](https://grader.datahub.berkeley.edu/),
+with no local installation. You authorize once with your GitHub username, upload the student
+submissions plus the assignment's `autograder.zip` (from your course's private solutions
+repo), and download a CSV of grades. The full, course-specific steps render on each course
+page.
+
+## Option 3: Gradescope
+
+!!! important "Paid service"
+
+    Gradescope is a **paid** service that ties assignments back to Canvas; your institution
+    needs a Gradescope license.
+
+Create the assignment in Canvas and Gradescope, attach the assignment's `autograder.zip`
+as the programming autograder, and grades push back to the LMS. See Gradescope's docs on
+[Canvas integration](https://help.gradescope.com/article/y10z941fqs-instructor-canvas) and
+[programming assignments](https://help.gradescope.com/article/ujutnle52h-instructor-assignment-programming).
+
+## Option 4: Grade locally
+
+Full control, but requires local setup. Install
+[otter-grader](https://otter-grader.readthedocs.io/en/latest/index.html#installation) and
+[Docker](https://otter-grader.readthedocs.io/en/latest/index.html#docker), then use
+`otter grade`.
+
+!!! warning "Match the pinned version"
+
+    Some courses pin a specific otter-grader version (for example, **Data 6 requires
+    6.1.6**). Install exactly the version listed on your course page, or grades may differ.
+
+---
+
+Page: Adapting Content
+Source: https://ucb-dsus-adopters.github.io/how-to-adopt/adapting-content/
+
+# Adapting Content
+
+A major benefit of adopting is that you can **customize the materials for your
+institution**, within the bounds of each course's license.
+
+## Fork, then customize
+
+When you fork a course's public student-materials repository, you get your own copy you can
+change freely while still pulling updates from the original:
+
+- Adjust datasets, examples, or context to fit your students
+- Add or remove assignments to match your term length
+- Keep your changes separate from the upstream materials
+
+## Stay inside the license
+
+What you may modify or redistribute depends on the license attached to each piece of
+content. Read [Understanding Licenses](licenses.md) first, then check the license stated on
+your course page:
+
+- Content **without** an `ND` clause can be modified and redistributed (often with
+  attribution and a non-commercial restriction).
+- Content **with** an `ND` (NoDerivatives) clause, such as some textbooks, can be used
+  as-is but **not** modified or redistributed.
+
+!!! tip "Test before you assign"
+
+    Run any adapted notebook through the autograder yourself before assigning it. Changing
+    a question can change the expected output the autograder checks against.
+
+---
+
+Page: Understanding Licenses
+Source: https://ucb-dsus-adopters.github.io/how-to-adopt/licenses/
+
+# Understanding Licenses
+
+<!-- Shared block: GENERIC guidance on reading licenses. Contains no course-specific
+     license text, each course states its own license on its own page. -->
+Adoptable course content is released under Creative Commons licenses, but **the exact
+license differs by course and even by content type within a course** (for example, a
+textbook may be licensed more restrictively than the course notebooks). Always check the
+license stated on each course's page before you adapt or redistribute its materials.
+
+When you read a Creative Commons license, the letter codes tell you what you may do:
+
+- **BY** (Attribution): credit the original authors.
+- **NC** (NonCommercial): no commercial use.
+- **ND** (NoDerivatives): you may share it, but **not** modify or redistribute changes.
+- **SA** (ShareAlike): if you adapt it, release your version under the same license.
+
+A practical consequence: content marked **ND** can be used as-is but not modified, while
+content without ND can be customized for your institution. Per-course license details and
+links are on each course page.
+
+## Where each course states its license
+
+Licensing is **not** standardized across this site. Each course and module (and sometimes
+each content type within a course) carries its own license. Find the specifics here:
+
+- **[Data 8](../courses/data8/adoption.md#license):** the textbook and the course materials are
+  licensed differently.
+- **[Data 6](../courses/data6.md#license):** course notes are licensed under
+  CC-BY-NC-SA 4.0.
+- **[Data C88C](../courses/data88c.md#license):** student materials are licensed under
+  CC BY-NC 4.0.
+
+Always confirm the license on the course or module page before adapting or redistributing
+materials.
+
+---
+
+Page: Support
+Source: https://ucb-dsus-adopters.github.io/how-to-adopt/support/
+
+<div class="hero--section" markdown>
+
+# Support
+
+We're here to help you adopt successfully.
+
+</div>
+
+## Email us
+
+For anything not covered on this site (access issues, hub provisioning, Canvas import
+errors, or grading questions), email **[ds-help@berkeley.edu](mailto:ds-help@berkeley.edu)**.
+When reporting an access problem, include the **GitHub username** you submitted on the
+interest form (if applicable).
+
+## Common issues
+
+??? question "I can't access the private repositories"
+
+    - Confirm you accepted all GitHub invitations (check the bell icon and your email spam
+      folder).
+    - Verify your GitHub username matches what you submitted on the interest form.
+    - Open the solutions repo and the
+      [otter-service-stdalone org](https://github.com/orgs/otter-service-stdalone) while logged in. GitHub often
+      surfaces an "Accept" prompt there.
+    - Still stuck after 24 hours? Email [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu).
+
+??? question "My JupyterHub isn't ready yet"
+
+    If your hub is still being provisioned (for example through Cloudbank or Cal-ICOR),
+    we'll give you a realistic timeline. For piloting, consider Google Colab or Binder in
+    the meantime.
+
+??? question "Canvas import errors"
+
+    - Make sure you're importing a **Common cartridge 1.x package**.
+    - Check Canvas file-size limits.
+    - Try importing sections individually if the full import fails.
+
+## Also see
+
+- [FAQ](../resources/faq.md)
+- [Glossary](../resources/glossary.md)
+
+---
+
+Page: Overview
+Source: https://ucb-dsus-adopters.github.io/courses/
+
+<div class="hero--section" markdown>
+
+# Courses
+
+Browse courses available for adoption and follow each course's page for repositories, hub, and license details.
+
+</div>
+
+## UC Berkeley Courses
+
+Each course below follows the same [adoption workflow](../how-to-adopt/index.md); the
+course page fills in the specific repositories, Canvas template, hub, license, and any
+course-specific notes.
+
+<div class="grid cards cards-2x2" markdown>
+
+-   ![Data 6](../assets/data6_logo.png){ .card-logo } **[Data 6: Computational Thinking with Data Science and Society](data6.md)**
+
+    ---
+
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Interdisciplinary introduction with course notes and grading infrastructure.
+
+-   ![Data 8](../assets/data8logo.png){ .card-logo } **[Data 8: Foundations of Data Science](data8/adoption.md)**
+
+    ---
+
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Inference, computing, and statistics for first-year students.
+    Two adoption versions; split textbook / materials licensing.
+
+-   ![Data C88C](../assets/data88c_logo.png){ .card-logo } **[Data C88C: Computational Structures in Data Science](data88c.md)**
+
+    ---
+
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Programming, data structures, and SQL through video modules and labs.
+
+-   ![Data 100](../assets/data100_logo.png){ .card-logo } **[Data 100: Principles and Techniques of Data Science](data100.md)**
+
+    ---
+
+    <span class="card-tag card-tag--progress">In progress</span>
+
+    The data science lifecycle, modeling, and machine learning, building on Data 8. Course
+    resources are available now while adoption materials are developed.
+
+</div>
+
+---
+
+## Partner Courses
+
+Courses developed outside UC Berkeley that share the same open-source infrastructure and
+adoption workflow.
+
+<div class="grid cards cards-2x2" markdown>
+
+-   ![El Camino College](../assets/ecc.png){ .card-logo } **[El Camino College CSCI 9: Practical Data Science](csci9.md)**
+
+    ---
+
+    <span class="card-tag card-tag--partner">Partner course</span> <span class="card-tag card-tag--progress">In progress</span>
+
+    A collaboration with UC Berkeley Data Science Modules. Course resources are available
+    now.
+
+</div>
+
+---
+
+Page: Data 6
+Source: https://ucb-dsus-adopters.github.io/courses/data6/
+
+<div class="course-hero course-hero--data6" markdown>
+![Data 6](../assets/data6_logo.png){ .hero-logo }
+# Data 6: Computational Thinking with Data Science and Society
+</div>
+
+Data 6, "Introduction to Computational Thinking with Data Science and Society," is an
+introductory, interdisciplinary course taught at UC Berkeley. It combines statistics,
+computer science, and social science to give students a practical introduction to
+computational thinking and exploratory data analysis. The full set of materials is
+available to adopt.
+
+- Curriculum and modular adoption: [dubois-ctds.github.io](https://dubois-ctds.github.io/)
+- Course notes: [data6.org/notes](https://data6.org/notes/)
+- Zero to Data 6 guide: [data6.org/zero-to-data-6](http://data6.org/zero-to-data-6/) -
+  context and resources for running Data 6
+- Browse notebooks in your browser: [Data 6 xeus-lite](https://dubois-ctds.github.io/data6-xeus-lite/)
+- Public student materials: [ucb-dsus-adopters/data-6-materials-student](https://github.com/ucb-dsus-adopters/data-6-materials-student)
+
+!!! tip "Quick start"
+
+    - Complete the [Data 6 Instructor Interest Form](https://forms.gle/2nNtbfgBtNsUHypCA)
+    - Fork the [student materials](https://github.com/ucb-dsus-adopters/data-6-materials-student)
+    - Download the [Canvas shell template](https://drive.google.com/file/d/1zPnRvNlkeQueDvYWVoOtPxAKlxXqRdeK/view?usp=sharing)
+    - Run the [Canvas JupyterHub rewriter](https://ucb-dsus-adopters.github.io/tools/canvas-rewriter/)
+    - Upload to Canvas
+    - Grade with Otter
+
+## 1. Get access
+
+Create a [GitHub account](https://github.com/signup) if needed, then complete the
+[Instructor Interest Form](https://forms.gle/2nNtbfgBtNsUHypCA) (expect a response within ~24 hours).
+Fork the student materials at [ucb-dsus-adopters/data-6-materials-student](https://github.com/ucb-dsus-adopters/data-6-materials-student), and
+accept the invitations to the private solutions repository
+([ucb-dsus-adopters/data-6-materials-solutions](https://github.com/ucb-dsus-adopters/data-6-materials-solutions)) and the
+[Otter Service Standalone org](https://github.com/orgs/otter-service-stdalone).
+
+**Screen recording: forking the student materials**
+
+<!-- Shared block: walkthrough video for forking the student materials. -->
+<div class="video-wrapper">
+<button type="button" class="lite-youtube" data-youtube-id="UV6SxzSldfU" data-title="Forking the student materials" style="background-image: url('https://i.ytimg.com/vi/UV6SxzSldfU/hqdefault.jpg')">
+<span class="lite-youtube__play" aria-hidden="true"></span>
+<span class="lite-youtube__label">Play video: Forking the student materials</span>
+</button>
+</div>
+
+## 2. Set up Canvas
+
+Download the [Data 6 Canvas template](https://drive.google.com/file/d/1zPnRvNlkeQueDvYWVoOtPxAKlxXqRdeK/view?usp=sharing).
+
+### Point assignments at your JupyterHub
+
+<!-- Shared block: point Canvas assignment links at the adopter's JupyterHub.
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+!!! tip "Canvas JupyterHub rewriter: quick start"
+
+    - Open the [Canvas JupyterHub rewriter](https://ucb-dsus-adopters.github.io/tools/canvas-rewriter/)
+    - Upload your Canvas template (`.zip` or `.imscc` file)
+    - Enter your JupyterHub URL (e.g., `datahub.berkeley.edu/hub` or your institution's hub URL)
+    - Enter your **fork** of the student materials. Fork
+      [ucb-dsus-adopters/data-6-materials-student](https://github.com/ucb-dsus-adopters/data-6-materials-student) first, then use your fork URL
+      (e.g., `https://github.com/YOUR_GITHUB_USERNAME/data-6-materials-student`)
+    - Scan and preview to see how links will change
+    - Confirm links point to your hub and your fork, then rewrite and download
+
+!!! note "When do you need this?"
+
+    The default template links assignment URLs to `datahub.berkeley.edu`. If your institution
+    uses a different JupyterHub, run the template through the rewriter **before** importing
+    into Canvas so assignment links open on your hub and pull notebooks from your fork, not
+    the upstream Berkeley repo. A video walkthrough is below.
+
+<div class="video-wrapper">
+<button type="button" class="lite-youtube" data-youtube-id="xbvQF5HmwUw" data-title="JupyterHub rewriter walkthrough" style="background-image: url('https://i.ytimg.com/vi/xbvQF5HmwUw/hqdefault.jpg')">
+<span class="lite-youtube__play" aria-hidden="true"></span>
+<span class="lite-youtube__label">Play video: JupyterHub rewriter walkthrough</span>
+</button>
+</div>
+
+### Import into Canvas
+
+<!-- Shared block: import the common cartridge into Canvas.
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+We recommend importing the cartridge into a **new** Canvas course. After the first
+import, **copy that course inside Canvas** from term to term instead of re-importing
+the cartridge into an existing shell (re-importing can duplicate items that do not
+share the same internal IDs).
+
+- Create a new course: Settings → Start a new course, name it (e.g., "Data 6")
+- Go to **Import Course Content** from the course menu
+- Select **Common cartridge 1.x package** as the content type
+- Upload the `.imscc` file (the rewritten file from the rewriter step, or the original
+  template if using `datahub.berkeley.edu`)
+- Upload **all** content for this initial import
+- Wait for the import: Status will show "queued" then "running" with a progress bar
+- **Verify the links.** After import, click on an assignment (e.g., Homework 1) and
+  check the link in the bottom-left corner of your browser. It should show your
+  JupyterHub URL. Click through to confirm the notebook loads correctly
+
+<div class="video-wrapper">
+<button type="button" class="lite-youtube" data-youtube-id="tsi-z_cf8Pc" data-title="Uploading the Canvas template" style="background-image: url('https://i.ytimg.com/vi/tsi-z_cf8Pc/hqdefault.jpg')">
+<span class="lite-youtube__play" aria-hidden="true"></span>
+<span class="lite-youtube__label">Play video: Uploading the Canvas template</span>
+</button>
+</div>
+
+!!! note "What's in the Canvas shell"
+
+    The Canvas shell includes:
+
+    - Reading assignments embedded as quizzes (ensures student engagement)
+    - Week-by-week course structure
+    - Pre-configured assignment links
+    - Gradebook setup
+
+!!! tip "Other LMS platforms"
+
+    If you're not using Canvas, the core notebooks are platform-independent and can be
+    linked from any LMS.
+
+## 3. Student workflow
+
+<!-- Shared block: how students interact with assignments. Identical across courses. -->
+Here is how students will interact with assignments:
+
+1. **Access:** Students log into Canvas and click on an assignment link
+2. **Open notebook:** The notebook opens in JupyterHub (in a new tab)
+3. **Work:** Students complete the notebook, checking answers as they go
+4. **Export:** Students use the "export" cell at the bottom to download their completed notebook
+5. **Submit:** Students upload the downloaded file to Canvas
+
+## 4. Grade with Otter
+
+<!-- Shared block: grade notebooks with Otter Service Standalone (web-based).
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+The Otter Service Standalone is a web-based service for grading notebooks, with no local
+installation required. The service is available at [https://grader.datahub.berkeley.edu/](https://grader.datahub.berkeley.edu/).
+
+!!! tip "In-browser version"
+
+    [Otter Service In-Browser](https://ucb-dsus-adopters.github.io/tools/otter-grader/) runs the same grading entirely in your
+    browser. Upload the `autograder.zip` from Step 3 and your submissions from Step 2, and
+    the grades CSV downloads directly, with no authorization or download code. The hosted
+    service and the steps below remain available.
+
+:material-play-circle: [Screen recording: grading walkthrough (5 min)](https://drive.google.com/file/d/1-r1kuUutn7ZXl3lSUgBbZAxLFuHoeFPp/view)
+
+**Step 1: Authorization.** To access the service, we add your GitHub username to our
+Otter service organization. Once you have been added, accept the invitation by opening
+the [otter-service-stdalone organization](https://github.com/orgs/otter-service-stdalone), then log in to the
+grader with your GitHub account.
+
+**Step 2: Download your student submissions.** Export submissions from Canvas. You can
+grade a folder of notebooks by compressing it into a zip file and uploading that, or
+grade one notebook at a time by uploading the notebook itself.
+
+**Step 3: Download the solution files (`autograder.zip`).** In the private solutions
+repository ([ucb-dsus-adopters/data-6-materials-solutions](https://github.com/ucb-dsus-adopters/data-6-materials-solutions)), browse to the
+`autograder_zips` folder and download the `autograder.zip` for the assignment you are
+grading. If you do not have access yet, complete the
+[Instructor Interest Form](https://forms.gle/2nNtbfgBtNsUHypCA) or email
+[ds-help@berkeley.edu](mailto:ds-help@berkeley.edu).
+
+**Step 4: Upload and grade.** In the "Grade" section, upload your `autograder.zip` and
+the student submissions, then press **Grade Notebooks**. A "download" code appears under
+the button. You will need it for the next step.
+
+**Step 5: Download your results.** The system grades roughly one minute per ten
+notebooks. When it finishes, enter the code from Step 4 into the "Results" section and a
+folder with a log file and a CSV file downloads. The CSV contains the grades by
+notebook; if anything fails, check the log file first.
+
+!!! important "Version requirement"
+
+    Data 6 notebooks are configured with **otter-grader 6.1.6**.
+    If you grade locally, install exactly that version:
+
+    ```bash
+    pip install otter-grader==6.1.6
+    ```
+
+
+### Instructor grading checklist
+
+<!-- Shared block: instructor GitHub access + grading handoff.
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+1. **Download student submissions:** Export all submissions from Canvas onto your machine.
+2. **Get solutions:** Log into the private solutions repository
+   ([ucb-dsus-adopters/data-6-materials-solutions](https://github.com/ucb-dsus-adopters/data-6-materials-solutions)), navigate to the
+   `autograder_zips` folder, and download the `autograder.zip` for the assignment you are
+   grading.
+3. **Grade automatically:** Log into the grader at
+   [https://grader.datahub.berkeley.edu/](https://grader.datahub.berkeley.edu/) with your GitHub username and grade the
+   submissions (see [Otter Autograding](/how-to-adopt/autograding/)).
+4. **Import grades:** Upload the CSV file with grades back to Canvas.
+
+!!! warning "Please do not distribute solutions"
+
+    Access to ucb-dsus-adopters/data-6-materials-solutions is granted on the condition that solutions are
+    not redistributed. This protects the integrity of the course materials for every
+    adopting institution.
+
+## Course notes
+
+The [Data 6 course notes](https://data6.org/notes/) serve as lecture notes for the course
+(source: [data-6-berkeley/notes](https://github.com/data-6-berkeley/notes)). They complement
+each topic but should be supplemented with foundational texts linked within the notes.
+
+## Explore the materials in your browser
+
+<!-- Shared block: browser-based course calendar (xeus-lite).
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+The full course calendar is also available as an in-browser notebook preview, with links
+to slides, worksheets, and videos where available. It runs the notebooks directly in your
+browser (xeus-lite), so it is handy for previewing the materials. It is not meant for
+active classroom use, but it is a quick way to explore what the course covers.
+
+[Browse Data 6 notebooks in your browser](https://dubois-ctds.github.io/data6-xeus-lite/)
+
+## License
+
+The Data 6 course notes are licensed under
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC-BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Under ShareAlike, if you adapt the notes you must release your version under the same
+license. See [Understanding Licenses](../how-to-adopt/licenses.md) for how to read these
+terms.
+
+## Acknowledgments
+
+This material is based upon work supported by the U.S. National Science Foundation under
+award Nos. [2245877](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2245877),
+[2245878](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2245878),
+[2245879](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2245879), and the California
+Learning Lab. Learn more about the DUBOIS project at
+[dubois-ctds.github.io](https://dubois-ctds.github.io/).
+
+## Need help?
+
+Email [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu) or see [Support](../how-to-adopt/support.md).
+
+---
+
+Page: Data 8 › Adoption
+Source: https://ucb-dsus-adopters.github.io/courses/data8/adoption/
+
+<div class="course-hero course-hero--data8" markdown>
+![Data 8](../../assets/data8logo.png){ .hero-logo }
+# Data 8: Foundations of Data Science
+</div>
+
+Data 8, "The Foundations of Data Science," is taught to first-year students at UC Berkeley.
+It combines inference, computing, and statistics (hypothesis testing, modeling,
+visualization, and more) into a single introductory course. The full set of materials
+used at Berkeley is available to adopt.
+
+- Course site: [data8.org](http://data8.org) · Textbook:
+  [inferentialthinking.com](https://www.inferentialthinking.com/chapters/intro)
+- Zero to Data 8 guide: [data8.org/zero-to-data-8](https://data8.org/zero-to-data-8/intro.html) -
+  syllabus, lectures, course staff, and context for running Data 8
+- Browse notebooks in your browser: [Data 8 xeus-lite](http://data8.org/materials-fds-xeus-lite/)
+- Public student materials: [ucb-dsus-adopters/materials-fds-v2](https://github.com/ucb-dsus-adopters/materials-fds-v2)
+- Institutions using Data 8: [Data 8 Inspired Curriculum](inspired.md)
+
+!!! tip "Quick start"
+
+    - Complete the [Data 8 Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSdvwtCh3Pog_vWhYOxlvcVLw6mBp6-tetZmLm4vAMGU0hHmkw/viewform)
+    - Choose your adoption version (Version 1 or Version 2 — see step 1 below)
+    - Fork the [student materials](https://github.com/ucb-dsus-adopters/materials-fds-v2)
+    - Download the [Canvas shell template](https://drive.google.com/file/d/1jH1yWJPhiGQC7iueIrdMl9EkKLOB-3Oh/view?usp=sharing)
+    - Run the [Canvas JupyterHub rewriter](https://ucb-dsus-adopters.github.io/tools/canvas-rewriter/)
+    - Upload to Canvas
+    - Grade with Otter
+
+## 1. Choose your adoption version
+
+Both versions use the **same workflow below**; they differ mainly in which materials repo
+and Canvas template you use.
+
+| | **Version 1** | **Version 2 (recommended)** |
+| --- | --- | --- |
+| **Materials repo** | [materials-fds](https://github.com/data-8/materials-fds) | [materials-fds-v2](https://github.com/ucb-dsus-adopters/materials-fds-v2) |
+| **Basis** | Spring 2022 | Spring 2026 |
+| **Canvas shell** | Original template | UI + accessibility improvements |
+
+See [Spring 2022 vs Spring 2026 changes (PDF)](https://github.com/ucb-dsus-adopters/materials-fds-private-v2/blob/main/data8_sp22_vs_sp26_changes.pdf) for a full
+comparison between versions.
+
+New adopters should use **Version 2**; returning adopters can stay on Version 1 for
+continuity. The variable values on this page reflect Version 2 (Spring 2026).
+
+## 2. Get access
+
+Create a [GitHub account](https://github.com/signup) if needed, then complete the
+[Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSdvwtCh3Pog_vWhYOxlvcVLw6mBp6-tetZmLm4vAMGU0hHmkw/viewform) (indicate which version you'll use). Fork
+the student materials at [ucb-dsus-adopters/materials-fds-v2](https://github.com/ucb-dsus-adopters/materials-fds-v2), and accept
+the invitations to the private solutions repository
+([ucb-dsus-adopters/materials-fds-private-v2](https://github.com/ucb-dsus-adopters/materials-fds-private-v2)) and the
+[Otter Service Standalone org](https://github.com/orgs/otter-service-stdalone).
+
+**Screen recording: forking the student materials**
+
+<!-- Shared block: walkthrough video for forking the student materials. -->
+<div class="video-wrapper">
+<button type="button" class="lite-youtube" data-youtube-id="UV6SxzSldfU" data-title="Forking the student materials" style="background-image: url('https://i.ytimg.com/vi/UV6SxzSldfU/hqdefault.jpg')">
+<span class="lite-youtube__play" aria-hidden="true"></span>
+<span class="lite-youtube__label">Play video: Forking the student materials</span>
+</button>
+</div>
+
+## 3. Set up Canvas
+
+Download the [Version 2 Canvas template](https://drive.google.com/file/d/1jH1yWJPhiGQC7iueIrdMl9EkKLOB-3Oh/view?usp=sharing).
+
+### Point assignments at your JupyterHub
+
+<!-- Shared block: point Canvas assignment links at the adopter's JupyterHub.
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+!!! tip "Canvas JupyterHub rewriter: quick start"
+
+    - Open the [Canvas JupyterHub rewriter](https://ucb-dsus-adopters.github.io/tools/canvas-rewriter/)
+    - Upload your Canvas template (`.zip` or `.imscc` file)
+    - Enter your JupyterHub URL (e.g., `datahub.berkeley.edu/hub` or your institution's hub URL)
+    - Enter your **fork** of the student materials. Fork
+      [ucb-dsus-adopters/materials-fds-v2](https://github.com/ucb-dsus-adopters/materials-fds-v2) first, then use your fork URL
+      (e.g., `https://github.com/YOUR_GITHUB_USERNAME/materials-fds-v2`)
+    - Scan and preview to see how links will change
+    - Confirm links point to your hub and your fork, then rewrite and download
+
+!!! note "When do you need this?"
+
+    The default template links assignment URLs to `datahub.berkeley.edu`. If your institution
+    uses a different JupyterHub, run the template through the rewriter **before** importing
+    into Canvas so assignment links open on your hub and pull notebooks from your fork, not
+    the upstream Berkeley repo. A video walkthrough is below.
+
+<div class="video-wrapper">
+<button type="button" class="lite-youtube" data-youtube-id="xbvQF5HmwUw" data-title="JupyterHub rewriter walkthrough" style="background-image: url('https://i.ytimg.com/vi/xbvQF5HmwUw/hqdefault.jpg')">
+<span class="lite-youtube__play" aria-hidden="true"></span>
+<span class="lite-youtube__label">Play video: JupyterHub rewriter walkthrough</span>
+</button>
+</div>
+
+### Import into Canvas
+
+<!-- Shared block: import the common cartridge into Canvas.
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+We recommend importing the cartridge into a **new** Canvas course. After the first
+import, **copy that course inside Canvas** from term to term instead of re-importing
+the cartridge into an existing shell (re-importing can duplicate items that do not
+share the same internal IDs).
+
+- Create a new course: Settings → Start a new course, name it (e.g., "Data 8")
+- Go to **Import Course Content** from the course menu
+- Select **Common cartridge 1.x package** as the content type
+- Upload the `.imscc` file (the rewritten file from the rewriter step, or the original
+  template if using `datahub.berkeley.edu`)
+- Upload **all** content for this initial import
+- Wait for the import: Status will show "queued" then "running" with a progress bar
+- **Verify the links.** After import, click on an assignment (e.g., Homework 1) and
+  check the link in the bottom-left corner of your browser. It should show your
+  JupyterHub URL. Click through to confirm the notebook loads correctly
+
+<div class="video-wrapper">
+<button type="button" class="lite-youtube" data-youtube-id="tsi-z_cf8Pc" data-title="Uploading the Canvas template" style="background-image: url('https://i.ytimg.com/vi/tsi-z_cf8Pc/hqdefault.jpg')">
+<span class="lite-youtube__play" aria-hidden="true"></span>
+<span class="lite-youtube__label">Play video: Uploading the Canvas template</span>
+</button>
+</div>
+
+!!! note "What's in the Canvas shell"
+
+    The Canvas shell includes:
+
+    - Reading assignments embedded as quizzes (ensures student engagement)
+    - Week-by-week course structure
+    - Pre-configured assignment links
+    - Gradebook setup
+
+## 4. Student workflow
+
+:material-play-circle: [Screen recording: student workflow](https://drive.google.com/file/d/1flQlOZ6ViM0S7S0k0-ZLFZsFNY5ZXMON/view)
+
+<!-- Shared block: how students interact with assignments. Identical across courses. -->
+Here is how students will interact with assignments:
+
+1. **Access:** Students log into Canvas and click on an assignment link
+2. **Open notebook:** The notebook opens in JupyterHub (in a new tab)
+3. **Work:** Students complete the notebook, checking answers as they go
+4. **Export:** Students use the "export" cell at the bottom to download their completed notebook
+5. **Submit:** Students upload the downloaded file to Canvas
+
+## 5. Grade with Otter
+
+<!-- Shared block: grade notebooks with Otter Service Standalone (web-based).
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+The Otter Service Standalone is a web-based service for grading notebooks, with no local
+installation required. The service is available at [https://grader.datahub.berkeley.edu/](https://grader.datahub.berkeley.edu/).
+
+!!! tip "In-browser version"
+
+    [Otter Service In-Browser](https://ucb-dsus-adopters.github.io/tools/otter-grader/) runs the same grading entirely in your
+    browser. Upload the `autograder.zip` from Step 3 and your submissions from Step 2, and
+    the grades CSV downloads directly, with no authorization or download code. The hosted
+    service and the steps below remain available.
+
+:material-play-circle: [Screen recording: grading walkthrough (5 min)](https://drive.google.com/file/d/1-r1kuUutn7ZXl3lSUgBbZAxLFuHoeFPp/view)
+
+**Step 1: Authorization.** To access the service, we add your GitHub username to our
+Otter service organization. Once you have been added, accept the invitation by opening
+the [otter-service-stdalone organization](https://github.com/orgs/otter-service-stdalone), then log in to the
+grader with your GitHub account.
+
+**Step 2: Download your student submissions.** Export submissions from Canvas. You can
+grade a folder of notebooks by compressing it into a zip file and uploading that, or
+grade one notebook at a time by uploading the notebook itself.
+
+**Step 3: Download the solution files (`autograder.zip`).** In the private solutions
+repository ([ucb-dsus-adopters/materials-fds-private-v2](https://github.com/ucb-dsus-adopters/materials-fds-private-v2)), browse to the
+`autograder_zips` folder and download the `autograder.zip` for the assignment you are
+grading. If you do not have access yet, complete the
+[Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSdvwtCh3Pog_vWhYOxlvcVLw6mBp6-tetZmLm4vAMGU0hHmkw/viewform) or email
+[ds-help@berkeley.edu](mailto:ds-help@berkeley.edu).
+
+**Step 4: Upload and grade.** In the "Grade" section, upload your `autograder.zip` and
+the student submissions, then press **Grade Notebooks**. A "download" code appears under
+the button. You will need it for the next step.
+
+**Step 5: Download your results.** The system grades roughly one minute per ten
+notebooks. When it finishes, enter the code from Step 4 into the "Results" section and a
+folder with a log file and a CSV file downloads. The CSV contains the grades by
+notebook; if anything fails, check the log file first.
+
+
+### Instructor grading checklist
+
+<!-- Shared block: instructor GitHub access + grading handoff.
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+1. **Download student submissions:** Export all submissions from Canvas onto your machine.
+2. **Get solutions:** Log into the private solutions repository
+   ([ucb-dsus-adopters/materials-fds-private-v2](https://github.com/ucb-dsus-adopters/materials-fds-private-v2)), navigate to the
+   `autograder_zips` folder, and download the `autograder.zip` for the assignment you are
+   grading.
+3. **Grade automatically:** Log into the grader at
+   [https://grader.datahub.berkeley.edu/](https://grader.datahub.berkeley.edu/) with your GitHub username and grade the
+   submissions (see [Otter Autograding](/how-to-adopt/autograding/)).
+4. **Import grades:** Upload the CSV file with grades back to Canvas.
+
+!!! warning "Please do not distribute solutions"
+
+    Access to ucb-dsus-adopters/materials-fds-private-v2 is granted on the condition that solutions are
+    not redistributed. This protects the integrity of the course materials for every
+    adopting institution.
+
+## License
+
+Data 8 content is released under **two different licenses**. Check which applies before
+you adapt or redistribute:
+
+- **The Data 8 textbook** (*Inferential Thinking*) is licensed
+  [CC-BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/2.0/). You may use it at
+  [inferentialthinking.com](https://inferentialthinking.com), but you **may not modify or
+  redistribute** it without permission from the textbook authors.
+- **Data 8 course materials** (notebooks, exercises, and other materials) are licensed
+  [CC-BY-NC](https://creativecommons.org/licenses/by-nc/2.0/). You are free to **modify and
+  distribute** them.
+- **Private course materials** (exams and answers) are kept private to protect course
+  integrity; request access via the [instructor interest form](https://docs.google.com/forms/d/e/1FAIpQLSdvwtCh3Pog_vWhYOxlvcVLw6mBp6-tetZmLm4vAMGU0hHmkw/viewform).
+
+See [Understanding Licenses](../../how-to-adopt/licenses.md) for how to read these terms.
+
+## Explore the materials in your browser
+
+<!-- Shared block: browser-based course calendar (xeus-lite).
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+The full course calendar is also available as an in-browser notebook preview, with links
+to slides, worksheets, and videos where available. It runs the notebooks directly in your
+browser (xeus-lite), so it is handy for previewing the materials. It is not meant for
+active classroom use, but it is a quick way to explore what the course covers.
+
+[Browse Data 8 notebooks in your browser](http://data8.org/materials-fds-xeus-lite/)
+
+## Need help?
+
+Email [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu) or see [Support](../../how-to-adopt/support.md).
+
+---
+
+Page: Data 8 › Inspired Curriculum
+Source: https://ucb-dsus-adopters.github.io/courses/data8/inspired/
+
+# Data 8 Inspired Curriculum
+
+Institutions around the world that have adopted or adapted Data 8 into their own
+curriculum. Select a partner in the list to locate it on the map.
+
+<div class="inspired-map-section" markdown="0">
+  <p class="inspired-map-hint"><span id="inspired-count">—</span> institutions</p>
+
+  <div class="inspired-toolbar">
+    <label class="inspired-search">
+      <span class="inspired-search-icon" aria-hidden="true"></span>
+      <input id="inspired-search-input" type="search" placeholder="Search institutions" aria-label="Search institutions" autocomplete="off">
+    </label>
+  </div>
+
+  <div class="inspired-split">
+    <div class="inspired-panel inspired-panel--list">
+      <ul id="inspired-institution-list" class="inspired-partner-list" aria-label="Institutions with Data 8 inspired curriculum"></ul>
+      <p id="inspired-list-footer" class="inspired-list-footer" aria-live="polite"></p>
+    </div>
+    <div class="inspired-panel inspired-panel--map">
+      <div class="inspired-map-block" id="inspired-map">
+        <div class="inspired-map-wrapper">
+          <div
+            id="inspired-map-canvas"
+            class="inspired-map-canvas"
+            role="application"
+            aria-label="Interactive map of institutions with Data 8 inspired curriculum"
+          ></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+## Adopt Data 8 at your institution
+
+Interested in offering a Data 8–inspired course? Start with the
+[Data 8 adoption package](adoption.md), or complete the
+[Data 8 Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSdvwtCh3Pog_vWhYOxlvcVLw6mBp6-tetZmLm4vAMGU0hHmkw/viewform).
+
+---
+
+Page: Data 8 › Pedagogy Guide
+Source: https://ucb-dsus-adopters.github.io/courses/data8/pedagogy/
+
+# The Data 8 Pedagogy Guide
+
+Data 8 is a "The Foundations of Data Science" course taught to first-year students at UC Berkeley. It combines principles and skills from statistics and computer science, such as inference, modeling, hypothesis testing, visualization, and others. It provides a foundation in the many disciplines encompassed by "data science", and gives students a practical introduction to the field.
+
+Teaching Data Science requires a shift in the way we traditionally teach each of the individual concepts. What were once introductory classes in statistics, computer science, and ethics (among others) are now combined into a single introductory course.
+
+This guide covers many of the pedagogical decisions that were made in Data 8 and should be seen as a reference and background for it.
+
+All of the tools that Data 8 uses are available for the community to use (either as broader community-run projects, or as Berkeley projects). Many of them are open source (see [Types of content in Data 8](#types-of-content-in-data-8) for more information). The course material can be accessed at the following online resources:
+
+- [The Data 8 Course Site](http://data8.org)
+- [The Data 8 Course Textbook](https://www.inferentialthinking.com/chapters/intro)
+
+## Types of content in Data 8
+
+There are many kinds of content associated with Data 8, released under two different licenses. Here is a quick breakdown:
+
+- [**The Data 8 textbook**](textbook.md) is the textbook used by Data 8, with material that complements each topic in the class. It is licensed [CC-BY-ND-NC](https://creativecommons.org/licenses/by-nc-nd/2.0/), you are welcome to use the textbook at [inferentialthinking.com](https://inferentialthinking.com), but you may not modify or distribute it yourself without permission from the textbook authors.
+- **Data 8 course materials** include notebooks, exercises, and other course materials, licensed [CC-BY-NC](https://creativecommons.org/licenses/by-nc/2.0/). You are free to modify and distribute as you wish. We offer two adoption tracks:
+    - [**Version 1: materials-fds**](https://github.com/data-8/materials-fds) — the original adoption package (Spring 2022 basis)
+    - [**Version 2: materials-fds-v2**](https://github.com/data-8/materials-fds-v2) — updated materials with tutoring worksheets, updated assignment datasets, multiple linear regression, and an improved Canvas shell. See the [Data 8 adoption guide](adoption.md) for step-by-step setup.
+- **Private course materials**, including exams and answers. These are kept private in order to protect the integrity of the Data 8 courses at Berkeley and being run elsewhere. If you'd like access to these materials, please [fill out this Google form](https://forms.gle/iKLcryjZXit5913k7).
+- **Course calendar and demonstration platforms** — [Version 1 demo calendar](https://www.data8.org/materials-fds/demo.html) and the [Fall 2025 course site](http://data8.org/fa25/) lay out the course week-to-week with notebooks linked to various rendering platforms.
+
+## Technology Guide
+
+If you are looking for a more technical overview of the infrastructure required to create a data science course at your institution, there is a new guide titled ["The Data Science Educator's Guide to Technical Infrastructure"](https://ucbds-infra.github.io/ds-course-infra-guide/intro.html).
+
+## Contacting Us
+
+If you would like to learn more about any of the tools used in Data 8 or are interested in deploying your own Data 8 course, please fill out our Data 8 [Instructor Interest form](https://forms.gle/y5aQBi816xDXKe7r7) or shoot us an email at [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu).
+
+---
+
+Page: Data 8 › Syllabus & Lectures › Overview
+Source: https://ucb-dsus-adopters.github.io/courses/data8/syllabus/
+
+# Syllabus & Lectures
+
+Teaching Data Science requires a shift in the way we traditionally teach each of the individual concepts in the course. What were once several introductory courses in statistics, computer science, writing, and ethics (among others) are now combined into a single introductory course.
+
+In Data 8, touching on these topics in a single course is a feature, not a bug. For example, by teaching programming with the fundamentals of statistics, students gain an appreciation for the close interplay between these two fields and learn a valuable set of skills at the same time. Through this course, students are able to learn how to interpret and ask questions about their data with the support of inferential and computational tools.
+
+This section covers many of the pedagogical decisions that were made in Data 8. It should be seen as a reference and background for the [Data 8 textbook](https://inferentialthinking.com), which is freely-available online.
+
+- [Inspiration](inspiration.md) — the goals and motivations behind Data 8's design
+- [Course structure](course-structure.md) — what students learn and how to build a syllabus
+- [Slides & Lecture Videos](slides.md) — reusing Data 8's lecture materials
+
+---
+
+Page: Data 8 › Syllabus & Lectures › Inspiration
+Source: https://ucb-dsus-adopters.github.io/courses/data8/syllabus/inspiration/
+
+# Inspiration
+
+The following are some general concepts and motivations behind the choices
+that were made in teaching Data 8. They give an idea for why particular decisions were made about the topics covered and technologies used.
+
+## Major goals of Data 8
+
+- **Accessibility and Equity**: Students from all backgrounds should be able to take Data 8. As such, no prerequisites in statistics or programming are required for the course; only basic high-school algebra are necessary.
+- **Diversity**: Data 8 can be taken by students from any major across campus, and should be acceptable as a potential pre-requisite for statistics, math, or computing many majors. Currently, more than 50 different majors each semester, with no particular major comprising of more than 20% of the class.
+- **Pedagogical Clarity**: Data 8 is designed to first teach introductory programming, then statistics through a computation lens, and ultimately concludes with basic methods in inference.
+- **Scalability**: The course must meet the growing demand from students in order to be widely accessible at Berkeley. Data 8 has to grown be taken by more than 1200 students each semester.
+
+## Core concepts / inspirations
+
+- Leverage the combination of Computer Science and Statistics
+- Come away with practical data science skills applicable to any domain
+- Be able to conduct robust inference from limited data
+- Be able to run experiments and test hypotheses
+- Know to use the right statistical tools for different tasks
+- Quantify and understand uncertainty in data
+- Harness the power of computation and simulation in conducting data science
+- Illustrate the above concepts with real-world data from a variety of domains
+
+## Large decisions made in teaching Data 8
+
+- Shield the students from the topics that take away from the core concepts noted above
+- Aim the course for *anybody*, not just statistics or CS majors. Thus, Data 8 does not have a statistics or programming prerequisite.
+    - The course begins with teaching basic programming in python.
+    - Use the `datascience` module instead of learning (complex) package-specific APIs
+- Use a JupyterHub to not force students to set up their own environments, also creating equitable computing environments.
+- Provide pre-collected/cleaned data, allowing students to avoid data-cleaning
+- Carry out complex probabilistic and statistical concepts through simulation
+
+Concepts such as industry-adopted packages or data-cleaning are covered in subsequent courses, and a more advanced formalization of the CS and statistical concepts will occur in later classes like Data 100 or Data 102.
+
+---
+
+Page: Data 8 › Syllabus & Lectures › Course Structure
+Source: https://ucb-dsus-adopters.github.io/courses/data8/syllabus/course-structure/
+
+# Course structure
+
+The following is a general description of the course structure for Data 8.
+It covers how to build your course syllabus and is a reflection of the content that is covered in the Data 8
+textbook, which is freely available at the following link:
+
+<https://www.inferentialthinking.com/>
+
+The following sections describe some of the major takeaways that students
+should learn in the class. Data 8 assumes *no programming*,
+*no statistics*, and *no math* beyond a standard high-school level.
+
+## Conceptual understanding of uncertainty and causality
+
+A lot of the technical pieces in the course focus on enabling students to practice
+specific technical skills (like programming). It is crucial that these skills
+be learned in order to solidify a high-level understanding of how data, statistics,
+and inference are inter-related. For example, see
+[Chapter 2: Causality and Experiments](https://www.inferentialthinking.com/chapters/02/causality-and-experiments.html)
+from the Data 8 textbook.
+
+Below are a few high-level concepts that students should come away with:
+
+- A solid understanding of causality on a conceptual level.
+- Where did you get your data from?
+- Is it a controlled randomized study or observational data.
+- What is cause and effect? In the context of data?
+
+## Programming fundamentals
+
+Scripting and interactive computing are the primary ways that we operationalize
+the data science methods covered in the course. While it is possible to find
+programs that let you carry out various techniques with user-interfaces, Data 8
+stresses that programming fundamentals will facilitate learning the analytic
+topics and provide a more useful and generic skillset in computational methods.
+
+In Data 8, programming fundamentals are taught *alongside* statistical concepts.
+For example, [iteration is taught alongside random sampling](https://www.inferentialthinking.com/chapters/09/2/iteration.html).
+
+Below are some programming fundamentals that students come away with:
+
+- Data types, structures, functions, tables, etc
+- Programming fundamentals *in the context of data*.
+- How to answer data science questions with the tables you have.
+- Complex operations with tables (grouping, joining, etc).
+- How to create visualizations (charts, histograms, etc) and understand what is being represented.
+
+## Statistics, sampling, and hypothesis testing
+
+Randomness and statistics are core components of data science. Data 8
+has a heavy emphasis on both. It is particularly important that students come
+away with an appreciation for how a sampling method is
+used to generate data, as well as an understanding for how statistics can
+be used (and mis-used) to understand a dataset given a limited number
+of data points.
+
+Below are some statistics fundamentals that students come away with:
+
+- Iteration in the context of probability of an event (e.g probability when flipping a coin)
+    - "for" loops etc are covered in the context of a coin flipping simulation
+- How to manipulate tables to calculate probability.
+- Sampling and empirical distributions - how to make conclusions based on random samples?
+- How to compare two samples.
+
+## Inference, prediction, and models
+
+While statistics describe a dataset, it does not inherently make *predictions*
+about the underlying distribution from which the data are drawn. Data 8 relies
+heavily on bootstrapping and permutation methods in order to make estimations
+of error/confidence in parameters derived from the data.
+
+Beyond estimating the value of a model's parameter given limited data, models
+are also used to generate *predictions* about the world given a new set of
+data. Data 8 treats prediction as an extension of inference. In the same
+sense that inference quantifies uncertainty in a model's parameter, we can also
+generate uncertainty in predictions given a data point that the model has not
+seen before. This is given treatment in the case of regression (models with quantitative outputs)
+as well as classification (models with qualitative outputs).
+
+Below are some inference, prediction, and modeling fundamentals that students come away with:
+
+- Correlation in the context of modeling.
+- Linear regression and least squares.
+- Regression inference - what does a regression line really mean?
+- How to compute confidence integrals of regression lines.
+- How to train classifiers with simple algorithms such as k-nearest neighbors
+- Brief introduction to machine learning
+
+## Comparing distributions
+
+Once students learn the various steps that go into statistically describing a
+single dataset, Data 8 covers how to make comparisons *between* datasets. This
+is a crucial part of most scientific analysis, as well as in industry data
+analytics (e.g., in A/B testing). Data 8 covers comparisons between distributions
+as an advanced case of the material that has been covered above.
+
+Below are some fundamentals for comparing two distributions that students come away with:
+
+- A/B testing - with what confidence can we say if two numerical samples come from the same underlying distribution or not?
+- Bootstrapping and confidence intervals
+- Importance of bias and variance of the sample mean
+- Statistics about statistics (e.g. variability of sample mean)
+- How to use sample means effectively for inference?
+- How to design experiments and interpret the distributions with Central Limit Theorem, Chebyshev's, etc.
+
+## Building a Course syllabus page
+
+You may use whatever technology you prefer for managing your course and
+distributing content. However, we recommend setting up a syllabus page that
+is used for distributing interact links and course materials. For an example,
+see the structure of the Data 8 course syllabus: <http://data8.org/sp25/>
+
+The syllabus has the following structure:
+
+| Date          | Topic | Lecture  | Reading | Assignment |
+| ------------- | ----- | -------  | ------- | ---------- |
+| Fri 01/24 | Cause and Effect | [Slides](https://docs.google.com/presentation/d/1lSwG_uGwQRL3oGQnmn7aphxYZlzX0G0KHeyNM-cNZb4/edit?usp=sharing) | [Chapter 2](https://www.inferentialthinking.com/chapters/02/causality-and-experiments.html) | [Homework 01](http://datahub.berkeley.edu/hub/user-redirect/git-sync?repo=https://github.com/data-8/materials-fds&subPath=materials-fds//hw/hw01/hw01.ipynb) |
+| Mon 01/27 | Tables | [Slides](https://docs.google.com/presentation/d/1jn2X5JtbOqOfiBa_QdV2ITw491dhRdxIvKR0bR1tWUk/edit?usp=sharing), [Demos](http://datahub.berkeley.edu/hub/user-redirect/git-sync?repo=https://github.com/data-8/materials-fds&subPath=lec/lec03.ipynb), [Video](https://www.youtube.com/watch?v=BW9XcOG8jag) | [Chapter 3](https://www.inferentialthinking.com/chapters/03/programming-in-python.html) | |
+| Wed 01/29 | Data Types |  [Slides](https://docs.google.com/presentation/d/1TjU8ismB9qSrWAivDq2HvuYy68sRTE_Q_V3gPcHP0qQ/edit?usp=sharing), [Demos](http://datahub.berkeley.edu/hub/user-redirect/git-sync?repo=https://github.com/data-8/materials-fds&subPath=lec/lec04.ipynb), [Video](http://youtube.com/watch?v=F3krVj7GkI0) | [Chapters 4](https://www.inferentialthinking.com/chapters/04/data-types.html), [5](https://www.inferentialthinking.com/chapters/05/sequences.html) | [Lab 02: Table Operations](http://datahub.berkeley.edu/hub/user-redirect/git-sync?repo=https://github.com/data-8/materials-fds&subPath=materials-fds//lab/lab02/lab02.ipynb) |
+
+Each row is a lecture, and each column is a type of material you can distribute.
+The links in the columns either point to pages on the [course textbook](https://inferentialthinking.com)
+or interact links that connect students with the course JupyterHub for distribution of homeworks and labs.
+
+The videos and slides listed above and on the [Data 8 website](http://data8.org/sp25/) are restricted to berkeley.edu addresses.
+
+## Assignments
+
+Alongside the textbook are several computational homeworks, labs, and projects that let students interact with the
+ideas covered in class. They can all be run interactively in the Data 8 environment.
+
+These homework, labs, and project materials are freely available on the semester course repository.
+Here is the public repository for materials related to the course: <https://github.com/data-8/materials-fds>
+
+---
+
+Page: Data 8 › Syllabus & Lectures › Slides & Lecture Videos
+Source: https://ucb-dsus-adopters.github.io/courses/data8/syllabus/slides/
+
+# Slides & Lecture Videos
+
+## Slides
+
+All of Data 8's lecture slides are available under the Creative Commons license, including all of the lecture's slides as a "view-only" document. To find the most recent version of the course, or a specific semester's slides, please visit the [official Data 8 website](http://data8.org/).
+
+Once you are inside of the "view-only" Google Slides, follow these steps to save it to your own Google Account:
+
+1. In the menu, click File and then Make a copy.
+2. Type a name and choose where to save it.
+    - If you want to copy comments from a document, spreadsheet, or presentation, click Copy comments and suggestions. You can choose to include resolved comments and suggestions in your new copy.
+3. Click Ok.
+
+For more information or support, please consult the [Google Docs Editors Help page](https://support.google.com/docs/answer/49114?co=GENIE.Platform%3DDesktop&hl=en).
+
+## Videos
+
+At the time of this writing, the [live lecture videos for Spring 2022](https://drive.google.com/drive/u/1/folders/1rFLCEN9yfJ2XKEpzLIBaF_Ap7KaITtP7) are stored publicly in Google Drive.
+
+---
+
+Page: Data 8 › Textbook
+Source: https://ucb-dsus-adopters.github.io/courses/data8/textbook/
+
+# The Data 8 Textbook
+
+The Data 8 course supplements every lecture with a corresponding few chapters in its textbook, [Inferential Thinking](https://inferentialthinking.com). Written by [Ani Adhikari](https://statistics.berkeley.edu/people/ani-adhikari) and [John Denero](http://denero.org/), every new semester of Data 8 utilizes its interactive capabilities to help cement topics of the class for all students.
+
+!!! warning
+
+    The textbook is provided under a CC-BY-ND-NC clause - see
+    [Types of content in Data 8](pedagogy.md#types-of-content-in-data-8) for more information.
+
+## The Book's Software
+
+Inferential Thinking is built upon several software libraries which are actively maintained. The main library used to build the book is called [Jupyter Book](https://jupyterbook.org/intro.html). The language used to teach the course is Python, and is supplemented using a library called `datascience`, which is a library authored by [John Denero](http://denero.org/), David Culler, Alvin Wan, and Sam Lau. The library's source code can be found at the attached link [here](https://pypi.org/project/datascience/).
+
+---
+
+Page: Data 8 › The datascience Package
+Source: https://ucb-dsus-adopters.github.io/courses/data8/datascience/
+
+# The `datascience` Package
+
+The `datascience` package is an open source Python package that helps make programming more accessible to all students, regardless of background. As a pedagogical aid, the package is designed to help students more intuitively conduct data science techniques without first spending considerable time directly learning more complex tools such as `pandas` or `matplotlib`. At Berkeley, these other packages are introduced in further upper-division coursework such as Data 100.
+
+## Technical details
+
+The `datascience` package was built with the main goal to teach students about working with tables and visualizations in an introductory data science setting. It was inspired by techniques in SQL, `pandas`, and R data frames, and follows a more natural langauge programming design to have a more intuitive way in syntax.
+
+The package is built on built-in Python data structures, with several dependencies:
+
+- `NumPy`: a tool for numerical computing and linear algebra. The `datascience` package relies on `numpy` arrays as its primary data structure; for example, each column in `datascience` Table objects are `numpy` arrays. Often, many `numpy` functions are also separtely introduced in the course, such as `np.mean` or `np.append`.
+- `SciPy`: a set of tools for scientific computing.  The `minimize` function, used to minimize RMSE, uses the `optimize` module from `scipy`.
+- `Matplotlib`: a tool for visualization. Plotting is directly done in `datascience` by calling plotting functions on Table objects. Notably, tweaking plots such as renaming titles or adjusting axis shape are abstracted away from students.
+- `pandas`: the more industry standard tool for data manipulation and analysis. Although `pandas` is not a significant dependency, `datascience` supports conversion between its Table objects and `pandas` dataframes.
+
+The `datascience` python package was written by Berkeley professors John DeNero and David Culler, as well as students Sam Lau and Alvin Wan. The full documentation to the `datascience` package can be found [here](http://data8.org/datascience/), but students typically only need the [Python Reference Guide](http://data8.org/sp20/python-reference.html) for all the functions that are used widely in Data 8.
+
+## Pedagogical Choices
+
+One large barrier to entry in doing data science for many students is the coding knowledge required. Since Data 8 was designed to be highly accessible to students of all backgrounds, the `datascience` package was thus created to help make the programming part of the course more accessible to students with no coding background by removing syntax complexities. However, this decision comes with a profound trade-off: the package loses computational flexibility and power for increased ease of understanding and usage compared to industry-standard tools such as `pandas`. This trade-off was acceptable for teaching Data 8, as datasets and their associated computation are typically not too large (<100 MB), and the computational flexibility required is limited to within the scope of the course.
+
+Overall, Data 8 emphasizes developing computational thinking skills over details in the specific syntax. This training allows students to more seamlessly transition to other more complex packages after Data 8.
+
+One limitation from using the `datascience` package is that it does not support a wide range of data cleaning procedures. Data 8 abstracts away methods in data cleaning, which will instead be taught in Data 100. As such, students typically receive well-formed data without missing values in Data 8. However, if you plan on placing a larger focus data cleaning or more advanced data manipulation procedures in your course, using `pandas` may perhaps be more appropriate.
+
+---
+
+Page: Data 8 › Course Staff › Structure
+Source: https://ucb-dsus-adopters.github.io/courses/data8/staff/
+
+# Data 8 Course Staff Structure
+
+## Motivation
+
+Data 8 has three hours of lecture a week with a two hour weekly lab section, 12 weekly lab and homework assignments each, and three larger projects. These are reflected in the course resource allocation diagram below. Weekly lab sections have a ratio of 27 students to one graduate student instructor and allow students to make personal connections with instructors in a large course. With large enrollment numbers, UC Berkeley had to address how to make class sizes in the thousands feel small.
+
+![Course Staff Graphic](https://i.imgur.com/e421NaU.png)
+
+The answer is reflected in Data 8's support resource strategy in the figure above. While the lecture halls seat hundreds, the teaching staff create a personal experience for students in the course by:
+
+- Hosting over **25 weekly office hours** for one-on-one help staffed by anywhere between 2 and 10+ people an hour (with 2 separate professor office hours)
+- Hosting **weekly small group tutoring sessions** (5 students and 1 tutor), and tailored exam review lectures.
+
+In the past, Data 8 course have also hosted:
+
+- **Guerilla sections**: Optional small topical worksheet-based review sessions offered by tutors once major course topics are covered.
+- **Project "parties"**: Allows students to work in the same room and ask staff members questions close to deadlines.
+
+With this wide array of support resources, students in a 1500-person computing course can connect with their individual staff members.
+
+The scale of staffing for these support resources is only possible through the enthusiasm of former students in the class. An undergraduate who has performed well in Data 8 and enjoys the course material can join the course staff as an **academic intern (AI)**. Academic interns assist teaching assistants (TAs) by answering student questions in a weekly lab section for 1 academic Pass/No Pass unit - an end of semester reflection on their experience is also required for credit. Undergraduates who prove to be engaged and talented academic interns are then selected to be tutors for the class.
+
+**Tutors** assist with grading written responses on assignments, holding office hours, and conducting small group tutoring sections. Experienced tutors can eventually advance to positions as **Undergraduate Student Instructors (uGSIs)**, holding a weekly lab section and helping out with various pedagogical and logistical aspects of running the course. This hierarchical course staff structure is enabled by the careful leadership of Head GSIs and course instructors.
+
+You can read more about the [Roles and Responsibilities here](roles.md).
+
+---
+
+Page: Data 8 › Course Staff › Roles & Responsibilities
+Source: https://ucb-dsus-adopters.github.io/courses/data8/staff/roles/
+
+# Roles and Responsibilities
+
+Each semester, around 45 teaching assistants (TAs), 45 tutors, and 150 academic interns (AIs) are hired to be part of Data 8 course staff. There are differing levels of hourly commitments, roles, and responsibilities both by and within roles depending on the staff member's experience and ability to contribute to course staff.
+
+## Academic Intern (AIs)
+
+### Lab assisting (2 hrs/week)
+
+- 10 out of the 13 weeks (20 hours) → required for Pass (P) Grade
+- Actively participating in the worksheet discussion time and answering questions during the lab notebook time
+
+### Lab prep (0.5 hr/week)
+
+- Work through the lab assignment
+- Discussion worksheet solutions provided
+
+### Pedagogy Practice/Reflection (0.5 hr/week)
+
+- Weekly written check-ins
+- General meetings/professional development
+
+### Meetings
+
+- Meetings with TA
+- Pedagogy lessons for the upcoming weeks
+
+## Tutor
+
+### Returning Tutors (8 hours)
+
+#### Grading (2)
+
+- Read grading rubrics
+- Grading assignments
+- Handling regrades
+
+#### Two tutoring sections (2)
+
+#### Preparation (1)
+
+- Review material being covered in lectures that week
+- Tutoring section worksheet
+- Weekly homework/projects
+
+#### Office hours (1)
+
+#### Flexible hour (1)
+
+- Midterm proctoring, prep, etc.
+
+#### Staff meeting (1)
+
+### New Tutors (8 hours)
+
+#### Grading (2)
+
+- Read grading rubrics
+- Grading assignments
+- Handling regrades
+
+#### Preparation (1)
+
+- Review material being covered in lectures that week
+- Tutoring section worksheet
+- Weekly homework/projects
+
+#### Office hours (2)
+
+#### GSI-shadowed tutoring section (1)
+
+#### Flexible hour (1)
+
+- Midterm proctoring, prep, etc.
+
+#### Staff meeting (1)
+
+## uGSIs (Undergraduate Student Instructors)
+
+### Lead uGSI (20)
+
+#### One lab section (2)
+
+#### Tutor mentoring/Office hours (1)
+
+#### Preparation (2)
+
+- Review material being covered in lectures that week
+- Lab discussion worksheet
+- Work through/familiarize self with the lab assignment
+- Weekly homework/project
+
+#### Staff meeting (1)
+
+#### Other (2, spread out through the semester)
+
+- Proctoring for exams
+- Helping at review sessions or guerrilla sections
+
+#### Primary team (12)
+
+- Delegating/managing their team
+- Varies per role
+
+### uGSI, returning (8)
+
+#### Lab section (2)
+
+#### Office hours (1)
+
+#### Preparation (2)
+
+- Review material being covered in lectures that week
+- Lab discussion worksheet
+- Work through/familiarize self with the lab assignment
+- Weekly homework/project
+
+#### Staff meeting (1)
+
+#### Additional role (1)
+
+- Lead TA will delegate roles, should work out to roughly 1 hour a week, but varies per team
+
+#### Other (1, spread out through the semester)
+
+- Proctoring and grading for exams
+- Lab assistant management
+
+### uGSI, new (8)
+
+New uGSIs are only hired in the Fall semester to be part of Data 8 course staff. In the Spring semester, all GSIs have roles and responsibilities equal to those for returning uGSIs.
+
+#### Lab section (2)
+
+#### Tutor mentoring/Office hours (1)
+
+#### Staff meeting (1)
+
+#### Pedagogy/New GSI meeting (1)
+
+#### Preparation (2)
+
+- Review material being covered in lectures that week
+- Lab discussion worksheet
+- Work through/familiarize self with the lab assignment
+- Tutoring section worksheet
+- Weekly homework/project
+
+#### Other (1, spread out through the semester)
+
+- Proctoring and grading for exams
+- Lab assistant management
+
+## uGSI Teams
+
+Each uGSI (new or returning) is assigned to one of the following teams:
+
+### New GSI Support/GSI Support
+
+- Run weekly new GSI meetings, check-ins with new GSIs
+- "Lost student" support like connecting students to GSIs
+
+### Content & Infrastructure
+
+- HW/Project/Lab Development and Release
+- Infrastructure (Website + Jupyter support)
+
+### Grading
+
+- Autograder wrangling
+- Maintaining student grades, handling regrades
+
+### Lab Logistics
+
+- LA Hiring/evaluations
+- Lab assignments, lab shadowing
+
+### Tutor Support
+
+- Tutor management and logistics
+- Lead weekly tutor meetings
+
+### Pedagogy
+
+- Assignment creation, exam writing
+- Help new GSIs/tutors teach
+
+---
+
+Page: Data 8 › Notebook Platforms
+Source: https://ucb-dsus-adopters.github.io/courses/data8/notebook-platforms/
+
+# Data 8 Notebooks in Various Forms
+
+The following are the notebooks used in Data 8 but created for different platforms in the case you are not using a JupyterHub instance. The first line contains a normal set of notebooks with all the data files in the distribution. The second set, marked "-no-footprint", is the exact same notebooks but the data files used in the notebooks are loaded via a URL instead of being stored with the notebooks themselves.
+
+**CodeSpaces:**
+[CodeSpaces](https://github.com/features/codespaces/) is a GitHub programming environment that can be used for Jupyter Notebook rendering. We have links set up to open in CodeSpace on the demonstration page of the materials-fds repository.
+
+- [materials-fds Demo Page](https://www.data8.org/materials-fds/demo.html)
+
+**Colab:**
+[Colab](https://colab.research.google.com/) is the Google-created Jupyter Notebook rendering platform. In order to use Otter Grader with Colab, you need to have the student mount their Google Drive; these notebooks mount the Google Drive for the student.
+
+- [materials-fds-colab](https://github.com/data-8/materials-fds-colab)
+- [materials-fds-colab-no-footprint](https://github.com/data-8/materials-fds-colab-no-footprint)
+
+**Jupyterlite:**
+[Jupyterlite](https://jupyterlite.readthedocs.io/en/stable/) is a relatively new notebook rendering system that works in your local browser -- no server needed, no authentication, and no cost. There are downsides, for one, the student needs to save the notebook regularly to the computer or else it is stored in the browser's cache - if the cache were to be cleared they would lose their work.
+
+Instructions for using Jupyterlite are in the README file for each repository.
+
+- [materials-fds-jupyterlite](https://github.com/data-8/materials-fds-jupyterlite)
+- [materials-fds-jupyterlite-no-footprint](https://github.com/data-8/materials-fds-jupyterlite-no-footprint)
+
+**Binder:**
+[Binder](https://mybinder.readthedocs.io/en/latest/index.html) is a community-driven Jupyter Notebook rendering service. It has some limits including memory, time of inactivity and no long-term storage.
+
+- [materials-fds-binder](https://github.com/data-8/materials-fds-binder)
+- [materials-fds-binder-no-footprint](https://github.com/data-8/materials-fds-binder-no-footprint)
+
+**Otterless (No autograding - just clean Jupyter Notebooks):**
+We removed all the otter-grader cells from the notebooks for those who are not interested in automatic grading.
+
+- [materials-fds-otterless](https://github.com/data-8/materials-fds-otterless/)
+
+---
+
+Page: Data 8 › Authoring Notebooks › Overview
+Source: https://ucb-dsus-adopters.github.io/courses/data8/authoring/
+
+# Authoring Notebooks
+
+There are two use cases we explore in this section:
+
+- [Minor Changes to existing notebooks](minor-changes.md)
+- [Authoring notebooks from scratch](from-scratch.md)
+
+The pages contain screen recordings from 5 to 10 minutes in length breaking down various steps in the process.
+
+---
+
+Page: Data 8 › Authoring Notebooks › Minor Changes
+Source: https://ucb-dsus-adopters.github.io/courses/data8/authoring/minor-changes/
+
+# Minor Changes to existing Otterized Notebooks
+
+Many of the users of Data 8 want to make minor changes to existing notebooks. These changes might include minor changes to problems, changes to numbers used to calculate answers, and possibly even adding questions and datasets.
+
+This screen recording moves through the steps it takes to make these changes and publish the notebooks for your class.
+
+This recording and instructions below assumes a couple of pieces:
+
+- You have already created a private (for instructor materials) and public (for students) repositories in GitHub. (If you have not done this, there is a screen recording [here](from-scratch.md) explaining how.)
+- This also assumes you have access to a JupyterHub or python environment where all the packages are installed, including otter-grader version 4.4.1
+- This also assumes you are not changing the name of the assignment so that any nbgitpuller links you have created for students are still going to work.
+
+:material-play-circle: [Screen Recording (11 min)](https://drive.google.com/file/d/1OsC-iE0_1HXy-y3CXEUWZcb7IGboHbXZ/view?usp=sharing)
+
+Summary of Instructions illustrated in recording:
+
+- Download the private repository containing all the raw notebooks for editing
+- Log into your hub: `https://xxx.cloudbank.2i2c.cloud`
+- Switch to the lab view: `https://.../tree` → `https://.../lab`
+- Create a folder on the hub to put the notebook and files you are working with in - e.g hw03
+- Drag the files you need from your computer related in this example to hw03 into the folder you created on the hub
+- Edit hw03.ipynb
+- Open a Terminal: Verify the otter-grader version: `otter --version`
+- If you don't have otter-grader 4.4.1 install it: `pip install otter-grader==4.4.1`
+- Run otter assign: `otter assign hw03.ipynb ../dist-hw03`
+- Transfer the student notebook to the public repo via upload to GitHub
+- Transfer the changed raw notebook back up to private repo in GitHub
+- Decide where to store the autograder.zip:
+    - leave on the hub
+    - download to your computer
+    - or save to the private repo
+
+---
+
+Page: Data 8 › Authoring Notebooks › From Scratch
+Source: https://ucb-dsus-adopters.github.io/courses/data8/authoring/from-scratch/
+
+# Authoring Notebooks: Start to Finish
+
+Here are a series of recordings that lead through how to author Jupyter Notebooks as well as Otter-Graded based notebooks.
+
+**Part 1:** Setting up your environment — :material-play-circle: [Screen Recording (5 min)](https://drive.google.com/file/d/1JWs35cRRaGbtYlsVGFfFPxE3p26oqZna/view?usp=drive_link)
+
+The first step in authoring is configure the repositories and editing environment you need. In this recording we illustrate:
+
+- the creation of the GitHub Repositories needed for students and instructor materials
+- Uploading notebook and accompanying materials to a JupyterHub in order to facilitate making changes
+
+**Part 2:** Running Otter Assign — :material-play-circle: [Screen Recording (12 min)](https://drive.google.com/file/d/1UfT6zWLygEFX6rV6zUQYrzGmzHPtAoAl/view?usp=sharing)
+
+This part reviews Part 1, assumes the changes you need to make and now we run `otter assign`.
+The video illustrates, from a JupyterHub, the `otter assign` workflow once you have a otterized-notebook ready to be published. After the `otter assign` moment, we copy the student materials and instructor materials into the repositories created in Part 1.
+
+**Part 3:** Distributing Notebook to Students (nbgitpuller links) — :material-play-circle: [Screen Recording (5 min)](https://drive.google.com/file/d/18vD5_SqlQ70uH5n_80qevCgx9E-PCU_k/view?usp=sharing)
+
+If you are going to change the name of a notebook or you have a notebook you created from scratch, you can create special links that allow students to open notebooks seamlessly on a JupyterHub. This recording shows how these links are created via the nbgitpuller Chrome Extension.
+
+**Part 4:** Authoring Jupyter Notebooks (without otter-grader!) — :material-play-circle: [Screen Recording (12 min)](https://drive.google.com/file/d/1HVP-PCc-pY_anBnd7kMe98eL9VZu51WD/view?usp=drive_link)
+
+If you are ambitious and branching out to create your own course or creating new assignments and content in an existing course, you may need to create a Jupyter Notebook that does not include self-grading -- a good example is a Jupyter Notebook used in a lecture that students may follow along with. There is no need for self-checks or instructor grading of these notebooks.
+
+This recording also reviews uploading your notebooks (Part 2) and associated files to GitHub as well as generating the nbgitpuller link for distribution (Part 3).
+
+**Part 5:** Authoring Jupyter Notebooks with Otter-Graded Content — :material-play-circle: [Screen Recording (13 min)](https://drive.google.com/file/d/1DFjz5R9uyKyhNxq9NhYWNz1SrIYH47ao/view?usp=sharing)
+
+This adds onto Part 4, by including examples of Markdown to create otter-graded self-check questions as well as instructor grading questions. This includes assigning points as well as exploring how we might create questions that require students to code, answer short-answer or free-form questions or respond Multiple Choice prompts. The example notebook used in this video can be viewed [in the source repository](https://github.com/ds-modules/open-data-science-courses/blob/main/adoption_courses/data8/authoring/otter-examples.ipynb).
+
+---
+
+Page: Data 8 › Grading › Overview
+Source: https://ucb-dsus-adopters.github.io/courses/data8/grading/
+
+# Grading Otterized Notebooks
+
+There are three ways to grade otterized notebooks. Each page details and provides references:
+
+- [Otter Service Standalone](otter-service-standalone.md)
+- [GradeScope](gradescope.md)
+- [On your computer](local.md)
+
+---
+
+Page: Data 8 › Grading › Otter Service Standalone
+Source: https://ucb-dsus-adopters.github.io/courses/data8/grading/otter-service-standalone/
+
+# Otter Service Standalone
+
+The following screen recording illustrates how to use otter grader standalone to grade your notebooks.
+
+The service is at [https://grader.datahub.berkeley.edu/](https://grader.datahub.berkeley.edu/)
+
+:material-play-circle: [Screen Recording (5 min)](https://drive.google.com/file/d/1-r1kuUutn7ZXl3lSUgBbZAxLFuHoeFPp/view?usp=sharing)
+
+**Step 1:** Authorization
+
+In order to access the service, we need to add your GitHub username to our otter service organization. Once you have been added and accepted the invitation by clicking [here](https://github.com/orgs/otter-service-stdalone) you can use the grader service by logging into your GitHub account.
+
+**Step 2:** Download your student submissions
+
+You can grade a folder of notebooks by compressing the folder into a zip file and then uploading that zip file or you can grade one notebook at a time by uploading the notebook itself.
+
+**Step 3:** Download solution files (autograder.zip)
+
+If you visit our GitHub repository, [materials-fds-private](https://github.com/data-8/materials-fds-private), and browse to the folder, autograder_zips, you will find the solutions to your assignment. Download the autograder.zip.
+
+If you do not have access to this repository, please email us for access.
+
+**Step 4:** Upload the student notebooks and autograder.zip to the service.
+
+In the "Grade" section, upload your autograder.zip and the student submissions from the previous step and press the "Grade Notebooks" button.
+
+![Grade Notebooks by Uploading Files](upload.png)
+
+After you press the "Grade Notebooks" button, a "download" code appears under the button. You will need this code for the next step.
+
+![The Download Code](download-code.png)
+
+**Step 5:** Downloading your results
+
+At this point, you have to wait and guess as to when the notebooks are done being graded. The system takes about one minute per ten notebooks but this can vary. We hope to have an update to the system that will show you how long you have until the process finishes soon.
+
+Once you have waited, you will enter the code from Step 4 into the "Results" section on the right-side of the page and a folder with a log file and csv file will be downloaded. The csv file contains the grades by notebook. If you have problems, the log file may indicate what the problem is.
+
+![Downloading The Grades](downloading-results.png)
+
+---
+
+Page: Data 8 › Grading › GradeScope
+Source: https://ucb-dsus-adopters.github.io/courses/data8/grading/gradescope/
+
+# Grading with GradeScope
+
+**Step 1: Institutional License, GradeScope and Canvas**
+
+GradeScope is a **paid** service that allows instructors to tie assignments back to Canvas. Once an assignment is created in Canvas and in GradeScope, a student uploads their completed notebook to GradeScope, GradeScope grades the notebook and pushes the scores back to the LMS.
+
+**Step 2: Documentation: Canvas and GradeScope Assignment Configuration**
+
+This documentation from [GradeScope](https://help.gradescope.com/article/y10z941fqs-instructor-canvas) details how to configure a GradeScope course and assignments with Canvas.
+
+**Step 3: Documentation: GradeScope Programming Assignments**
+
+This documentation from [GradeScope](https://help.gradescope.com/article/ujutnle52h-instructor-assignment-programming) illustrates how to tie the autograder.zip file to a GradeScope assignment to enable automatic grading. There is also section on combining manual and autograded questions.
+
+Note here, that we have all the autograder.zip files needed for the programming assignments, the configuration of these assignments should be very straight-forward.
+
+---
+
+Page: Data 8 › Grading › Grading Locally
+Source: https://ucb-dsus-adopters.github.io/courses/data8/grading/local/
+
+# Grading Locally
+
+You can grade notebooks on your own machine. The configuration and packages you need to install otter-grader are detailed in the documentation:
+
+- [Installation of otter-grader](https://otter-grader.readthedocs.io/en/v4.4.1/index.html#installation)
+
+The only caveat is that the Data 8 notebooks you are using are configured with otter-grader version 4.4.1 so when you install otter-grader you want to install version 4.4.1:
+`pip install otter-grader==4.4.1`
+
+You will also need to install Docker:
+
+- [Installation of Docker](https://otter-grader.readthedocs.io/en/v4.4.1/index.html#docker)
+
+Once you have installed the components above, we recommend you move through this [tutorial](https://otter-grader.readthedocs.io/en/v4.4.1/tutorial.html). The final step illustrates how to grade.
+
+Finally, the [command line reference](https://otter-grader.readthedocs.io/en/v4.4.1/cli_reference.html#otter-grade) for the command `otter grade` details the various options you have related to grading.
+
+---
+
+Page: Data 8 › Jupyter Notebook Assignments › Overview
+Source: https://ucb-dsus-adopters.github.io/courses/data8/jupyter/
+
+# Jupyter Notebook Assignments
+
+> "The Jupyter Notebook is an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and narrative text. Uses include: data cleaning and transformation, numerical simulation, statistical modeling, data visualization, machine learning, and much more."
+> — [Project Jupyter](https://jupyter.org/)
+
+In Data 8, teaching and student collaboration on the projects is largely carried out with **Jupyter Notebooks**, which allows one to combine narrative and computational content in the same document. Jupyter Notebooks are *runnable*, meaning that students can edit them, interact with them, and generally explore with them *live* on the DataHub. They allow for interactive visualizations and immediate feedback, which are essential in the Data 8 teaching philosophy.
+
+This section covers:
+
+- [Assignments in Data 8](assignments.md)
+- [Distributing Notebooks](distribution.md)
+- [Creating Data 8 Assignments](making-assignments.md)
+
+---
+
+Page: Data 8 › Jupyter Notebook Assignments › Assignments
+Source: https://ucb-dsus-adopters.github.io/courses/data8/jupyter/assignments/
+
+# Assignments in Data 8
+
+The assignments in Data 8 consist of **Labs**, **Homeworks**, and **Group Projects**. Labs are mostly used as a guide through the class material, whereas homeworks and projects are also used for course grading. All of the assignments use a package called [Otter-Grader](https://otter-grader.readthedocs.io/) for auto-grading. This can be used in two primary ways:
+
+1. Public tests are run on the students notebook as the student moves through the material in order to give live feedback and evaluate student answers.
+2. Grading is performed using a suite of public and private tests in order to assign points. This can be done from the command-line of an instructors computer, online at [otter-grader-standalone](https://grader.datahub.berkeley.edu) or using a paid services like [GradeScope](https://gradescope.com).
+
+The latest links to the homeworks can be found in the course page for the current
+semester. For example, the Spring 2025 course can be found [here](http://data8.org/sp25/).
+
+These materials are freely available [here](https://github.com/data-8/materials-fds) and you can find the homeworks for this repository [here](https://github.com/data-8/materials-fds/tree/master/hw).
+
+---
+
+Page: Data 8 › Jupyter Notebook Assignments › Distributing Notebooks
+Source: https://ucb-dsus-adopters.github.io/courses/data8/jupyter/distribution/
+
+# Distributing Notebooks
+
+[nbgitpuller](https://nbgitpuller.readthedocs.io/) links launch students into a notebook on JupyterHub by pulling the assignment from Github. If you are using a JupyterHub instance for your course, we recommend using nbgitpuller links to distribute notebooks to students. If you are running notebooks locally, you should instead distribute assignments through a learning management system (LMS). In this case, after you have uploaded the files to the LMS, students will need to download them and run it locally on their computers.
+
+## What are nbgitpuller links?
+
+nbgitpuller links simplify the assignment distribution process. Rather than downloading files from an external source and then uploading to their personal JupyterHub accounts, users can obtain all files for a given assignment with just one click. When a user clicks on an nbgitpuller link for a particular assignment, all files for the assignment will show up in the user's personal JupyterHub account.
+
+These links can be used with any content stored on GitHub in a public repository. nbgitpuller links can be generated for an entire repository, or a particular file or folder. When a link is clicked, a series of Git commands are run from the user's JupyterHub account, which is why nbgitpuller links must be used with content on GitHub. They cannot be used to pull arbitrary files from sources other than GitHub.
+
+Using these links enables users to immediately interact with publicly available content on GitHub. This is valuable for easy assignment distribution, but also in the broader context of using the open-source content that is available on GitHub. Students do not have to learn Git in order to interact with this content.
+
+## How do nbgitpuller links work?
+
+Here is an nbgitpuller link with the various components highlighted in different colors. The grey portions of the link are needed for formatting and will remain the same for each links. The colored portions will be different for each link. If you are new to GitHub you may want to familiarize yourself with the basics (repositories, branches, etc.) to better understand each component.
+
+![link components](link-components.png)
+
+The above link does the following:
+
+- Clones the repo `ds-modules/SW-282` into the user's account on the JupyterHub at `https://datahub.berkeley.edu`
+- Checks out to the `main` branch (this is the default, but specifiable)
+- Opens the file `lab04/lab04.ipynb` on the `datahub.berkeley.edu` JupyterHub. The full path of this file on the user's JupyterHub account would be `~/SW-282/lab04/lab04.ipynb`.
+
+## Workflow
+
+Here are the basic steps you will need to go through to distribute notebooks and other files.
+
+1. Create a folder with all files for the assignment (notebook, datasets, etc.)
+2. Upload the folder to a public GitHub repository
+3. Generate an nbgitpuller link for the folder using the [nbgitpuller link generator](https://nbgitpuller.readthedocs.io/en/latest/link.html) (more on this below)
+4. Distribute the link to students through a course web page or LMS.
+
+### nbgitpuller Chrome-Extension Link Generator
+
+nbgitpuller links are generated by installing this [chrome-extension](https://chrome.google.com/webstore/detail/nbgitpuller-link-generato/hpdbdpklpmppnoibabdkkhnfhkkehgnc)
+
+A button, in the top-right Extensions section of Chrome, appears when you are browsing a Github repository. It will generate the link for the folder or file you are current viewing. It is a bit easier than the nbgitpuller link generator website detailed below because all you need to do is tell the drop-down what JupyterHub you would like the link to indicate.
+
+![chrome-nbgitpuller](chrome-nbgitpuller.png)
+
+### nbgitpuller Link Generator
+
+nbgitpuller links can be manually created in the format shown above, or can be automatically generated using [this](https://nbgitpuller.readthedocs.io/en/latest/link.html) tool. The nbgitpuller link generator tool allows users to specify a JupyterHub URL and GitHub url as inputs. The tool will generate an nbgitpuller link for the specified GitHub content and JupyterHub.
+
+![nbgitpuller](nbgitpuller.png)
+
+For example, to pull [this repo](https://github.com/ds-modules/SW-282/tree/master/lab04/lab04.ipynb) into the JupyterHub at `https://datahub.berkeley.edu`, we would fill out the nbgitpuller link generator with:
+
+1. Fill in the JupyterHub URL field with `https://datahub.berkeley.edu`
+2. Paste the GitHub URL **to the repo** in the Git Repository URL field: `https://github.com/ds-modules/SW-282`
+3. Leave the Branch field blank, because it defaults to `master`
+4. Fill in the File to Open field with the path to the file: `lab04/lab04.ipynb`
+
+After finishing these steps, the link in the grey text box will be your nbgitpuller link.
+
+### An important note
+
+The technology behind nbgitpuller links, called nbgitpuller, pulls _all files_ from a repo into the user's JupyterHub account. This means that **you should not store unfinished materials and answer keys in the same repo as published assignments**. Any nbgitpuller link for a published assignment would also distribute the unfinished materials and answer keys to the students, which you probably do not want. Instead, **we recommend that you use a public repo for published assignments and a private repo for unfinished materials and answer keys**.
+
+---
+
+Page: Data 8 › Jupyter Notebook Assignments › Creating Assignments
+Source: https://ucb-dsus-adopters.github.io/courses/data8/jupyter/making-assignments/
+
+# Creating Data 8 Assignments
+
+Screen recordings with examples and more details on the process of creating and editing notebooks is found in the [Authoring Notebooks](../authoring/index.md) section.
+
+Assignments in Data 8 are created in [Otter-Grader-based](https://otter-grader.readthedocs.io/en/v4.4.1/) format. Otter-Grader parses a parent notebook containing questions, solutions, and tests to creates two distribution directories: one with solutions and all tests for automatic grading and a second with no solutions and only public tests for students. Otter-Grader also includes utilities to generate filtered LaTeX PDFs of students' notebooks to ease the process of manually grading written questions.
+
+## Writing Your Own Assignments
+
+Otter-Grader makes writing your own assignments very easy by providing tools to parse simple markdown yaml-format in a parent notebook. To create a question, add a YAML-formatted metadata block to the end of the Markdown cell for that question to define some configurations for it. An example question cell might contain:
+
+```text
+# BEGIN QUESTION
+name: q1
+points: 2
+Question 1. Write a function called sieve that takes in a positive integer n and returns a set of the prime numbers less than or equal to n. Use the Sieve of Eratosthenes to find the primes.
+```
+
+The `BEGIN QUESTION` block contains the mandatory parameter `name` and two optional parameters, `manual` and `points`.
+
+Immediately after the question cell should be a solution cell.
+
+```python
+# BEGIN SOLUTION
+def sieve(n):
+    """
+    Generate a set of prime numbers less than or equal to a positive integer.
+    """
+    # BEGIN SOLUTION
+    is_prime = [True for _ in range(n + 1)]
+    p = 2
+    while p ** 2 <= n:
+        if is_prime[p]:
+            for i in range(p ** 2, n + 1, p):
+                is_prime[i] = False
+        p += 1
+
+    is_prime[0]= False
+    is_prime[1]= False
+
+    return set(i for i in range(n + 1) if is_prime[i])
+    # END SOLUTION
+# END SOLUTION
+```
+
+Using specially-formatted Python comments, otter-grader can parse the solution cell and replace lines with ellipsis or other user-defined prompts (this behavior is described in more detail in the otter-grader docs, linked below).
+
+After the solution cell comes zero or more test cells, denoted by a beginning `# BEGIN TESTS` annotation, finishing with an ending `# END TESTS` annotation, and between these two lines functions that test the code. These functions' names begin with `test_` and are marked as `# HIDDEN` if appropriate. The `# IGNORE` lines provide functionality for the grader to call the test functions appropriately.
+
+```python
+# BEGIN TESTS
+def test_low_primes(sieve):
+    assert sieve(1) == set()
+    assert sieve(2) == {2}
+    assert sieve(3) == {2, 3}
+
+test_low_primes(sieve)  # IGNORE
+# HIDDEN
+def test_higher_primes(sieve):
+    assert sieve(20) == {2, 3, 5, 7, 11, 13, 17, 19}
+    assert sieve(100) == {2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97}
+
+test_higher_primes(sieve)  # IGNORE
+# END TESTS
+# END QUESTION
+```
+
+These cells will have their outputs parsed by otter-grader to generate the otter-formatted test files needed for autograding. The otter-grader docs [tutorial](https://otter-grader.readthedocs.io/en/latest/tutorial.html) describes how to call otter-grader to parse the notebook.
+
+Once you have run otter-grader, you're ready to distribute your assignment to students! The `student` subdirectory of your output directory will contain the version of the notebook for students (with solutions removed and only public tests) and the `autograder` subdirectory the version *with* solutions and hidden tests.
+
+For more information, check out the [otter-grader documentation](https://otter-grader.readthedocs.io/en/v4.4.1/).
+
+## Best Practices for Autograder Tests
+
+There are several nuances to writing good autograder tests. While Otter-Grader does abstract away the doctest format required for writing them from scratch, there are some details that shouldn't be overlooked. [Writing Autograder Tests](https://autograder-tests.rtfd.io) is a guide on best practices for writing Pythonic autograder tests and will help you think through the best ways to write tests in your notebook.
+
+---
+
+Page: Data 8 › Labs & Discussions › Overview
+Source: https://ucb-dsus-adopters.github.io/courses/data8/labs/
+
+# Worksheets and Discussions
+
+So far in this guide, we have gone over the [Syllabus and Lectures](../syllabus/index.md), as well as the [Jupyter Notebook Environment](../jupyter/index.md) and the hosting of assignments and projects. This section will cover the other forms of engagement between course staff and the students: **labs and discussions**.
+
+There are two forms of in-person meetings outside of lecture:
+
+1. [Labs](lab-sections.md): Students meet in lab section, which are sections composed with ~30 students, one or two uGSIs.
+2. [Tutor-Led Sections and Office Hours](tutors.md): Students meet with Tutors, who are hired for about 8 hours per week, to ask questions and gain more practice on the current or previous week's topics in lecture. These meetings are typically held in small groups (typically around 5 students per 1 tutor), and provide the most personal and specialized form of instruction. For help with problem sets and projects, tutors and uGSIs lead Office Hours, with each Office Hours session lasting one hour each.
+
+---
+
+Page: Data 8 › Labs & Discussions › Lab Sections
+Source: https://ucb-dsus-adopters.github.io/courses/data8/labs/lab-sections/
+
+# Lab Sections
+
+Lab sections provide an opportunity for students to apply the current week's lecture topics and gain first-exposure to the technical coding required to complete homework and project assignments. Each lab section lasts roughly 2 hours each.
+
+Lab sections are mandatory sections for each student to attend, and a student's attendance is factored into the final grade. The structure of each lab is explained in more detail below.
+
+## Announcements
+
+The first few minutes of each class are taken to announce any upcoming deadlines, as well as important course logistics such as debugging issues or frequently asked questions on midterms.
+
+## Mini-Discussion Lecture and Worksheet
+
+Next, the uGSI (Undergraduate Student Instructor) leading the current section leads a discussion recapping the lecture content of that week. This is typically supplemented by a lab worksheet, which are physical sheets meant to act as practice for solving conceptual questions that would typically show up on exams. At Berkeley, these are typically not graded, but it can be at the discretion of the instructor.
+
+!!! note
+
+    Lab worksheets are hidden and NOT accessible publicly. To request access to lab worksheets,
+    please contact our team at [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu)
+
+## Lab Assignment
+
+Finally, the last hour of the lab is reserved for students to work on that week's lab assignment. These assignments are graded on completion, which is checked through [OkPy](https://okpy.org/), similarly to homeworks and projects. In order to get credit for the lab, students are required to complete the lab and show the graded notebook to either the uGSI of the section, or an Academic Intern.
+
+---
+
+Page: Data 8 › Labs & Discussions › Tutors & Office Hours
+Source: https://ucb-dsus-adopters.github.io/courses/data8/labs/tutors/
+
+# Tutor Sessions and Office Hours
+
+*The following text is adopted from the "UC Berkeley Data 8 Tutor Handbook" written by Jiayi Huang.*
+
+## Tutoring Sessions
+
+A tutor's main responsibility is to teach the students in each session. These sessions run about 1 hour long, are composed of 1 tutor and roughly 5 or so students. The ultimate goal of each session is to cement a solid understanding of the previous week's lecture topics.
+
+## Office Hours
+
+Office hours are sessions, typically 1-2 hours long, in which questions from students on homeworks, projects, and conceptual lecture questions, are answered by the uGSIs, tutors, and professors. Each year, the weekly office hours schedule is listed as part of the official course webpage. The page for [Spring 2020 is listed here](http://data8.org/sp20/office-hours.html).
+
+Hosting office hours requires preparation, patience, efficiency, and understanding. The goal of office hours is not to get a student to the solution, but to give them a better understanding of the problem.
+
+---
+
+Page: Data 8 › Connectors & Modules
+Source: https://ucb-dsus-adopters.github.io/courses/data8/connectors-modules/
+
+# Connectors & Modules
+
+## Connector courses
+
+Connectors are one or two-unit courses which give students an in-depth introduction into the use of the data science toolkit and concepts in a particular field. Connector courses vary every semester, but are usually within the domain of social sciences. Connectors are not an official part of Data 8, though they play a crucial role in the data science education ecosystem with the DSEP (Data Science Education Program). Students are encouraged to take them together with Data 8 or a semester after they take Data 8.
+
+For more information about connector courses, check out [The Data Science Connector Courses Page](https://data.berkeley.edu/education/connectors).
+
+We have also created a webpage to interact with some of our featured connectors on the [Connectors Showcase Page](https://ds-connectors.github.io/).
+
+## Modules
+
+Modules are short explorations into data science that can be implemented into (almost) any class on campus. Modules allow students to explore a data set relevant to their course with the help of the data science toolkit.
+
+Like connectors, modules vary widely, and can be customized to fit each instructor's need and objective for the course. A module might include one or two lectures on analyzing course-relevant data and learning how to interpret the graphs, or they can be a set of labs in which students will learn the basics of programming and statistics which they can apply to their field of studies. Some modules also include a final class project run completely within Jupyter Notebooks.
+
+Modules allow students from different fields of studies to get familiarized with the foundations of data analysis.
+
+You can learn more about the modules the DSEP Team has created over the years on the [Modules webpage](https://data.berkeley.edu/education/modules).
+
+We have also created a webpage to interact with some of our featured modules on the [Modules Showcase Page](https://ds-modules.github.io/).
+
+## Creating Your Own Module or Connector
+
+The Data Science Education Program has created a separate [Creating a Module/Connector Curriculum Guide](https://ds-modules.github.io/curriculum-guide/) on how Berkeley professors can create modules/connectors based on Data 8. However, professors from other universities/colleges may find it useful to read through the guide to brainstorm ideas on how to bring Data 8 concepts to specific disciplines, and the infrastructure required to do so.
+
+---
+
+Page: Data 8 › Useful Links
+Source: https://ucb-dsus-adopters.github.io/courses/data8/useful-links/
+
+# Useful Links
+
+- All resources related to Data Science at Berkeley can be found [here](https://data.berkeley.edu/)
+- To see other schools that have a Data Science Program, follow [this link](https://docs.google.com/spreadsheets/d/1ycAN3V9O4lg8MwczpTj8kDgNts7vA61R23LwF1atvRw/edit#gid=1343969407)
+- If you want to learn how to use the datascience package, you can find the documentation [here](http://data8.org/datascience/)
+- The Data Science Education Program hosts an Annual National Workshop on Data Science Education, you can find more information about it [on this website](https://data.berkeley.edu/2024workshop)
+
+---
+
+Page: Data C88C
+Source: https://ucb-dsus-adopters.github.io/courses/data88c/
+
+<div class="course-hero course-hero--data88c" markdown>
+![Data C88C](../assets/data88c_logo.png){ .hero-logo }
+# Data C88C: Computational Structures in Data Science
+</div>
+
+Data C88C, "Computational Structures in Data Science," is UC Berkeley's follow-on to
+Data 8 for students who want a deeper grounding in programming. It covers functions and
+higher-order functions, recursion and tree recursion, abstract data types, object-oriented
+programming, linked lists and trees, iterators and generators, efficiency, and SQL. The
+course is organized as 19 modules of short lecture videos, each with slides, a quiz, and
+(for most modules) a Jupyter lab notebook. The full set of materials is available to adopt.
+
+- Optional textbook: [Composing Programs](https://composingprograms.com/3ed/)
+- Labs as a Jupyter Book: [edx-berkeley.github.io/88C-student](https://edx-berkeley.github.io/88C-student/)
+- Browse notebooks in your browser: [Data C88C xeus-lite](https://ucb-dsus-adopters.github.io/materials-csds/)
+- Public student materials: [ucb-dsus-adopters/materials-csds](https://github.com/ucb-dsus-adopters/materials-csds)
+
+!!! tip "Quick start"
+
+    - Complete the [Data C88C Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSfwW-Q_qvF7OAxztiqLS0dTVreW4nAP8iFLcgUyinjPAsZZKQ/viewform)
+    - Fork the [student materials](https://github.com/ucb-dsus-adopters/materials-csds)
+    - Download the [Canvas shell template](https://drive.google.com/file/d/1WXTyPlBnTU4UV2D3EJyRigyfHQOjk-in/view?usp=sharing)
+    - Run the [Canvas JupyterHub rewriter](https://ucb-dsus-adopters.github.io/tools/canvas-rewriter/)
+    - Upload to Canvas
+    - Grade with Otter
+
+## 1. Get access
+
+Create a [GitHub account](https://github.com/signup) if needed, then complete the
+[Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSfwW-Q_qvF7OAxztiqLS0dTVreW4nAP8iFLcgUyinjPAsZZKQ/viewform). Fork the student materials at
+[ucb-dsus-adopters/materials-csds](https://github.com/ucb-dsus-adopters/materials-csds), and accept the invitations to the
+private solutions repository ([ucb-dsus-adopters/materials-csds-private](https://github.com/ucb-dsus-adopters/materials-csds-private)) and
+the [Otter Service Standalone org](https://github.com/orgs/otter-service-stdalone).
+
+**Screen recording: forking the student materials**
+
+<!-- Shared block: walkthrough video for forking the student materials. -->
+<div class="video-wrapper">
+<button type="button" class="lite-youtube" data-youtube-id="UV6SxzSldfU" data-title="Forking the student materials" style="background-image: url('https://i.ytimg.com/vi/UV6SxzSldfU/hqdefault.jpg')">
+<span class="lite-youtube__play" aria-hidden="true"></span>
+<span class="lite-youtube__label">Play video: Forking the student materials</span>
+</button>
+</div>
+
+## 2. Set up Canvas
+
+
+Download the [Data C88C Canvas template](https://drive.google.com/file/d/1WXTyPlBnTU4UV2D3EJyRigyfHQOjk-in/view?usp=sharing).
+
+
+The template includes a home page, one overview page per module, a page for every lecture
+video with its slides and transcript, a quiz for each module, and a link to each lab that
+opens in JupyterHub.
+
+### Point labs at your JupyterHub
+
+<!-- Shared block: point Canvas assignment links at the adopter's JupyterHub.
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+!!! tip "Canvas JupyterHub rewriter: quick start"
+
+    - Open the [Canvas JupyterHub rewriter](https://ucb-dsus-adopters.github.io/tools/canvas-rewriter/)
+    - Upload your Canvas template (`.zip` or `.imscc` file)
+    - Enter your JupyterHub URL (e.g., `datahub.berkeley.edu/hub` or your institution's hub URL)
+    - Enter your **fork** of the student materials. Fork
+      [ucb-dsus-adopters/materials-csds](https://github.com/ucb-dsus-adopters/materials-csds) first, then use your fork URL
+      (e.g., `https://github.com/YOUR_GITHUB_USERNAME/materials-csds`)
+    - Scan and preview to see how links will change
+    - Confirm links point to your hub and your fork, then rewrite and download
+
+!!! note "When do you need this?"
+
+    The default template links assignment URLs to `datahub.berkeley.edu`. If your institution
+    uses a different JupyterHub, run the template through the rewriter **before** importing
+    into Canvas so assignment links open on your hub and pull notebooks from your fork, not
+    the upstream Berkeley repo. A video walkthrough is below.
+
+<div class="video-wrapper">
+<button type="button" class="lite-youtube" data-youtube-id="xbvQF5HmwUw" data-title="JupyterHub rewriter walkthrough" style="background-image: url('https://i.ytimg.com/vi/xbvQF5HmwUw/hqdefault.jpg')">
+<span class="lite-youtube__play" aria-hidden="true"></span>
+<span class="lite-youtube__label">Play video: JupyterHub rewriter walkthrough</span>
+</button>
+</div>
+
+### Import into Canvas
+
+<!-- Shared block: import the common cartridge into Canvas.
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+We recommend importing the cartridge into a **new** Canvas course. After the first
+import, **copy that course inside Canvas** from term to term instead of re-importing
+the cartridge into an existing shell (re-importing can duplicate items that do not
+share the same internal IDs).
+
+- Create a new course: Settings → Start a new course, name it (e.g., "Data C88C")
+- Go to **Import Course Content** from the course menu
+- Select **Common cartridge 1.x package** as the content type
+- Upload the `.imscc` file (the rewritten file from the rewriter step, or the original
+  template if using `datahub.berkeley.edu`)
+- Upload **all** content for this initial import
+- Wait for the import: Status will show "queued" then "running" with a progress bar
+- **Verify the links.** After import, click on an assignment (e.g., Homework 1) and
+  check the link in the bottom-left corner of your browser. It should show your
+  JupyterHub URL. Click through to confirm the notebook loads correctly
+
+<div class="video-wrapper">
+<button type="button" class="lite-youtube" data-youtube-id="tsi-z_cf8Pc" data-title="Uploading the Canvas template" style="background-image: url('https://i.ytimg.com/vi/tsi-z_cf8Pc/hqdefault.jpg')">
+<span class="lite-youtube__play" aria-hidden="true"></span>
+<span class="lite-youtube__label">Play video: Uploading the Canvas template</span>
+</button>
+</div>
+
+!!! note "What's in the Canvas shell"
+
+    The Canvas shell includes:
+
+    - Reading assignments embedded as quizzes (ensures student engagement)
+    - Week-by-week course structure
+    - Pre-configured assignment links
+    - Gradebook setup
+
+!!! tip "Other LMS platforms"
+
+    If you're not using Canvas, the lab notebooks are platform-independent and can be
+    linked from any LMS.
+
+## 3. Student workflow
+
+<!-- Shared block: how students interact with assignments. Identical across courses. -->
+Here is how students will interact with assignments:
+
+1. **Access:** Students log into Canvas and click on an assignment link
+2. **Open notebook:** The notebook opens in JupyterHub (in a new tab)
+3. **Work:** Students complete the notebook, checking answers as they go
+4. **Export:** Students use the "export" cell at the bottom to download their completed notebook
+5. **Submit:** Students upload the downloaded file to Canvas
+
+## 4. Grade with Otter
+
+<!-- Shared block: grade notebooks with Otter Service Standalone (web-based).
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+The Otter Service Standalone is a web-based service for grading notebooks, with no local
+installation required. The service is available at [https://grader.datahub.berkeley.edu/](https://grader.datahub.berkeley.edu/).
+
+!!! tip "In-browser version"
+
+    [Otter Service In-Browser](https://ucb-dsus-adopters.github.io/tools/otter-grader/) runs the same grading entirely in your
+    browser. Upload the `autograder.zip` from Step 3 and your submissions from Step 2, and
+    the grades CSV downloads directly, with no authorization or download code. The hosted
+    service and the steps below remain available.
+
+:material-play-circle: [Screen recording: grading walkthrough (5 min)](https://drive.google.com/file/d/1-r1kuUutn7ZXl3lSUgBbZAxLFuHoeFPp/view)
+
+**Step 1: Authorization.** To access the service, we add your GitHub username to our
+Otter service organization. Once you have been added, accept the invitation by opening
+the [otter-service-stdalone organization](https://github.com/orgs/otter-service-stdalone), then log in to the
+grader with your GitHub account.
+
+**Step 2: Download your student submissions.** Export submissions from Canvas. You can
+grade a folder of notebooks by compressing it into a zip file and uploading that, or
+grade one notebook at a time by uploading the notebook itself.
+
+**Step 3: Download the solution files (`autograder.zip`).** In the private solutions
+repository ([ucb-dsus-adopters/materials-csds-private](https://github.com/ucb-dsus-adopters/materials-csds-private)), browse to the
+`autograder_zips` folder and download the `autograder.zip` for the assignment you are
+grading. If you do not have access yet, complete the
+[Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSfwW-Q_qvF7OAxztiqLS0dTVreW4nAP8iFLcgUyinjPAsZZKQ/viewform) or email
+[ds-help@berkeley.edu](mailto:ds-help@berkeley.edu).
+
+**Step 4: Upload and grade.** In the "Grade" section, upload your `autograder.zip` and
+the student submissions, then press **Grade Notebooks**. A "download" code appears under
+the button. You will need it for the next step.
+
+**Step 5: Download your results.** The system grades roughly one minute per ten
+notebooks. When it finishes, enter the code from Step 4 into the "Results" section and a
+folder with a log file and a CSV file downloads. The CSV contains the grades by
+notebook; if anything fails, check the log file first.
+
+
+### Instructor grading checklist
+
+<!-- Shared block: instructor GitHub access + grading handoff.
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+1. **Download student submissions:** Export all submissions from Canvas onto your machine.
+2. **Get solutions:** Log into the private solutions repository
+   ([ucb-dsus-adopters/materials-csds-private](https://github.com/ucb-dsus-adopters/materials-csds-private)), navigate to the
+   `autograder_zips` folder, and download the `autograder.zip` for the assignment you are
+   grading.
+3. **Grade automatically:** Log into the grader at
+   [https://grader.datahub.berkeley.edu/](https://grader.datahub.berkeley.edu/) with your GitHub username and grade the
+   submissions (see [Otter Autograding](/how-to-adopt/autograding/)).
+4. **Import grades:** Upload the CSV file with grades back to Canvas.
+
+!!! warning "Please do not distribute solutions"
+
+    Access to ucb-dsus-adopters/materials-csds-private is granted on the condition that solutions are
+    not redistributed. This protects the integrity of the course materials for every
+    adopting institution.
+
+## Explore the materials in your browser
+
+<!-- Shared block: browser-based course calendar (xeus-lite).
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+The full course calendar is also available as an in-browser notebook preview, with links
+to slides, worksheets, and videos where available. It runs the notebooks directly in your
+browser (xeus-lite), so it is handy for previewing the materials. It is not meant for
+active classroom use, but it is a quick way to explore what the course covers.
+
+[Browse Data C88C notebooks in your browser](https://ucb-dsus-adopters.github.io/materials-csds/)
+
+## License
+
+The Data C88C student materials are licensed under
+[Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
+See [Understanding Licenses](../how-to-adopt/licenses.md) for how to read these terms.
+
+## Need help?
+
+Email [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu) or see [Support](../how-to-adopt/support.md).
+
+---
+
+Page: Data 100
+Source: https://ucb-dsus-adopters.github.io/courses/data100/
+
+<div class="course-hero course-hero--data100" markdown>
+![Data 100](../assets/data100_logo.png){ .hero-logo }
+# Data 100: Principles and Techniques of Data Science
+</div>
+
+!!! info "Adoption materials in progress"
+
+    A full Data 100 adoption package is actively being developed. Public student materials and
+    instructor resources are available now; the standardized
+    [adoption workflow](../how-to-adopt/index.md) will apply once the package is complete.
+
+Data 100 is UC Berkeley's upper-division "Principles and Techniques of Data Science"
+course, building on Data 8 with deeper coverage of the data science lifecycle, modeling,
+and machine learning.
+
+## Materials
+
+- Course site: [ds100.org](https://ds100.org)
+- Course notes: [ds100.org/course-notes](https://ds100.org/course-notes/)
+- Optional supplementary textbook:
+  [Learning Data Science](https://learningds.org/intro.html)
+- **Public student materials:**
+  [DS-100/sp25-student](https://github.com/DS-100/sp25-student)
+- **Private instructor repo** (solutions and instructor materials):
+  [DS-100/materials-ptds-private](https://github.com/DS-100/materials-ptds-private) — complete the
+  [Data 100 Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSeG18jZY-SnK7kZc1av2fbSrBc6Y7BgBA1otguuOlyBc7IJyw/viewform) for access.
+
+## Get started
+
+Interested in adopting Data 100? Complete the
+[Data 100 Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSeG18jZY-SnK7kZc1av2fbSrBc6Y7BgBA1otguuOlyBc7IJyw/viewform) or email
+[ds-help@berkeley.edu](mailto:ds-help@berkeley.edu) and we'll help you get started.
+
+---
+
+Page: ECC CSCI 9
+Source: https://ucb-dsus-adopters.github.io/courses/csci9/
+
+<div class="course-hero course-hero--ecc" markdown>
+![El Camino College](../assets/ecc.png){ .hero-logo }
+# El Camino College CSCI 9: Practical Data Science
+</div>
+
+!!! note "Not a UC Berkeley course"
+
+    This course originates from [El Camino College](http://catalog.elcamino.edu/preview_course_nopop.php?catoid=12&coid=25255), not UC Berkeley.
+    It is a collaboration with
+    [UC Berkeley Data Science Modules](https://ds-modules.github.io/ecc-textbook/ecc-calenviroscreen/)
+    and is included here because it uses the same open-source infrastructure and adoption
+    workflow as the Berkeley courses on this site.
+
+!!! info "Adoption materials in progress"
+
+    A full adoption package is actively being developed. Public student materials and
+    instructor resources are available now; the standardized
+    [adoption workflow](../how-to-adopt/index.md) will apply once the package is complete.
+
+## Materials
+
+- **CSCI 9 Textbook:**
+  [ds-modules.github.io/ecc-cs9-textbook](https://ds-modules.github.io/ecc-cs9-textbook/)
+- **Data Science Modules:**
+  [ds-modules.github.io/ecc-textbook](https://ds-modules.github.io/ecc-textbook/ecc-calenviroscreen/)
+- **Browse notebooks in your browser:**
+  [El Camino College CSCI 9: Practical Data Science xeus-lite](https://ds-modules.github.io/cs9-xeus-lite/)
+- **Public student materials:**
+  [eccdatascience/csci9-sp26-student](https://github.com/eccdatascience/csci9-sp26-student)
+- **Private instructor repo** (solutions and course-development materials):
+  [ds-modules/cs-9-dev](https://github.com/ds-modules/cs-9-dev). To request access, complete the
+  [CSCI 9 Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLScla1CwVQoBl17eVJjnf5sWLq4bKYIZeiA6Ra_HNZD-o95_JA/viewform).
+
+## Explore the materials in your browser
+
+<!-- Shared block: browser-based course calendar (xeus-lite).
+     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
+The full course calendar is also available as an in-browser notebook preview, with links
+to slides, worksheets, and videos where available. It runs the notebooks directly in your
+browser (xeus-lite), so it is handy for previewing the materials. It is not meant for
+active classroom use, but it is a quick way to explore what the course covers.
+
+[Browse El Camino College CSCI 9: Practical Data Science notebooks in your browser](https://ds-modules.github.io/cs9-xeus-lite/)
+
+## Get notified
+
+Interested in adopting this course? Complete the
+[CSCI 9 Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLScla1CwVQoBl17eVJjnf5sWLq4bKYIZeiA6Ra_HNZD-o95_JA/viewform) or email
+[ds-help@berkeley.edu](mailto:ds-help@berkeley.edu) and we'll help you get started.
+
+---
+
+Page: Overview
+Source: https://ucb-dsus-adopters.github.io/modules/
+
+<div class="hero--section" markdown>
+
+# Modules
+
+Standalone Jupyter notebooks you can drop into an existing course - no full course adoption required.
+
+</div>
+
+Modules are self-contained notebooks on specific topics (ethnic studies, AI, calculus,
+chemistry, and more). They are designed to fit into your existing classroom, regardless of
+discipline.
+
+<div class="grid cards cards-2x2" markdown>
+
+-   ![Cal-ICOR](../assets/cal-icor-mark.png#only-light){ .card-logo }![Cal-ICOR](../assets/cal-icor-mark-dark.png#only-dark){ .card-logo } **[Cal-ICOR Modules](cal-icor.md)**
+
+    ---
+
+    An inter-segmental effort to bring computational notebooks into courses across
+    California higher education. Instructors can contribute and adopt notebooks.
+
+-   ![DSUS](../assets/dsus_modules.png){ .card-logo } **[Data Science Modules](ds-modules.md)**
+
+    ---
+
+    Multidisciplinary Jupyter notebooks developed by UC Berkeley DSUS. Topics span ethnic
+    studies, AI, calculus, chemistry, and more.
+
+</div>
+
+---
+
+Page: Cal-ICOR
+Source: https://ucb-dsus-adopters.github.io/modules/cal-icor/
+
+<div class="course-hero course-hero--cal-icor" markdown>
+![Cal-ICOR](../assets/cal-icor-mark-dark.png){ .hero-logo }
+# Cal-ICOR Modules
+</div>
+
+[Cal-ICOR](https://www.cal-icor.org/) (California Interactive Computing Open Resource) is an effort to bring computational notebooks into courses across California
+higher education.
+
+## Materials
+
+- **Cal-ICOR Modules Textbook:**
+  [cal-icor.github.io/textbook](https://cal-icor.github.io/textbook/) - instructions for
+  contributing and adopting notebooks are included in the textbook.
+- **Materials share-out:**
+  [cal-icor.org/materials](https://www.cal-icor.org/materials/)
+- **Calculus resources:**
+  [github.com/cal-icor/calculus](https://github.com/cal-icor/calculus) - Jupyter notebooks
+  for instructors teaching Calculus.
+
+## How to adopt
+
+Instructors who use Jupyter notebooks can add their own notebooks to the Cal-ICOR
+collection. The [Cal-ICOR textbook](https://cal-icor.github.io/textbook/) has instructions
+on how to download and contribute modules.
+
+## Contact
+
+Questions about Cal-ICOR? Email [calicor@berkeley.edu](mailto:calicor@berkeley.edu) or
+fill out the [interest form](https://forms.gle/fH5HSAqzDyGpKVXs6). You can also reach
+Cal-ICOR through their [contact page](https://www.cal-icor.org/contact/).
+
+---
+
+Page: Data Science Modules
+Source: https://ucb-dsus-adopters.github.io/modules/ds-modules/
+
+<div class="course-hero course-hero--ds-modules" markdown>
+![Data Science Modules](../assets/dsus_modules.png){ .hero-logo }
+# Data Science Modules
+</div>
+
+[UC Berkeley Data Science Modules](https://ds-modules.github.io/DS-Modules/) are
+multidisciplinary Jupyter notebooks that can fit into your classroom regardless of subject
+area. Topics span ethnic studies, AI, calculus, chemistry, and more.
+
+## El Camino College x UC Berkeley collaboration
+
+The modules shared here are the result of a collaboration between El Camino College and
+UC Berkeley's Division of Computing, Data Science, and Society (CDSS). Faculty at El Camino
+College worked with UC Berkeley's Data Science Undergraduate Studies (DSUS) team to adapt
+and develop notebooks that bring data science into courses across disciplines. The
+[modules textbook](https://ds-modules.github.io/ecc-textbook/) is the primary output of
+this collaboration, with notebooks covering topics like CalEnviroScreen environmental
+justice data, AI, calculus, chemistry, and ethnic studies.
+
+This partnership serves as a model for how community colleges and research universities can
+co-develop open educational resources that work in both settings.
+
+## Materials
+
+- **Data Science Modules:**
+  [ds-modules.github.io/DS-Modules](https://ds-modules.github.io/DS-Modules/) -
+  the full collection of UC Berkeley Data Science Modules.
+- **El Camino College x UC Berkeley Modules Textbook:**
+  [ds-modules.github.io/ecc-textbook](https://ds-modules.github.io/ecc-textbook/) -
+  modules developed through the ECC collaboration, with instructions on how to download
+  and use the notebooks.
+
+## How to adopt
+
+The [modules textbook](https://ds-modules.github.io/ecc-textbook/) has instructions on how
+to download the notebooks into your course. Modules are self-contained, so you can pick the
+ones that fit your curriculum without adopting a full course.
+
+## Contact
+
+Questions about adopting Data Science Modules? Email
+[jedwin321@berkeley.edu](mailto:jedwin321@berkeley.edu).
+
+---
+
+Page: FAQ
+Source: https://ucb-dsus-adopters.github.io/resources/faq/
+
+<div class="hero--section" markdown>
+
+# FAQ
+
+</div>
+
+??? question "What does it cost to adopt?"
+
+    The course and module materials and our support are free. Some optional tools have their
+    own costs. For example, Gradescope is a paid service if you choose it for grading.
+
+??? question "How long does adoption take?"
+
+    Many instructors are running in **a couple of hours** once they have GitHub access and
+    import the Canvas template. If a JupyterHub is being provisioned for you, that step can
+    take longer depending on scheduling.
+
+??? question "Do I have to use Canvas?"
+
+    No. The notebooks are platform-independent and work with any LMS. Only the
+    common-cartridge template import is Canvas-specific.
+
+??? question "Do I need my own JupyterHub?"
+
+    Not necessarily. You can use a campus hub, a partner-provisioned hub through
+    [Cloudbank](https://www.cloudbank.org/) or [Cal-ICOR](https://www.cal-icor.org/), or
+    alternatives like Google Colab or Binder. See
+    [Infrastructure & Tools](../how-to-adopt/infrastructure.md).
+
+??? question "Can I modify the materials?"
+
+    Usually yes, though it depends on each course's license. Content without a NoDerivatives (ND)
+    clause can be modified and redistributed. See
+    [Understanding Licenses](../how-to-adopt/licenses.md) and your course's license section.
+
+??? question "How does autograding work?"
+
+    Assignments are Otter-graded notebooks. The easiest path is the web-based Otter Service
+    Standalone; Gradescope and local grading are also supported. See
+    [Otter Autograding](../how-to-adopt/autograding.md).
+
+??? question "What do I do if I can't access the private solutions repo?"
+
+    Confirm you accepted the GitHub invitations and that your username matches the form.
+    See the troubleshooting steps on [Support](../how-to-adopt/support.md).
+
+??? question "Can I get a hub without adopting a course or module?"
+
+    Yes. [Cal-ICOR](https://www.cal-icor.org/) provisions computing infrastructure for
+    California public colleges and universities
+    ([calicor@berkeley.edu](mailto:calicor@berkeley.edu)), and
+    [Cloudbank](https://www.cloudbank.org/) serves institutions nationwide
+    ([Sean Morris](mailto:sean.smorris@berkeley.edu)). Neither requires you to adopt
+    curriculum from this site. See
+    [Infrastructure & Tools](../how-to-adopt/infrastructure.md).
+
+---
+
+Page: Glossary
+Source: https://ucb-dsus-adopters.github.io/resources/glossary/
+
+# Glossary
+
+**Autograder / `autograder.zip`**
+: The Otter solution bundle for an assignment. You download it from a course's private
+solutions repository and feed it to the grader along with student submissions.
+
+**Canvas common cartridge (`.imscc`)**
+: A standard package format for importing course content (structure, assignment links,
+quizzes) into Canvas or another LMS.
+
+**Cal-ICOR**
+: California Interactive Computing Open Resource
+([cal-icor.org](https://www.cal-icor.org/)), supported by the California Education Learning
+Lab. Cal-ICOR provides cloud-hosted computing infrastructure (including JupyterHubs) for
+California public colleges and universities. See also the
+[Cal-ICOR modules](../modules/cal-icor.md) page.
+
+**Cloudbank**
+: An NSF-funded program ([cloudbank.org](https://www.cloudbank.org/)) that provisions cloud
+computing infrastructure, including JupyterHubs, for institutions nationwide.
+
+**Common cartridge JupyterHub rewriter**
+: A tool that rewrites the hub URLs and materials-repo references inside a Canvas template
+so assignments point at *your* JupyterHub before import.
+
+**JupyterHub**
+: A multi-user server that gives each student a Jupyter notebook environment in the
+browser, typically behind campus single sign-on.
+
+**LMS (Learning Management System)**
+: The platform that hosts your course (e.g., Canvas) where students access assignments and
+submit work.
+
+**Otter / otter-grader**
+: The autograding framework used to grade Jupyter notebooks. Some courses pin a specific
+version (e.g., Data 6 requires 6.1.6).
+
+**Otter Service Standalone**
+: The web-based Otter grading service at grader.datahub.berkeley.edu, with no local install.
+
+**Solutions repository (private)**
+: The private GitHub repo holding solutions and `autograder.zip` files for a course. Access
+is granted after completing the instructor interest form.
+
+---
+
+Page: Changelog
+Source: https://ucb-dsus-adopters.github.io/resources/changelog/
+
+# Changelog
+
+A record of notable changes to this adoption site.
+
+## 2026-12
+
+- **Data C88C (Computational Structures in Data Science)** added as a full adoption
+  package: Canvas shell with module, lecture-video, and quiz pages, plus Otter-graded labs.
+
+## 2026-07
+
+- **Canvas JupyterHub Rewriter** added as its own top-level tab, embedding the
+  [browser-based tool](https://github.com/ds-modules/canvas-jupyterhub-rewriter) for
+  rewriting hub and materials-repo links in Canvas exports before import.
+
+## 2026-06
+
+- **New site launched.** Migrated from the previous MyST site to MkDocs Material under the
+  `ucb-dsus-adopters` organization.
+- **Standardized adoption guide.** Setup, Canvas import, and Otter autograding instructions
+  are now a single source of truth, composed into each course page.
+- **Data 8 and Data 6** ported as full adoption packages.
+- **El Camino College CSCI 9 (Practical Data Science) and Data 100** added as resource pages
+  while full adoption materials are in progress.
+- **Site reframed as curriculum adoption** - now covers courses and modules, not just courses.
+- **Modules section added** with pages for Cal-ICOR and Data Science Modules.
+- **Infrastructure page updated** - removed tabbed chooser; Cal-ICOR and Cloudbank now have
+  their own sections with clearer descriptions.
+- **Glossary updated** - expanded Cal-ICOR and Cloudbank entries.
+
+---
+
+Page: Overview
+Source: https://ucb-dsus-adopters.github.io/tools/
+
+<div class="hero--section" markdown>
+
+# Tools
+
+Browser-based tools for adopting instructors. Each one runs entirely in your browser:
+nothing you upload is sent to a server, and no account is required.
+
+</div>
+
+<div class="grid cards cards-2x2" markdown>
+
+-   ![Canvas](../assets/canvas.png){ .card-logo } **[Canvas Rewriter](canvas-rewriter.md)**
+
+    ---
+
+    Upload a Canvas common-cartridge export (`.imscc` or `.zip`) and rewrite the
+    JupyterHub and materials-repository links to point at your own hub and fork before
+    importing it into Canvas.
+
+-   ![Otter](../assets/otter.png){ .card-logo } **[Otter Service In-Browser](otter-grader.md)**
+
+    ---
+
+    The in-browser version of Otter Service Standalone. Upload an assignment's
+    `autograder.zip` and the student notebooks, add a batch per assignment, and download a
+    grades CSV for each, with no login and no download code.
+
+</div>
+
+---
+
+Looking for the full grading options, including Otter Service Standalone and Gradescope?
+See [Otter Autograding](../how-to-adopt/autograding.md). For the Canvas import workflow,
+see [Canvas Import](../how-to-adopt/canvas-import.md).
+
+---
+
+Page: Canvas Rewriter
+Source: https://ucb-dsus-adopters.github.io/tools/canvas-rewriter/
+
+# Canvas JupyterHub Rewriter
+
+Upload a Canvas common-cartridge export (`.imscc` or `.zip`) and rewrite JupyterHub and
+materials-repo links before importing. Everything runs in your browser; nothing is uploaded
+to a server.
+
+!!! tip "Quick start"
+
+    - Upload your Canvas template (`.imscc` or `.zip` file) below
+    - Enter your JupyterHub URL (e.g., `https://your-hub.example.edu/hub/`)
+    - Enter your **forked** student materials repository URL, not the upstream Berkeley repo
+    - Click **Scan & Preview** to see how links will change
+    - Click **Rewrite & Download**, then import the updated file into Canvas
+
+<div class="canvas-rewriter" markdown="0">
+  <div class="rewriter-section">
+    <label for="file">Choose .imscc / .zip file
+      <input id="file" type="file" accept=".imscc,.zip" />
+    </label>
+  </div>
+
+  <div class="rewriter-section">
+    <div class="rewriter-row">
+      <div class="rewriter-col">
+        <label for="newHub">New Hub Base URL (required)
+          <input id="newHub" type="text" placeholder="https://datahub.berkeley.edu/hub/" />
+        </label>
+      </div>
+      <div class="rewriter-col">
+        <label for="newRepo">New Repo URL (required)
+          <input id="newRepo" type="text" placeholder="https://github.com/&lt;user&gt;/&lt;repo&gt;" />
+        </label>
+      </div>
+    </div>
+
+    <div class="rewriter-row">
+      <div class="rewriter-col">
+        <label for="oldHub">Old Hub Base (optional, auto-detected)
+          <input id="oldHub" type="text" placeholder="(auto-detect)" />
+        </label>
+      </div>
+      <div class="rewriter-col">
+        <label for="oldRepo">Old Repo URL (optional, auto-detected)
+          <input id="oldRepo" type="text" placeholder="(auto-detect)" />
+        </label>
+      </div>
+    </div>
+
+    <button id="scan" type="button">Scan &amp; Preview</button>
+    <button id="rewrite" type="button" disabled>Rewrite &amp; Download</button>
+    <button id="reset" type="button" class="btn-secondary" style="display:none">Reset</button>
+  </div>
+
+  <div class="rewriter-section">
+    <h3>Summary</h3>
+    <div class="rewriter-stats">
+      <div>Files scanned: <span id="filesScanned">0</span></div>
+      <div>Links found: <span id="linksFound">0</span></div>
+      <div>Links rewritten: <span id="linksRewritten">0</span></div>
+    </div>
+  </div>
+
+  <div class="rewriter-section">
+    <h3>Sample rewrites (up to 10)</h3>
+    <div id="samples"></div>
+  </div>
+
+  <div id="loading-overlay" style="display: none;">
+    <div class="loading-spinner"></div>
+    <p>Loading...</p>
+  </div>
+</div>
+
+<script type="module" src="/assets/canvas-rewriter/rewriter.js"></script>
+
+## Walkthrough video
+
+<div class="video-wrapper">
+<button type="button" class="lite-youtube" data-youtube-id="xbvQF5HmwUw" data-title="JupyterHub rewriter walkthrough" style="background-image: url('https://i.ytimg.com/vi/xbvQF5HmwUw/hqdefault.jpg')">
+<span class="lite-youtube__play" aria-hidden="true"></span>
+<span class="lite-youtube__label">Play video: JupyterHub rewriter walkthrough</span>
+</button>
+</div>
+
+---
+
+Page: Otter Service In-Browser
+Source: https://ucb-dsus-adopters.github.io/tools/otter-grader/
+
+# Otter Service In-Browser
+
+The in-browser version of [Otter Service Standalone](https://grader.datahub.berkeley.edu/). Upload an
+assignment's `autograder.zip` and the student notebooks, and download the same grades CSV,
+except that everything runs in your browser: notebooks never leave your computer, there is
+no login, and there is no download code to copy. The page fetches Python packages from
+public CDNs the first time you grade, so the first batch takes about a minute to start.
+Otter Service Standalone remains available if you prefer the hosted service.
+
+!!! tip "Quick start"
+
+    - Upload the assignment's `autograder.zip`
+    - Upload the student notebooks: several `.ipynb` files, or one `.zip` of notebooks
+      (a Canvas "Download Submissions" zip works as is)
+    - Add another batch for each additional assignment, for example the hw02 autograder
+      with the hw02 notebooks
+    - Click **Grade all batches**. Each batch produces its own grades CSV and log, and
+      **Download all results** bundles them into one zip
+
+<div class="otter-grader" markdown="0">
+  <div id="batches"></div>
+  <div class="grader-actions">
+    <button id="addBatch" type="button" class="btn-secondary">Add another batch</button>
+  </div>
+
+  <details class="grader-advanced">
+    <summary>Advanced options</summary>
+    <div class="grader-row">
+      <div class="grader-col">
+        <label for="otterVersion">otter-grader version override
+          <input id="otterVersion" type="text" placeholder="(from autograder zip)" />
+        </label>
+      </div>
+      <div class="grader-col">
+        <label for="timeoutSecs">Per-notebook timeout (seconds)
+          <input id="timeoutSecs" type="number" min="10" step="10" value="120" />
+        </label>
+      </div>
+    </div>
+    <label for="extraPackages">Extra pip packages (one per line)
+      <textarea id="extraPackages" rows="2" placeholder="datascience==0.18.1"></textarea>
+    </label>
+  </details>
+
+  <div class="grader-actions">
+    <button id="gradeAll" type="button" disabled>Grade all batches</button>
+    <button id="cancel" type="button" class="btn-secondary" hidden>Cancel</button>
+    <button id="reset" type="button" class="btn-secondary" hidden>Reset</button>
+  </div>
+
+  <div id="status" class="grader-status" role="status" aria-live="polite" hidden>
+    <progress id="progress" max="1" value="0"></progress>
+    <p id="statusText"></p>
+  </div>
+
+  <div id="results"></div>
+
+  <div class="grader-actions">
+    <button id="downloadAll" type="button" hidden disabled>Download all results (.zip)</button>
+  </div>
+
+  <div id="loading-overlay" hidden>
+    <div class="loading-spinner" aria-hidden="true"></div>
+    <p>Loading...</p>
+  </div>
+</div>
+
+<script type="module" src="/assets/otter-grader/grader.js"></script>
+
+!!! note "Buttons and options"
+
+    - **Add another batch** adds a second autograder zip plus its own notebooks, so you can
+      grade several assignments in one run. Each batch gets its own CSV.
+    - **Grade all batches** runs every batch in order. **Cancel** stops the run; **Reset**
+      clears everything.
+    - **Download all results (.zip)** bundles every CSV and log, with a manifest of the
+      package versions used.
+    - **Advanced options** are rarely needed: override the otter-grader version the zip
+      pins, change the per-notebook timeout (a notebook that runs longer is marked
+      "Timed out" and grading continues), or list extra pip packages a notebook imports
+      that the autograder zip does not declare.
+
+---
+
+Page: Contact
+Source: https://ucb-dsus-adopters.github.io/contact/
+
+<div class="hero--section" markdown>
+
+# Contact
+
+Questions about adopting? We're here to help.
+
+</div>
+
+Email **[ds-help@berkeley.edu](mailto:ds-help@berkeley.edu)** and we'll point you to the right
+person. For common issues, see [Support](how-to-adopt/support.md) and the
+[FAQ](resources/faq.md).
+
+## Meet the team
+
+<div class="team-grid" markdown>
+
+<div class="team-member" markdown>
+![Eric Van Dusen](assets/staff/eric.jpg){ .team-avatar }
+
+**Eric Van Dusen**
+
+Program lead, outreach & overall direction
+{ .team-role }
+
+[:fontawesome-brands-github: Eric Van Dusen on GitHub](https://github.com/ericvd-ucb){ .team-social }
+[:fontawesome-brands-linkedin: Eric Van Dusen on LinkedIn](https://www.linkedin.com/in/ericvd/){ .team-social }
+[:fontawesome-solid-envelope: Email Eric Van Dusen](mailto:ericvd@berkeley.edu){ .team-social }
+</div>
+
+<div class="team-member" markdown>
+![Kseniya Usovich](assets/staff/kseniya.jpg){ .team-avatar }
+
+**Kseniya Usovich**
+
+California Data Science outreach & promotion
+{ .team-role }
+
+[:fontawesome-brands-github: Kseniya Usovich on GitHub](https://github.com/kseniyausovich){ .team-social }
+[:fontawesome-brands-linkedin: Kseniya Usovich on LinkedIn](https://www.linkedin.com/in/kseniya-usovich-45419a9b){ .team-social }
+[:material-web: Kseniya Usovich's website](https://ca-datascience.github.io/){ .team-social }
+[:fontawesome-solid-envelope: Email Kseniya Usovich](mailto:k_usovich@berkeley.edu){ .team-social }
+</div>
+
+<div class="team-member" markdown>
+![Edwin Vargas Navarro](assets/staff/edwin.jpg){ .team-avatar }
+
+**Edwin Vargas Navarro**
+
+Adoption materials, tooling & autograder support
+{ .team-role }
+
+[:fontawesome-brands-github: Edwin Vargas Navarro on GitHub](https://github.com/jedwin3210){ .team-social }
+[:fontawesome-brands-linkedin: Edwin Vargas Navarro on LinkedIn](https://www.linkedin.com/in/edwin-vargas-navarro-423014237/){ .team-social }
+[:fontawesome-solid-envelope: Email Edwin Vargas Navarro](mailto:jedwin321@berkeley.edu){ .team-social }
+</div>
+
+<div class="team-member" markdown>
+![Sean Morris](assets/staff/sean.jpg){ .team-avatar }
+
+**Sean Morris**
+
+Adoption materials, hub setup & onboarding
+{ .team-role }
+
+[:fontawesome-brands-github: Sean Morris on GitHub](https://github.com/sean-morris){ .team-social }
+[:fontawesome-solid-envelope: Email Sean Morris](mailto:sean.smorris@berkeley.edu){ .team-social }
+</div>
+
+</div>
