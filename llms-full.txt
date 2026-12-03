@@ -12,8 +12,10 @@ Source: https://ucb-dsus-adopters.github.io/
 
 Instructors, course coordinators, and institutions, especially community colleges, who
 want proven, NSF-funded data science courses and modules they can stand up in a couple of
-hours and adapt to their students. If you only need computing infrastructure (a JupyterHub),
-see [Infrastructure & Tools](how-to-adopt/infrastructure.md) - Cal-ICOR and Cloudbank can
+hours and adapt to their students. The curriculum and hubs are entirely free to adopt.
+
+If you only need computing infrastructure (a JupyterHub), see
+[Infrastructure & Tools](how-to-adopt/infrastructure.md) - Cal-ICOR and Cloudbank can
 provision a hub independently of curriculum adoption.
 
 ## UC Berkeley Courses
@@ -220,7 +222,13 @@ When you adopt a course you can expect:
 Page: Infrastructure & Tools
 Source: https://ucb-dsus-adopters.github.io/how-to-adopt/infrastructure/
 
+<div class="hero--section" markdown>
+
 # Infrastructure & Tools
+
+Choose how students run notebooks.
+
+</div>
 
 Decide **how your students will run notebooks**. The materials on this site are
 platform-independent Jupyter notebooks, so several options work.
@@ -288,15 +296,22 @@ For a thorough overview of the infrastructure needed to run a data science cours
 Page: Canvas Import
 Source: https://ucb-dsus-adopters.github.io/how-to-adopt/canvas-import/
 
+<div class="hero--section" markdown>
+
 # Canvas Import
+
+Stand up your course in Canvas.
+
+</div>
 
 Each course ships a **Canvas common-cartridge template** with the week-by-week structure,
 assignment links, embedded reading quizzes, and gradebook already set up. Importing it is
 the fastest way to stand up the course.
 
 The steps below are the standardized flow. For the **exact Canvas template download and
-materials repo to fork**, open your course page ([Data 8](../courses/data8/adoption.md) or
-[Data 6](../courses/data6/index.md)), where these same steps render with your course's values.
+materials repo to fork**, open your course page ([Data 6](../courses/data6/index.md),
+[Data 8](../courses/data8/adoption.md), or [Data C88C](../courses/data88c/index.md)), where
+these same steps render with your course's values.
 
 ## 1. Download the Canvas template
 
@@ -340,14 +355,21 @@ Here is how students will interact with assignments:
 Page: Otter Autograding
 Source: https://ucb-dsus-adopters.github.io/how-to-adopt/autograding/
 
+<div class="hero--section" markdown>
+
 # Otter Autograding
+
+Grade notebook assignments with Otter.
+
+</div>
 
 Assignments are [Otter](https://otter-grader.readthedocs.io/)-graded Jupyter notebooks.
 You have four ways to grade them; **Otter Service** (in your browser or as the hosted
 Standalone service) needs no local installation.
 
 For the exact private solutions repository and any pinned otter-grader version, see your
-course page, [Data 8](../courses/data8/adoption.md) or [Data 6](../courses/data6/index.md).
+course page: [Data 6](../courses/data6/index.md), [Data 8](../courses/data8/adoption.md), or
+[Data C88C](../courses/data88c/index.md).
 
 ## Option 1: Otter Service In-Browser
 
@@ -393,7 +415,13 @@ Full control, but requires local setup. Install
 Page: Adapting Content
 Source: https://ucb-dsus-adopters.github.io/how-to-adopt/adapting-content/
 
+<div class="hero--section" markdown>
+
 # Adapting Content
+
+Customize materials for your students.
+
+</div>
 
 A major benefit of adopting is that you can **customize the materials for your
 institution**, within the bounds of each course's license.
@@ -428,7 +456,13 @@ your course page:
 Page: Understanding Licenses
 Source: https://ucb-dsus-adopters.github.io/how-to-adopt/licenses/
 
+<div class="hero--section" markdown>
+
 # Understanding Licenses
+
+What you can reuse, and how.
+
+</div>
 
 <!-- Shared block: GENERIC guidance on reading licenses. Contains no course-specific
      license text, each course states its own license on its own page. -->
@@ -448,17 +482,41 @@ A practical consequence: content marked **ND** can be used as-is but not modifie
 content without ND can be customized for your institution. Per-course license details and
 links are on each course page.
 
-## Where each course states its license
+## Where each course and module states its license
 
 Licensing is **not** standardized across this site. Each course and module (and sometimes
 each content type within a course) carries its own license. Find the specifics here:
 
 - **[Data 8](../courses/data8/adoption.md#license):** the textbook and the course materials are
-  licensed differently.
+  licensed differently. The [textbook](../courses/data8/textbook.md) is CC BY-NC-ND 4.0: you
+  may use it but not modify or redistribute it. Notebooks and other course materials are
+  CC BY-NC 4.0 and can be adapted.
 - **[Data 6](../courses/data6/index.md#license):** course notes are licensed under
   CC-BY-NC-SA 4.0.
 - **[Data C88C](../courses/data88c/index.md#license):** student materials are licensed under
   CC BY-NC 4.0.
+- **[Data 100](../courses/data100.md):** the
+  [student materials repository](https://github.com/DS-100/sp25-student) declares a
+  BSD-2-Clause license, and the [course notes](https://github.com/DS-100/course-notes)
+  repository declares BSD-3-Clause.
+- **[El Camino College CSCI 9](../courses/csci9/index.md):** the
+  [student materials repository](https://github.com/eccdatascience/csci9-sp26-student) does
+  not state a license yet, so ask before redistributing. The
+  [textbook](https://github.com/ds-modules/ecc-cs9-textbook) repository declares
+  BSD-3-Clause.
+
+### Modules
+
+- **[Cal-ICOR](../modules/cal-icor.md):** the
+  [Cal-ICOR textbook](https://github.com/cal-icor/textbook) repository declares an MIT
+  license.
+- **[Data Science Modules](../modules/ds-modules.md):** the
+  [Data Science Modules](https://github.com/ds-modules/DS-Modules) and
+  [El Camino College x UC Berkeley textbook](https://github.com/ds-modules/ecc-textbook)
+  repositories declare BSD-3-Clause.
+
+Licenses declared on GitHub repositories are what each repository lists in its license file;
+individual notebooks or datasets inside may carry their own terms.
 
 Always confirm the license on the course or module page before adapting or redistributing
 materials.
@@ -521,7 +579,10 @@ Source: https://ucb-dsus-adopters.github.io/courses/
 
 # Courses
 
-Browse courses available for adoption and follow each course's page for repositories, hub, and license details.
+Proven data science courses for your institution. The curriculum and hubs are entirely
+free to adopt.
+
+[:material-table-large: Compare courses](compare.md){ .md-button .hero-action }
 
 </div>
 
@@ -785,7 +846,7 @@ notebook; if anything fails, check the log file first.
    grading.
 3. **Grade automatically:** Log into the grader at
    [https://grader.datahub.berkeley.edu/](https://grader.datahub.berkeley.edu/) with your GitHub username and grade the
-   submissions (see [Otter Autograding](/how-to-adopt/autograding/)).
+   submissions (see [Otter Autograding](../../how-to-adopt/autograding.md)).
 4. **Import grades:** Upload the CSV file with grades back to Canvas.
 
 !!! warning "Please do not distribute solutions"
@@ -1339,7 +1400,7 @@ notebook; if anything fails, check the log file first.
    grading.
 3. **Grade automatically:** Log into the grader at
    [https://grader.datahub.berkeley.edu/](https://grader.datahub.berkeley.edu/) with your GitHub username and grade the
-   submissions (see [Otter Autograding](/how-to-adopt/autograding/)).
+   submissions (see [Otter Autograding](../../how-to-adopt/autograding.md)).
 4. **Import grades:** Upload the CSV file with grades back to Canvas.
 
 !!! warning "Please do not distribute solutions"
@@ -1354,11 +1415,11 @@ Data 8 content is released under **two different licenses**. Check which applies
 you adapt or redistribute:
 
 - **The Data 8 textbook** (*Inferential Thinking*) is licensed
-  [CC-BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/2.0/). You may use it at
+  [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). You may use it at
   [inferentialthinking.com](https://inferentialthinking.com), but you **may not modify or
   redistribute** it without permission from the textbook authors.
 - **Data 8 course materials** (notebooks, exercises, and other materials) are licensed
-  [CC-BY-NC](https://creativecommons.org/licenses/by-nc/2.0/). You are free to **modify and
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You are free to **modify and
   distribute** them.
 - **Private course materials** (exams and answers) are kept private to protect course
   integrity; request access via the [instructor interest form](https://docs.google.com/forms/d/e/1FAIpQLSdvwtCh3Pog_vWhYOxlvcVLw6mBp6-tetZmLm4vAMGU0hHmkw/viewform).
@@ -1799,7 +1860,7 @@ onto your own term.
 Page: Data 8 › Inspired Curriculum
 Source: https://ucb-dsus-adopters.github.io/courses/data8/inspired/
 
-# Data 8 Inspired Curriculum
+# Inspired Curriculum
 
 Institutions around the world that have adopted or adapted Data 8 into their own
 curriculum. Select a partner in the list to locate it on the map.
@@ -1845,7 +1906,7 @@ Interested in offering a Data 8–inspired course? Start with the
 Page: Data 8 › Pedagogy Guide
 Source: https://ucb-dsus-adopters.github.io/courses/data8/pedagogy/
 
-# The Data 8 Pedagogy Guide
+# Pedagogy Guide
 
 Data 8 is a "The Foundations of Data Science" course taught to first-year students at UC Berkeley. It combines principles and skills from statistics and computer science, such as inference, modeling, hypothesis testing, visualization, and others. It provides a foundation in the many disciplines encompassed by "data science", and gives students a practical introduction to the field.
 
@@ -1862,8 +1923,8 @@ All of the tools that Data 8 uses are available for the community to use (either
 
 There are many kinds of content associated with Data 8, released under two different licenses. Here is a quick breakdown:
 
-- [**The Data 8 textbook**](textbook.md) is the textbook used by Data 8, with material that complements each topic in the class. It is licensed [CC-BY-ND-NC](https://creativecommons.org/licenses/by-nc-nd/2.0/), you are welcome to use the textbook at [inferentialthinking.com](https://inferentialthinking.com), but you may not modify or distribute it yourself without permission from the textbook authors.
-- **Data 8 course materials** include notebooks, exercises, and other course materials, licensed [CC-BY-NC](https://creativecommons.org/licenses/by-nc/2.0/). You are free to modify and distribute as you wish. We offer two adoption tracks:
+- [**The Data 8 textbook**](textbook.md) is the textbook used by Data 8, with material that complements each topic in the class. It is licensed [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), you are welcome to use the textbook at [inferentialthinking.com](https://inferentialthinking.com), but you may not modify or distribute it yourself without permission from the textbook authors.
+- **Data 8 course materials** include notebooks, exercises, and other course materials, licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You are free to modify and distribute as you wish. We offer two adoption tracks:
     - [**Version 1: materials-fds**](https://github.com/data-8/materials-fds) — the original adoption package (Spring 2022 basis)
     - [**Version 2: materials-fds-v2**](https://github.com/data-8/materials-fds-v2) — updated materials with tutoring worksheets, updated assignment datasets, multiple linear regression, and an improved Canvas shell. See the [Data 8 adoption guide](adoption.md) for step-by-step setup.
 - **Private course materials**, including exams and answers. These are kept private in order to protect the integrity of the Data 8 courses at Berkeley and being run elsewhere. If you'd like access to these materials, please [fill out this Google form](https://forms.gle/iKLcryjZXit5913k7).
@@ -1939,7 +2000,7 @@ Concepts such as industry-adopted packages or data-cleaning are covered in subse
 Page: Data 8 › Syllabus & Lectures › Course Structure
 Source: https://ucb-dsus-adopters.github.io/courses/data8/syllabus/course-structure/
 
-# Course structure
+# Course Structure
 
 The following is a general description of the course structure for Data 8.
 It covers how to build your course syllabus and is a reflection of the content that is covered in the Data 8
@@ -2102,14 +2163,19 @@ At the time of this writing, the [live lecture videos for Spring 2022](https://d
 Page: Data 8 › Textbook
 Source: https://ucb-dsus-adopters.github.io/courses/data8/textbook/
 
-# The Data 8 Textbook
+# Textbook
 
 The Data 8 course supplements every lecture with a corresponding few chapters in its textbook, [Inferential Thinking](https://inferentialthinking.com). Written by [Ani Adhikari](https://statistics.berkeley.edu/people/ani-adhikari) and [John Denero](http://denero.org/), every new semester of Data 8 utilizes its interactive capabilities to help cement topics of the class for all students.
 
-!!! warning
+!!! warning "License: CC BY-NC-ND 4.0"
 
-    The textbook is provided under a CC-BY-ND-NC clause - see
-    [Types of content in Data 8](pedagogy.md#types-of-content-in-data-8) for more information.
+    The textbook is licensed
+    [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (see its
+    [license file](https://github.com/data-8/textbook/blob/main/LICENSE.md)). You may use it
+    at [inferentialthinking.com](https://inferentialthinking.com) and link to it from your
+    course, but you **may not modify or redistribute** it without permission from the
+    authors. Data 8's notebooks and other course materials are licensed separately, under
+    CC BY-NC 4.0, and can be adapted; see [License](adoption.md#license).
 
 ## The Book's Software
 
@@ -2150,7 +2216,7 @@ One limitation from using the `datascience` package is that it does not support 
 Page: Data 8 › Course Staff › Structure
 Source: https://ucb-dsus-adopters.github.io/courses/data8/staff/
 
-# Data 8 Course Staff Structure
+# Course Staff
 
 ## Motivation
 
@@ -2181,7 +2247,7 @@ You can read more about the [Roles and Responsibilities here](roles.md).
 Page: Data 8 › Course Staff › Roles & Responsibilities
 Source: https://ucb-dsus-adopters.github.io/courses/data8/staff/roles/
 
-# Roles and Responsibilities
+# Roles & Responsibilities
 
 Each semester, around 45 teaching assistants (TAs), 45 tutors, and 150 academic interns (AIs) are hired to be part of Data 8 course staff. There are differing levels of hourly commitments, roles, and responsibilities both by and within roles depending on the staff member's experience and ability to contribute to course staff.
 
@@ -2372,7 +2438,7 @@ Each uGSI (new or returning) is assigned to one of the following teams:
 Page: Data 8 › Notebook Platforms
 Source: https://ucb-dsus-adopters.github.io/courses/data8/notebook-platforms/
 
-# Data 8 Notebooks in Various Forms
+# Notebook Platforms
 
 The following are the notebooks used in Data 8 but created for different platforms in the case you are not using a JupyterHub instance. The first line contains a normal set of notebooks with all the data files in the distribution. The second set, marked "-no-footprint", is the exact same notebooks but the data files used in the notebooks are loaded via a URL instead of being stored with the notebooks themselves.
 
@@ -2425,7 +2491,7 @@ The pages contain screen recordings from 5 to 10 minutes in length breaking down
 Page: Data 8 › Authoring Notebooks › Minor Changes
 Source: https://ucb-dsus-adopters.github.io/courses/data8/authoring/minor-changes/
 
-# Minor Changes to existing Otterized Notebooks
+# Minor Changes
 
 Many of the users of Data 8 want to make minor changes to existing notebooks. These changes might include minor changes to problems, changes to numbers used to calculate answers, and possibly even adding questions and datasets.
 
@@ -2462,7 +2528,7 @@ Summary of Instructions illustrated in recording:
 Page: Data 8 › Authoring Notebooks › From Scratch
 Source: https://ucb-dsus-adopters.github.io/courses/data8/authoring/from-scratch/
 
-# Authoring Notebooks: Start to Finish
+# Authoring From Scratch
 
 Here are a series of recordings that lead through how to author Jupyter Notebooks as well as Otter-Graded based notebooks.
 
@@ -2497,7 +2563,7 @@ This adds onto Part 4, by including examples of Markdown to create otter-graded 
 Page: Data 8 › Grading › Overview
 Source: https://ucb-dsus-adopters.github.io/courses/data8/grading/
 
-# Grading Otterized Notebooks
+# Grading
 
 There are three ways to grade otterized notebooks. Each page details and provides references:
 
@@ -2595,10 +2661,10 @@ Finally, the [command line reference](https://otter-grader.readthedocs.io/en/v4.
 
 ---
 
-Page: Data 8 › Jupyter Notebook Assignments › Overview
+Page: Data 8 › Notebook Assignments › Overview
 Source: https://ucb-dsus-adopters.github.io/courses/data8/jupyter/
 
-# Jupyter Notebook Assignments
+# Notebook Assignments
 
 > "The Jupyter Notebook is an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and narrative text. Uses include: data cleaning and transformation, numerical simulation, statistical modeling, data visualization, machine learning, and much more."
 > — [Project Jupyter](https://jupyter.org/)
@@ -2613,10 +2679,10 @@ This section covers:
 
 ---
 
-Page: Data 8 › Jupyter Notebook Assignments › Assignments
+Page: Data 8 › Notebook Assignments › Assignments
 Source: https://ucb-dsus-adopters.github.io/courses/data8/jupyter/assignments/
 
-# Assignments in Data 8
+# Assignments
 
 The assignments in Data 8 consist of **Labs**, **Homeworks**, and **Group Projects**. Labs are mostly used as a guide through the class material, whereas homeworks and projects are also used for course grading. All of the assignments use a package called [Otter-Grader](https://otter-grader.readthedocs.io/) for auto-grading. This can be used in two primary ways:
 
@@ -2630,7 +2696,7 @@ These materials are freely available [here](https://github.com/data-8/materials-
 
 ---
 
-Page: Data 8 › Jupyter Notebook Assignments › Distributing Notebooks
+Page: Data 8 › Notebook Assignments › Distributing Notebooks
 Source: https://ucb-dsus-adopters.github.io/courses/data8/jupyter/distribution/
 
 # Distributing Notebooks
@@ -2695,10 +2761,10 @@ The technology behind nbgitpuller links, called nbgitpuller, pulls _all files_ f
 
 ---
 
-Page: Data 8 › Jupyter Notebook Assignments › Creating Assignments
+Page: Data 8 › Notebook Assignments › Creating Assignments
 Source: https://ucb-dsus-adopters.github.io/courses/data8/jupyter/making-assignments/
 
-# Creating Data 8 Assignments
+# Creating Assignments
 
 Screen recordings with examples and more details on the process of creating and editing notebooks is found in the [Authoring Notebooks](../authoring/index.md) section.
 
@@ -2779,7 +2845,7 @@ There are several nuances to writing good autograder tests. While Otter-Grader d
 Page: Data 8 › Labs & Discussions › Overview
 Source: https://ucb-dsus-adopters.github.io/courses/data8/labs/
 
-# Worksheets and Discussions
+# Labs & Discussions
 
 So far in this guide, we have gone over the [Syllabus and Lectures](../syllabus/index.md), as well as the [Jupyter Notebook Environment](../jupyter/index.md) and the hosting of assignments and projects. This section will cover the other forms of engagement between course staff and the students: **labs and discussions**.
 
@@ -2821,7 +2887,7 @@ Finally, the last hour of the lab is reserved for students to work on that week'
 Page: Data 8 › Labs & Discussions › Tutors & Office Hours
 Source: https://ucb-dsus-adopters.github.io/courses/data8/labs/tutors/
 
-# Tutor Sessions and Office Hours
+# Tutors & Office Hours
 
 *The following text is adopted from the "UC Berkeley Data 8 Tutor Handbook" written by Jiayi Huang.*
 
@@ -3091,7 +3157,7 @@ notebook; if anything fails, check the log file first.
    grading.
 3. **Grade automatically:** Log into the grader at
    [https://grader.datahub.berkeley.edu/](https://grader.datahub.berkeley.edu/) with your GitHub username and grade the
-   submissions (see [Otter Autograding](/how-to-adopt/autograding/)).
+   submissions (see [Otter Autograding](../../how-to-adopt/autograding.md)).
 4. **Import grades:** Upload the CSV file with grades back to Canvas.
 
 !!! warning "Please do not distribute solutions"
@@ -3874,14 +3940,14 @@ Source: https://ucb-dsus-adopters.github.io/courses/csci9/
     instructor resources are available now; the standardized
     [adoption workflow](../../how-to-adopt/index.md) will apply once the package is complete.
 
+!!! abstract "Preview the course"
+
+    See every lecture, demo, reading, and lab week by week in the
+    [course calendar](calendar.md), and find the textbook, the Data Science Modules, and
+    the course catalog entry in [Useful Links](useful-links.md).
+
 ## Materials
 
-- **CSCI 9 Textbook:**
-  [ds-modules.github.io/ecc-cs9-textbook](https://ds-modules.github.io/ecc-cs9-textbook/)
-- **Data Science Modules:**
-  [ds-modules.github.io/ecc-textbook](https://ds-modules.github.io/ecc-textbook/ecc-calenviroscreen/)
-- **Course calendar:** every lecture, demo, reading, and lab week by week in the
-  [CSCI 9 calendar](calendar.md)
 - **Public student materials:**
   [eccdatascience/csci9-sp26-student](https://github.com/eccdatascience/csci9-sp26-student)
 - **Private instructor repo** (solutions and course-development materials):
@@ -4069,6 +4135,57 @@ onto your own term.
 <td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/sql-ii/">sql-ii</a></td>
 <td class="muted">—</td>
 </tr>
+</tbody>
+</table>
+</div>
+
+---
+
+Page: ECC CSCI 9 › Useful Links
+Source: https://ucb-dsus-adopters.github.io/courses/csci9/useful-links/
+
+# Useful Links
+
+## Course
+
+- **Course textbook:**
+  [ds-modules.github.io/ecc-cs9-textbook](https://ds-modules.github.io/ecc-cs9-textbook/)
+- **Catalog entry:** [CSCI 9 at El Camino College](http://catalog.elcamino.edu/preview_course_nopop.php?catoid=12&coid=25255), including
+  prerequisites and transfer credit
+- **Data Science Modules:**
+  [El Camino College x UC Berkeley modules textbook](https://ds-modules.github.io/ecc-textbook/ecc-calenviroscreen/)
+
+## Materials
+
+- **Course calendar:** every lecture, demo, reading, and lab week by week in the
+  [CSCI 9 calendar](calendar.md)
+- **Notebooks in your browser:** [CSCI 9 xeus-lite](https://ds-modules.github.io/cs9-xeus-lite/lab/index.html)
+- **Public student materials:** [eccdatascience/csci9-sp26-student](https://github.com/eccdatascience/csci9-sp26-student)
+
+---
+
+Page: Compare Courses
+Source: https://ucb-dsus-adopters.github.io/courses/compare/
+
+# Compare Courses
+
+Each course is a column; read across a row to compare. The curriculum and hubs are entirely
+free to adopt. Open a course for its repositories, Canvas template, and full adoption steps.
+
+
+<div class="course-compare-wrap" markdown="0">
+<table class="course-compare">
+<thead>
+<tr><th scope="col"><span class="course-compare__corner">Course</span></th><th scope="col"><a href="../data6/">Data 6</a></th><th scope="col"><a href="../data8/adoption/">Data 8</a></th><th scope="col"><a href="../data88c/">Data C88C</a></th><th scope="col"><a href="../data100/">Data 100</a></th><th scope="col"><a href="../csci9/">CSCI 9</a></th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Status</th><td><span class="card-tag card-tag--ready">Full package</span></td><td><span class="card-tag card-tag--ready">Full package</span></td><td><span class="card-tag card-tag--ready">Full package</span></td><td><span class="card-tag card-tag--progress">In progress</span></td><td><span class="card-tag card-tag--progress">In progress</span></td></tr>
+<tr><th scope="row">Level</th><td>Introductory</td><td>Introductory (first-year)</td><td>Intermediate</td><td>Upper-division</td><td>Intermediate (community college)</td></tr>
+<tr><th scope="row">Prerequisites</th><td>None</td><td>None: no programming, statistics, or math beyond high school</td><td>Builds on Data 8</td><td>Builds on Data 8</td><td>CSCI 8, and CSCI 14 or CSCI 1 (El Camino College)</td></tr>
+<tr><th scope="row">Format</th><td>14 weeks of lectures, demos, labs, discussions, homework, and 2 projects</td><td>14 weeks of lectures, labs, homework, and 3 projects</td><td>19 modules of short lecture videos, with quizzes and labs</td><td>Semester course with lectures, labs, homework, and projects</td><td>16 weeks of lectures with demos and labs</td></tr>
+<tr><th scope="row">Language</th><td>Python</td><td>Python</td><td>Python and SQL</td><td>Python and SQL</td><td>Python</td></tr>
+<tr><th scope="row">Includes</th><td>Notebooks and solutions, lecture slides, Canvas template, Otter autograding</td><td>Notebooks and solutions, lecture videos, Canvas template, Otter autograding</td><td>Lecture videos and slides, labs and solutions, Canvas template with quizzes, Otter autograding</td><td>Student materials, instructor repo with solutions</td><td>Student materials, instructor repo with solutions, lecture slides</td></tr>
+<tr><th scope="row">License</th><td>Course notes CC BY-NC-SA 4.0</td><td>Materials CC BY-NC 4.0; textbook CC BY-NC-ND 4.0</td><td>Student materials CC BY-NC 4.0</td><td>Student materials repo BSD-2-Clause</td><td>Not yet stated; ask before redistributing</td></tr>
 </tbody>
 </table>
 </div>

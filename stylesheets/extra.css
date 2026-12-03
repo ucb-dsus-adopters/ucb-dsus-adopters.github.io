@@ -807,6 +807,59 @@
   margin-bottom: 0;
 }
 
+.md-typeset .hero--section p + p {
+  margin-top: 1.1rem;
+}
+
+.md-typeset .hero--section h1 + .hero-pager {
+  margin-top: 1rem;
+}
+
+.md-typeset :is(.hero--section, .course-hero) .md-button {
+  margin: 0 0.5rem 0.5rem 0;
+  padding: 0.5em 1.4em;
+  font-size: 0.8rem;
+}
+
+.md-typeset :is(.hero--section, .course-hero) .md-button:not(.md-button--primary) {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.md-typeset :is(.hero--section, .course-hero) .md-button:not(.md-button--primary):hover,
+.md-typeset :is(.hero--section, .course-hero) .md-button:not(.md-button--primary):focus {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: var(--ucb-blue);
+}
+
+.md-typeset :is(.hero--section, .course-hero) .md-button.hero-action {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: var(--ucb-blue);
+}
+
+.md-typeset :is(.hero--section, .course-hero) .md-button.hero-action:hover,
+.md-typeset :is(.hero--section, .course-hero) .md-button.hero-action:focus {
+  background-color: #dbe6f2;
+  border-color: #dbe6f2;
+  color: var(--ucb-blue);
+}
+
+.md-typeset :is(.hero--section, .course-hero) .md-button .twemoji {
+  margin-right: 0.3em;
+  vertical-align: -0.15em;
+}
+
+.md-typeset .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
 /* Buttons inside the home hero read on the dark band. */
 .md-typeset .hero .md-button {
   color: #ffffff;
@@ -834,10 +887,37 @@
 /* Course hero: logo badge on the left, course title on the right. Each course
    gets a background drawn from its own logo colorway (modifier classes below). */
 .md-typeset .course-hero {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto 1fr;
   align-items: center;
-  gap: 1.25rem;
+  column-gap: 1.25rem;
+  row-gap: 0.9rem;
   padding: 1.4rem 1.6rem;
+}
+
+.md-typeset .course-hero > p {
+  margin: 0;
+}
+
+.md-typeset :is(.hero--section, .course-hero) h1 .headerlink {
+  display: none;
+}
+
+.md-typeset .course-hero:has(> .hero-pager) > p:first-child {
+  grid-row: span 2;
+}
+
+.md-typeset .course-hero:has(> .hero-pager) > h1 {
+  align-self: end;
+}
+
+.md-typeset .course-hero > .hero-pager {
+  grid-column: 2;
+  align-self: start;
+}
+
+.md-typeset .course-hero > .hero-pager .md-button {
+  margin-bottom: 0;
 }
 
 .md-typeset .course-hero--data8 {
@@ -890,17 +970,22 @@
   filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.3));
 }
 
-/* The DS mark is blue on a blue band; a thin white glow keeps it legible. */
-.md-typeset .course-hero--ds-modules img.hero-logo {
-  filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.9))
-    drop-shadow(0 0 2px rgba(255, 255, 255, 0.7));
-}
-
 @media screen and (max-width: 44.9375em) {
   .md-typeset .course-hero {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.75rem;
+    grid-template-columns: 1fr;
+    row-gap: 0.75rem;
+  }
+
+  .md-typeset .course-hero:has(> .hero-pager) > p:first-child {
+    grid-row: auto;
+  }
+
+  .md-typeset .course-hero > .hero-pager {
+    grid-column: 1;
+  }
+
+  .md-typeset .course-hero > .hero-pager .md-button {
+    margin-bottom: 0.5rem;
   }
 }
 
@@ -1574,4 +1659,63 @@
   overflow: hidden;
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
+}
+
+/* Course comparison table: one column per course. */
+.md-typeset .course-compare-wrap {
+  margin: 1em 0 1.5em;
+  overflow-x: auto;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.4rem;
+}
+
+.md-typeset table.course-compare {
+  display: table;
+  width: 100%;
+  min-width: 44rem;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  table-layout: fixed;
+}
+
+.md-typeset table.course-compare th,
+.md-typeset table.course-compare td {
+  padding: 0.6rem 0.7rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  text-align: left;
+  vertical-align: top;
+}
+
+.md-typeset table.course-compare thead th {
+  background: var(--ucb-blue);
+  color: #ffffff;
+  font-size: 0.78rem;
+}
+
+.md-typeset table.course-compare thead th a {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.md-typeset table.course-compare thead th a:hover,
+.md-typeset table.course-compare thead th a:focus {
+  color: var(--ucb-gold);
+}
+
+.md-typeset table.course-compare .course-compare__corner {
+  color: #c5d4e0;
+  font-weight: 600;
+}
+
+.md-typeset table.course-compare tbody th {
+  width: 7.5rem;
+  background: rgba(59, 126, 161, 0.08);
+  font-weight: 700;
+}
+
+.md-typeset table.course-compare tbody tr:last-child > * {
+  border-bottom: 0;
 }
