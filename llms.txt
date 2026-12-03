@@ -21,8 +21,11 @@
 ## Courses
 
 - [Overview](https://ucb-dsus-adopters.github.io/courses/): Data science courses to adopt: UC Berkeley Data 6, Data 8, Data C88C, and Data 100, plus El Camino College CSCI 9, with notebooks and Canvas templates.
-- [Data 6](https://ucb-dsus-adopters.github.io/courses/data6/): Adopt UC Berkeley Data 6, an interdisciplinary intro to computational thinking and data science, with Jupyter notebooks, course notes, and autograding.
+- [Data 6 › Adoption](https://ucb-dsus-adopters.github.io/courses/data6/): Adopt UC Berkeley Data 6, an interdisciplinary intro to computational thinking and data science, with Jupyter notebooks, course notes, and autograding.
+- [Data 6 › Calendar](https://ucb-dsus-adopters.github.io/courses/data6/calendar/): Week-by-week Data 6 schedule: lecture slides, demo notebooks, readings, discussions, labs, and projects, with every notebook runnable in your browser.
+- [Data 6 › Useful Links](https://ucb-dsus-adopters.github.io/courses/data6/useful-links/): Data 6 resources: course notes, the Zero to Data 6 guide, the DUBOIS curriculum site, student materials, and the in-browser notebook calendar.
 - [Data 8 › Adoption](https://ucb-dsus-adopters.github.io/courses/data8/adoption/): Adopt UC Berkeley Data 8, Foundations of Data Science: inference, computing, and statistics for first-year students, with notebooks, textbook, and autograding.
+- [Data 8 › Calendar](https://ucb-dsus-adopters.github.io/courses/data8/calendar/): Week-by-week Data 8 schedule: lectures, videos, textbook readings, labs, homework, and projects, with every notebook runnable in your browser.
 - [Data 8 › Inspired Curriculum](https://ucb-dsus-adopters.github.io/courses/data8/inspired/): Map of colleges and universities worldwide that have adopted or adapted the UC Berkeley Data 8 Foundations of Data Science curriculum.
 - [Data 8 › Pedagogy Guide](https://ucb-dsus-adopters.github.io/courses/data8/pedagogy/): Data 8 is a "The Foundations of Data Science" course taught to first-year students at UC Berkeley. It combines principles and skills from statistics and…
 - [Data 8 › Syllabus & Lectures › Overview](https://ucb-dsus-adopters.github.io/courses/data8/syllabus/): Teaching Data Science requires a shift in the way we traditionally teach each of the individual concepts in the course. What were once several introductory…
@@ -49,10 +52,13 @@
 - [Data 8 › Labs & Discussions › Lab Sections](https://ucb-dsus-adopters.github.io/courses/data8/labs/lab-sections/): Lab sections provide an opportunity for students to apply the current week's lecture topics and gain first-exposure to the technical coding required to…
 - [Data 8 › Labs & Discussions › Tutors & Office Hours](https://ucb-dsus-adopters.github.io/courses/data8/labs/tutors/): The following text is adopted from the "UC Berkeley Data 8 Tutor Handbook" written by Jiayi Huang.
 - [Data 8 › Connectors & Modules](https://ucb-dsus-adopters.github.io/courses/data8/connectors-modules/): Connectors are one or two-unit courses which give students an in-depth introduction into the use of the data science toolkit and concepts in a particular…
-- [Data 8 › Useful Links](https://ucb-dsus-adopters.github.io/courses/data8/useful-links/)
-- [Data C88C](https://ucb-dsus-adopters.github.io/courses/data88c/): Adopt UC Berkeley Data C88C: programming, recursion, data structures, OOP, and SQL for data science, taught in 19 video modules with Jupyter labs.
+- [Data 8 › Useful Links](https://ucb-dsus-adopters.github.io/courses/data8/useful-links/): Data 8 resources: data8.org, the Inferential Thinking textbook, the Zero to Data 8 guide, the datascience package docs, and data science education events.
+- [Data C88C › Adoption](https://ucb-dsus-adopters.github.io/courses/data88c/): Adopt UC Berkeley Data C88C: programming, recursion, data structures, OOP, and SQL for data science, taught in 19 video modules with Jupyter labs.
+- [Data C88C › Calendar](https://ucb-dsus-adopters.github.io/courses/data88c/calendar/): Module-by-module Data C88C schedule: lecture videos, slides, and Jupyter labs on programming, recursion, data structures, OOP, and SQL.
+- [Data C88C › Useful Links](https://ucb-dsus-adopters.github.io/courses/data88c/useful-links/): Data C88C resources: the Composing Programs textbook, labs as a Jupyter Book, student materials, and the in-browser module calendar.
 - [Data 100](https://ucb-dsus-adopters.github.io/courses/data100/): UC Berkeley Data 100, Principles and Techniques of Data Science: the data science lifecycle, modeling, and machine learning, with materials for instructors.
-- [ECC CSCI 9](https://ucb-dsus-adopters.github.io/courses/csci9/): El Camino College CSCI 9: Practical Data Science, a partner course built with UC Berkeley Data Science Modules. Textbook, student materials, and instructor resources.
+- [ECC CSCI 9 › Overview](https://ucb-dsus-adopters.github.io/courses/csci9/): El Camino College CSCI 9: Practical Data Science, a partner course built with UC Berkeley Data Science Modules. Textbook, student materials, and instructor resources.
+- [ECC CSCI 9 › Calendar](https://ucb-dsus-adopters.github.io/courses/csci9/calendar/): Week-by-week El Camino College CSCI 9 schedule: lecture slides, demo notebooks, textbook readings, and labs, runnable in your browser.
 
 ## Modules
 

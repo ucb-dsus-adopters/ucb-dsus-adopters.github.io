@@ -28,7 +28,7 @@ provision a hub independently of curriculum adoption.
 
     Interdisciplinary introduction with course notes and grading infrastructure.
 
-    [:octicons-arrow-right-24: Adopt Data 6](courses/data6.md)
+    [:octicons-arrow-right-24: Adopt Data 6](courses/data6/index.md)
 
 -   ![Data 8](assets/data8logo.png){ .card-logo } **Data 8: Foundations of Data Science**
 
@@ -49,7 +49,7 @@ provision a hub independently of curriculum adoption.
 
     Programming, data structures, and SQL through video modules and labs.
 
-    [:octicons-arrow-right-24: Adopt Data C88C](courses/data88c.md)
+    [:octicons-arrow-right-24: Adopt Data C88C](courses/data88c/index.md)
 
 -   ![Data 100](assets/data100_logo.png){ .card-logo } **Data 100: Principles and Techniques of Data Science**
 
@@ -107,7 +107,7 @@ adoption workflow.
     A collaboration with UC Berkeley Data Science Modules. Course resources are available
     now.
 
-    [:octicons-arrow-right-24: CSCI 9 resources](courses/csci9.md)
+    [:octicons-arrow-right-24: CSCI 9 resources](courses/csci9/index.md)
 
 </div>
 
@@ -210,8 +210,8 @@ When you adopt a course you can expect:
 
     The steps below are for full course adoption. For the exact repository URLs, Canvas
     template, license, and grader settings, open your course page:
-    [Data 6](../courses/data6.md) · [Data 8](../courses/data8/adoption.md) ·
-    [Data C88C](../courses/data88c.md) · [Data 100](../courses/data100.md) · [ECC CSCI 9](../courses/csci9.md).
+    [Data 6](../courses/data6/index.md) · [Data 8](../courses/data8/adoption.md) ·
+    [Data C88C](../courses/data88c/index.md) · [Data 100](../courses/data100.md) · [ECC CSCI 9](../courses/csci9/index.md).
     For modules, see [Cal-ICOR](../modules/cal-icor.md) ·
     [Data Science Modules](../modules/ds-modules.md).
 
@@ -296,7 +296,7 @@ the fastest way to stand up the course.
 
 The steps below are the standardized flow. For the **exact Canvas template download and
 materials repo to fork**, open your course page ([Data 8](../courses/data8/adoption.md) or
-[Data 6](../courses/data6.md)), where these same steps render with your course's values.
+[Data 6](../courses/data6/index.md)), where these same steps render with your course's values.
 
 ## 1. Download the Canvas template
 
@@ -347,7 +347,7 @@ You have four ways to grade them; **Otter Service** (in your browser or as the h
 Standalone service) needs no local installation.
 
 For the exact private solutions repository and any pinned otter-grader version, see your
-course page, [Data 8](../courses/data8/adoption.md) or [Data 6](../courses/data6.md).
+course page, [Data 8](../courses/data8/adoption.md) or [Data 6](../courses/data6/index.md).
 
 ## Option 1: Otter Service In-Browser
 
@@ -455,9 +455,9 @@ each content type within a course) carries its own license. Find the specifics h
 
 - **[Data 8](../courses/data8/adoption.md#license):** the textbook and the course materials are
   licensed differently.
-- **[Data 6](../courses/data6.md#license):** course notes are licensed under
+- **[Data 6](../courses/data6/index.md#license):** course notes are licensed under
   CC-BY-NC-SA 4.0.
-- **[Data C88C](../courses/data88c.md#license):** student materials are licensed under
+- **[Data C88C](../courses/data88c/index.md#license):** student materials are licensed under
   CC BY-NC 4.0.
 
 Always confirm the license on the course or module page before adapting or redistributing
@@ -533,7 +533,7 @@ course-specific notes.
 
 <div class="grid cards cards-2x2" markdown>
 
--   ![Data 6](../assets/data6_logo.png){ .card-logo } **[Data 6: Computational Thinking with Data Science and Society](data6.md)**
+-   ![Data 6](../assets/data6_logo.png){ .card-logo } **[Data 6: Computational Thinking with Data Science and Society](data6/index.md)**
 
     ---
 
@@ -550,7 +550,7 @@ course-specific notes.
     Inference, computing, and statistics for first-year students.
     Two adoption versions; split textbook / materials licensing.
 
--   ![Data C88C](../assets/data88c_logo.png){ .card-logo } **[Data C88C: Computational Structures in Data Science](data88c.md)**
+-   ![Data C88C](../assets/data88c_logo.png){ .card-logo } **[Data C88C: Computational Structures in Data Science](data88c/index.md)**
 
     ---
 
@@ -578,7 +578,7 @@ adoption workflow.
 
 <div class="grid cards cards-2x2" markdown>
 
--   ![El Camino College](../assets/ecc.png){ .card-logo } **[El Camino College CSCI 9: Practical Data Science](csci9.md)**
+-   ![El Camino College](../assets/ecc.png){ .card-logo } **[El Camino College CSCI 9: Practical Data Science](csci9/index.md)**
 
     ---
 
@@ -591,11 +591,11 @@ adoption workflow.
 
 ---
 
-Page: Data 6
+Page: Data 6 › Adoption
 Source: https://ucb-dsus-adopters.github.io/courses/data6/
 
 <div class="course-hero course-hero--data6" markdown>
-![Data 6](../assets/data6_logo.png){ .hero-logo }
+![Data 6](../../assets/data6_logo.png){ .hero-logo }
 # Data 6: Computational Thinking with Data Science and Society
 </div>
 
@@ -605,12 +605,10 @@ computer science, and social science to give students a practical introduction t
 computational thinking and exploratory data analysis. The full set of materials is
 available to adopt.
 
-- Curriculum and modular adoption: [dubois-ctds.github.io](https://dubois-ctds.github.io/)
-- Course notes: [data6.org/notes](https://data6.org/notes/)
-- Zero to Data 6 guide: [data6.org/zero-to-data-6](http://data6.org/zero-to-data-6/) -
-  context and resources for running Data 6
-- Browse notebooks in your browser: [Data 6 xeus-lite](https://dubois-ctds.github.io/data6-xeus-lite/)
-- Public student materials: [ucb-dsus-adopters/data-6-materials-student](https://github.com/ucb-dsus-adopters/data-6-materials-student)
+!!! abstract "Preview the course"
+
+    See every lecture, reading, and lab week by week in the [course calendar](calendar.md), and find the
+    course notes, the Zero to Data 6 guide, and related sites in [Useful Links](useful-links.md).
 
 !!! tip "Quick start"
 
@@ -802,23 +800,12 @@ The [Data 6 course notes](https://data6.org/notes/) serve as lecture notes for t
 (source: [data-6-berkeley/notes](https://github.com/data-6-berkeley/notes)). They complement
 each topic but should be supplemented with foundational texts linked within the notes.
 
-## Explore the materials in your browser
-
-<!-- Shared block: browser-based course calendar (xeus-lite).
-     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
-The full course calendar is also available as an in-browser notebook preview, with links
-to slides, worksheets, and videos where available. It runs the notebooks directly in your
-browser (xeus-lite), so it is handy for previewing the materials. It is not meant for
-active classroom use, but it is a quick way to explore what the course covers.
-
-[Browse Data 6 notebooks in your browser](https://dubois-ctds.github.io/data6-xeus-lite/)
-
 ## License
 
 The Data 6 course notes are licensed under
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC-BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 Under ShareAlike, if you adapt the notes you must release your version under the same
-license. See [Understanding Licenses](../how-to-adopt/licenses.md) for how to read these
+license. See [Understanding Licenses](../../how-to-adopt/licenses.md) for how to read these
 terms.
 
 ## Acknowledgments
@@ -832,7 +819,323 @@ Learning Lab. Learn more about the DUBOIS project at
 
 ## Need help?
 
-Email [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu) or see [Support](../how-to-adopt/support.md).
+Email [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu) or see [Support](../../how-to-adopt/support.md).
+
+---
+
+Page: Data 6 › Calendar
+Source: https://ucb-dsus-adopters.github.io/courses/data6/calendar/
+
+# Data 6 Calendar
+
+The full Data 6 term at a glance. Links open lecture and lab notebooks in your browser
+with [xeus-lite](https://github.com/jupyterlite/xeus), so you can preview any material
+without installing anything or signing in. Dates are left out so you can map the weeks
+onto your own term.
+
+[:material-notebook-outline: Open all Data 6 notebooks in your browser](https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html){ .md-button .md-button--primary target="_blank" rel="noopener" }
+
+<div class="course-calendar-wrap" markdown="0">
+<table class="schedule course-calendar">
+<caption>Weekly schedule</caption>
+<thead>
+<tr>
+<th scope="col">Week</th>
+<th scope="col">#</th>
+<th scope="col">Topic</th>
+<th scope="col">Slides</th>
+<th scope="col">Demo</th>
+<th scope="col">Reading</th>
+<th scope="col">Assignments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="week">Week 1 · Intro Notebooks</td>
+<td class="num">1</td>
+<td>Introduction</td>
+<td><a href="https://docs.google.com/presentation/d/1cQAUkF9XblxSjKuidnEt93CAZmVIiWTSJOFRx83rcl0/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec01/lec01.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/01-intro/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td>
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab01/lab01.ipynb">Lab 01 · Using Jupyter Notebooks</a><br>
+Discussion 1:
+<a href="https://docs.google.com/presentation/d/12vNI04npY9luHMFVcZOi8h8eBhttI2Y7DR1v1MevfmY/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a> ·
+<a href="https://drive.google.com/file/d/1e_mJqWSzu7rieQC6Fs4pGwb23WafLkRP/view?usp=sharing" target="_blank" rel="noopener noreferrer">Worksheet</a>
+</td>
+</tr>
+<tr class="wk-alt">
+<td class="week">Week 2 · Computation of Rates, Python Names</td>
+<td class="num">2</td>
+<td>Computation of Rates &amp; Data Types</td>
+<td><a href="https://docs.google.com/presentation/d/1nm_m2966No93UqcA3sfkR6kucxvUmCc4ifcXVRMPa1g/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec02/lec02.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/02-datatypes/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td>
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab02/lab02.ipynb">Lab 02 · Python Names</a><br>
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=hw/hw01/hw01.ipynb">Homework 1 · Intro to Python &amp; Jupyter</a><br>
+Discussion 2:
+<a href="https://docs.google.com/presentation/d/1YFm8i3JEPpbl7O6KZ3QUlYd4SkOlXy2BmS-ieTICtyU/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a> ·
+<a href="https://drive.google.com/file/d/1xj6WjNn1J2qtvQCw9IZDv7p-Lupmr7b-/view?usp=sharing" target="_blank" rel="noopener noreferrer">Worksheet</a>
+</td>
+</tr>
+<tr>
+<td class="week" rowspan="2">Week 3 · Arrays and Tables</td>
+<td class="num">3</td>
+<td>Arrays</td>
+<td><a href="https://docs.google.com/presentation/d/1fltLD2CaeWUweLsXjP9lnfArmHiBrKly46h2Wa3JYNE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec03/lec03.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/03-arrays/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td rowspan="2">
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab03/lab03.ipynb">Lab 03 · Print, Arrays, and Tables</a><br>
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=hw/hw02/hw02.ipynb">Homework 2 · Arrays and Table Fundamentals</a><br>
+Discussion 3:
+<a href="https://docs.google.com/presentation/d/1TLlraZCW9_HoWSlLDsibYICizUeyZuJm0_nJuxRO0IY/edit?usp=drive_link" target="_blank" rel="noopener noreferrer">Slides</a> ·
+<a href="https://drive.google.com/file/d/1tx50K_dRv2PAfqvbZo2cfTEclY5HgmfP/view?usp=sharing" target="_blank" rel="noopener noreferrer">Worksheet</a>
+</td>
+</tr>
+<tr>
+<td class="num">4</td>
+<td>Tables</td>
+<td><a href="https://docs.google.com/presentation/d/1q7pltNgHy1Pr-COXFLXQ-kVvEfw3ZqdYgLXy-ylh0Eg/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec04/lec04.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/04-tables/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+</tr>
+<tr class="wk-alt">
+<td class="week" rowspan="2">Week 4 · Variables</td>
+<td class="num">5</td>
+<td>Variables</td>
+<td><a href="https://docs.google.com/presentation/d/1gJEBxHTz9TXJMWANn5eH01_o0HZ9rTJG6yASWx0TrJg/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td class="muted">—</td>
+<td><a href="https://data6.org/notes/05-variables/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td rowspan="2">
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab04/lab04.pdf">Lab 04 · SF Food Safety (PDF)</a><br>
+<span class="muted">Discussion 4 · Quiz 1 Review</span>
+</td>
+</tr>
+<tr class="wk-alt">
+<td class="num">6</td>
+<td>Variables II</td>
+<td><a href="https://docs.google.com/presentation/d/1WxC8Rdh-jhuu1RQ8mZINc67VNIN5vVfY4AbbPJUpa3w/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td class="muted">—</td>
+<td><a href="https://data6.org/notes/06-variables-ii/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+</tr>
+<tr>
+<td class="week">Week 5 · Quiz, Visualizations</td>
+<td class="num">7</td>
+<td>Visualizations</td>
+<td><a href="https://docs.google.com/presentation/d/1kHypBMRJ_HCOeC543VrwRDQnQI0_oogieRPN6GSlUHw/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec07/lec07.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/07-visualizations/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td>
+<span class="quiz">Quiz 1 · Rates, Variables, and Tables</span><br>
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab05/lab05.ipynb">Lab 05 · Visualization</a><br>
+Discussion 5:
+<a href="https://drive.google.com/file/d/13-NE36RB30Ouku0okuNaLTjheFkMN2b5/view?usp=sharing" target="_blank" rel="noopener noreferrer">Worksheet</a>
+</td>
+</tr>
+<tr class="wk-alt">
+<td class="week" rowspan="2">Week 6 · Distributions and Spread</td>
+<td class="num">8</td>
+<td>Histograms</td>
+<td><a href="https://docs.google.com/presentation/d/1vbM8x18k9J-NhwY76yQf-bV70Ev2Lddg_NJfRURhJeA/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec08/lec08.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/08-histograms/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td rowspan="2">
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab06/lab06.ipynb">Lab 06 · Histograms and Summary Statistics</a><br>
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=hw/hw03/hw03.ipynb">Homework 3 · Data Visualization</a><br>
+Discussion 6:
+<a href="https://drive.google.com/file/d/1sciPOXYL70LGHaV9ahBX4Qy3GtM4osXw/view?usp=sharing" target="_blank" rel="noopener noreferrer">Worksheet</a>
+</td>
+</tr>
+<tr class="wk-alt">
+<td class="num">9</td>
+<td>Summary Statistics</td>
+<td><a href="https://docs.google.com/presentation/d/19heoEFT4o65jGiWT0kUhDIZQke_xOw7h1uK0PrnVkc4/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec09/lec09.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/09-summary-statistics/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="2">Week 7 · Advanced Table Methods I</td>
+<td class="num">10</td>
+<td>Boolean Predicates</td>
+<td><a href="https://docs.google.com/presentation/d/1wiRmTM2Niuo9wpfOtMaGSAJM_iM5dUY3kmORd2ZivTM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec10/lec10.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/10-boolean-predicates/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td rowspan="2">
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=project/project1/project1.ipynb">Project 1 · Education, Admissions, and Simpson's Paradox</a><br>
+<span class="muted">Lab 7 · Quiz 2 Review Session (in class)</span><br>
+Discussion 7:
+<a href="https://drive.google.com/file/d/1Hj0Z3cN_nZssWqv7wGmia6F8paVq41Df/view?usp=sharing" target="_blank" rel="noopener noreferrer">Worksheet</a>
+</td>
+</tr>
+<tr>
+<td class="num">11</td>
+<td>Grouping</td>
+<td><a href="https://docs.google.com/presentation/d/1BKyIvCGRb4AqQaQKvq4DAVoQyEqQN4dMETe_o2NbYnM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec11/lec11.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/11-group/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+</tr>
+<tr class="wk-alt">
+<td class="week">Week 8 · Advanced Table Methods II</td>
+<td class="num">12</td>
+<td>Pivots and Joins</td>
+<td><a href="https://docs.google.com/presentation/d/12uM_z5LoJopyiBLsIHm4YIvidsQpa8DhloVcDfbAf6w/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec12/lec12.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/12-pivot-join/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td>
+<span class="quiz">Quiz 2 · Visualizations and Distributions</span><br>
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab08/lab08.ipynb">Lab 08 · Grouping, Pivoting and Joining</a><br>
+Discussion 8:
+<a href="https://drive.google.com/file/d/1XowTTSHhe1NZP51OHVPtbs3S2zHLhWIE/view?usp=sharing" target="_blank" rel="noopener noreferrer">Worksheet</a>
+</td>
+</tr>
+<tr>
+<td class="week" rowspan="2">Week 9 · Functions and Control 1</td>
+<td class="num">13</td>
+<td>Functions</td>
+<td><a href="https://docs.google.com/presentation/d/1u7bLPQVLlUIIyXsOtSqb7RSTKRkmaNF1Ev_69zjLL-M/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec13/lec13.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/13-functions/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td rowspan="2">
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab09/lab09.ipynb">Lab 09 · Functions and Conditionals</a><br>
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=hw/hw04/hw04.ipynb">Homework 4 · Functions and Conditionals</a><br>
+Discussion 9:
+<a href="https://drive.google.com/file/d/1xTMRE29rj413pwSFziV2h2DvQE11Y1jN/view?usp=sharing" target="_blank" rel="noopener noreferrer">Worksheet</a>
+</td>
+</tr>
+<tr>
+<td class="num">14</td>
+<td>Conditionals</td>
+<td><a href="https://docs.google.com/presentation/d/1cnDJYiyBhDXneXYv7MT3qUnAPapOC506sh2e8FvCp8M/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec14/lec14.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/14-conditionals/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+</tr>
+<tr class="wk-alt">
+<td class="week" rowspan="2">Week 10 · Functions and Control 2</td>
+<td class="num">15</td>
+<td>Iteration</td>
+<td><a href="https://docs.google.com/presentation/d/1_IYd0AyntT8AkXhw9hfYBw3MdUPl4XUoAihZ8tJ04Fc/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec15/lec15.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/15-iteration/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td rowspan="2">
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab10/lab10.ipynb">Lab 10 · Iterations</a><br>
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=hw/hw05/hw05.ipynb">Homework 5 · Functions, Algorithms, and Measurements</a><br>
+Discussion 10:
+<a href="https://drive.google.com/file/d/1v_ADN4wzu6r0ch_ElHfRN9Lo1zuqjQgU/view?usp=sharing" target="_blank" rel="noopener noreferrer">Worksheet</a>
+</td>
+</tr>
+<tr class="wk-alt">
+<td class="num">16</td>
+<td>Measurements</td>
+<td><a href="https://docs.google.com/presentation/d/13mJmUvWdBpJS9NYmK-mniefU7sikqWtIQIUGGPq3xcI/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec16/lec16.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/16-measurements/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="2">Week 11 · Measurements and Algorithms</td>
+<td class="num">17</td>
+<td>Dictionaries</td>
+<td><a href="https://docs.google.com/presentation/d/1qqNFJSMPfvBv3-6Zm_uIl40W09Gu4RFEQV73zaw30CE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec17/lec17.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/17-dictionaries/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td rowspan="2">
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab11/lab11.ipynb">Lab 11 · Dictionaries</a><br>
+Discussion 11 · Quiz 3 Review
+(<a href="https://pythontutor.com/render.html#mode=edit" target="_blank" rel="noopener noreferrer">Python Tutor</a>)
+</td>
+</tr>
+<tr>
+<td class="num">18</td>
+<td>HTML</td>
+<td><a href="https://docs.google.com/presentation/d/1QN797mY5R416s9UqESBnDNDGDHstWDNkqS-vhr3PUrQ/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td><a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lectures/lec18/lec18.ipynb">Demo</a></td>
+<td><a href="https://data6.org/notes/18-html/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+</tr>
+<tr class="wk-alt">
+<td class="week">Week 12 · Quiz, Files, and Dictionaries</td>
+<td class="num">—</td>
+<td class="muted">Quiz week</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+<td>
+<span class="quiz">Quiz 3 · Functions and Control</span><br>
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=project/project2/project2.ipynb">Project 2 · Wikipedia and Genius</a><br>
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab12/lab12.ipynb">Lab 12 · BeautifulSoup</a>
+</td>
+</tr>
+<tr>
+<td class="week" rowspan="2">Week 13 · Computational Social Science</td>
+<td class="num">19</td>
+<td>CSS</td>
+<td><a href="https://docs.google.com/presentation/d/1UmkNWQJdoEzsiM7H2DrkV9ghUkiaiN1o733bDC4uaYE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td class="muted">—</td>
+<td><a href="https://data6.org/notes/19-css/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td rowspan="2">
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=lab/lab13/lab13.ipynb">Lab 13 · APIs, Prompt Engineering</a><br>
+<span class="muted">Discussion 13 · Impact of LLMs</span>
+</td>
+</tr>
+<tr>
+<td class="num">20</td>
+<td>Web Coding</td>
+<td><a href="https://docs.google.com/presentation/d/1-ljp0mvgDFZYQgh5gkuSMl6oYSKxHZUwiB-nGoG4EPs/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td class="muted">—</td>
+<td><a href="https://data6.org/notes/20-coding/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+</tr>
+<tr class="wk-alt">
+<td class="week" rowspan="2">Week 14 · LLMs and Conclusion</td>
+<td class="num">21</td>
+<td>Generative AI</td>
+<td><a href="https://docs.google.com/presentation/d/1en284_-Hy7ZM0BqoPaAsmoxwcwaQU8hVs0sSWiSoI6w/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td class="muted">—</td>
+<td><a href="https://data6.org/notes/21-genai/" target="_blank" rel="noopener noreferrer">Notes</a></td>
+<td rowspan="2">
+<span class="muted">Lab 14 · Final Project Working Time (in class)</span><br>
+Final Project Part A:
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=project/project_final/project_final_partA.ipynb">Coding</a> ·
+<a href="https://docs.google.com/document/d/11fLAJmCwJT55pWUVhHQQ2YXkPtPcGrH7Bmn0DBWM85M/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Written</a><br>
+Final Project Part B:
+<a target="_blank" rel="noopener" href="https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html?path=project/project_final/project_final_partB.ipynb">Coding</a> ·
+<a href="https://docs.google.com/document/d/1xT-5wWedzn2U85U3GpnE40SFskxX-hNzwOGc67Asw8o/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Written</a><br>
+Discussion 14:
+<a href="https://drive.google.com/file/d/1v2Ujm9RLihpf15awUehqM2UBIpFTz-Bw/view?usp=sharing" target="_blank" rel="noopener noreferrer">Worksheet</a>
+</td>
+</tr>
+<tr class="wk-alt">
+<td class="num">22</td>
+<td>Conclusion</td>
+<td><a href="https://docs.google.com/presentation/d/1fb3etiM-x4LqrSBdWulnfj7a0wBeVjT6NdYg2T1t6PE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a></td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+---
+
+Page: Data 6 › Useful Links
+Source: https://ucb-dsus-adopters.github.io/courses/data6/useful-links/
+
+# Useful Links
+
+## Course
+
+- **Course notes:** [data6.org/notes](https://data6.org/notes/), the lecture notes for the
+  course ([source](https://github.com/data-6-berkeley/notes))
+- **Zero to Data 6:** [data6.org/zero-to-data-6](http://data6.org/zero-to-data-6/), context
+  and resources for running Data 6
+- **DUBOIS curriculum:** [dubois-ctds.github.io](https://dubois-ctds.github.io/), the
+  NSF-funded project behind Data 6, including modular adoption options
+
+## Materials
+
+- **Course calendar:** every lecture and assignment week by week in the
+  [Data 6 calendar](calendar.md)
+- **Notebooks in your browser:** [Data 6 xeus-lite](https://dubois-ctds.github.io/data6-xeus-lite/lab/index.html)
+- **Public student materials:** [ucb-dsus-adopters/data-6-materials-student](https://github.com/ucb-dsus-adopters/data-6-materials-student)
 
 ---
 
@@ -849,13 +1152,11 @@ It combines inference, computing, and statistics (hypothesis testing, modeling,
 visualization, and more) into a single introductory course. The full set of materials
 used at Berkeley is available to adopt.
 
-- Course site: [data8.org](http://data8.org) · Textbook:
-  [inferentialthinking.com](https://www.inferentialthinking.com/chapters/intro)
-- Zero to Data 8 guide: [data8.org/zero-to-data-8](https://data8.org/zero-to-data-8/intro.html) -
-  syllabus, lectures, course staff, and context for running Data 8
-- Browse notebooks in your browser: [Data 8 xeus-lite](http://data8.org/materials-fds-xeus-lite/)
-- Public student materials: [ucb-dsus-adopters/materials-fds-v2](https://github.com/ucb-dsus-adopters/materials-fds-v2)
-- Institutions using Data 8: [Data 8 Inspired Curriculum](inspired.md)
+!!! abstract "Preview the course"
+
+    See every lecture, reading, and lab week by week in the [course calendar](calendar.md), see the
+    [institutions teaching Data 8](inspired.md), and find the textbook, course site, and
+    Zero to Data 8 guide in [Useful Links](useful-links.md).
 
 !!! tip "Quick start"
 
@@ -1064,20 +1365,434 @@ you adapt or redistribute:
 
 See [Understanding Licenses](../../how-to-adopt/licenses.md) for how to read these terms.
 
-## Explore the materials in your browser
-
-<!-- Shared block: browser-based course calendar (xeus-lite).
-     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
-The full course calendar is also available as an in-browser notebook preview, with links
-to slides, worksheets, and videos where available. It runs the notebooks directly in your
-browser (xeus-lite), so it is handy for previewing the materials. It is not meant for
-active classroom use, but it is a quick way to explore what the course covers.
-
-[Browse Data 8 notebooks in your browser](http://data8.org/materials-fds-xeus-lite/)
-
 ## Need help?
 
 Email [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu) or see [Support](../../how-to-adopt/support.md).
+
+---
+
+Page: Data 8 › Calendar
+Source: https://ucb-dsus-adopters.github.io/courses/data8/calendar/
+
+# Data 8 Calendar
+
+The full Data 8 term at a glance. Links open lecture and lab notebooks in your browser
+with [xeus-lite](https://github.com/jupyterlite/xeus), so you can preview any material
+without installing anything or signing in. Dates are left out so you can map the weeks
+onto your own term.
+
+!!! info "Based on the Spring 2022 materials"
+
+    This calendar follows [Version 1](adoption.md#1-choose-your-adoption-version) of the
+    Data 8 materials ([data-8/materials-fds](https://github.com/data-8/materials-fds),
+    Spring 2022). Version 2 (Spring 2026), the recommended version for new adopters, may
+    differ in places; see the
+    [Spring 2022 vs Spring 2026 comparison (PDF)](https://github.com/ucb-dsus-adopters/materials-fds-private-v2/blob/main/data8_sp22_vs_sp26_changes.pdf).
+
+[:material-notebook-outline: Open all Data 8 notebooks in your browser](http://data8.org/materials-fds-xeus-lite/lab/index.html){ .md-button .md-button--primary target="_blank" rel="noopener" }
+
+<div class="course-calendar-wrap" markdown="0">
+<table class="schedule course-calendar">
+<caption>Weekly schedule</caption>
+<thead>
+<tr>
+<th scope="col">Week</th>
+<th scope="col">#</th>
+<th scope="col">Topic</th>
+<th scope="col">Lecture</th>
+<th scope="col">Video</th>
+<th scope="col">Reading</th>
+<th scope="col">Assignments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="week" rowspan="2">Week 1</td>
+<td class="num">1</td>
+<td>Introduction</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec01.ipynb">Demo</a></td>
+<td><a href="https://www.youtube.com/watch?v=A67W58MDonk&list=PL3juAj0fqNsLLBRFnTAby0VjByHoFb0qQ" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/01/1/intro.html">1.1</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/01/2/why-data-science.html">1.2</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/01/3/Plotting_the_Classics.html">1.3</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lab/lab01/lab01.ipynb">Lab 1 · Expressions</a></td>
+</tr>
+<tr>
+<td class="num">2</td>
+<td>Cause and Effect</td>
+<td class="muted">—</td>
+<td><a href="https://www.youtube.com/watch?v=GEjqkHexELI" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/02/causality-and-experiments.html">Ch. 2</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw01/hw01.ipynb">Homework 1</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 2</td>
+<td class="num">3</td>
+<td>Tables</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec03.ipynb">Demo</a></td>
+<td><a href="https://www.youtube.com/watch?v=oTPPF5axPck" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/03/programming-in-python.html">Ch. 3</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lab/lab02/lab02.ipynb">Lab 2 · Table operations</a></td>
+</tr>
+<tr>
+<td class="num">4</td>
+<td>Data Types</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec04.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/G8y-a64esvw" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/04/Data_Types.html">Ch. 4</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/05/Sequences.html">Ch. 5</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">5</td>
+<td>Building Tables</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec05.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/PKyK1fd_81s" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/06/1/Sorting_Rows.html">6.1</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/06/2/Selecting_Rows.html">6.2</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw02/hw02.ipynb">Homework 2</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 3</td>
+<td class="num">6</td>
+<td>Census</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec06.ipynb">Demo</a></td>
+<td><a href="https://www.youtube.com/watch?v=NH09Fjdl56A" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/06/3/Example_Population_Trends.html">6.3</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/06/4/Example_Sex_Ratios.html">6.4</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lab/lab03/lab03.ipynb">Lab 3 · Data types &amp; tables</a></td>
+</tr>
+<tr>
+<td class="num">7</td>
+<td>Charts</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec07.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/ZUZ2yFs3WQI" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/07/Visualization.html">Ch. 7</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/07/1/Visualizing_Categorical_Distributions.html">7.1</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">8</td>
+<td>Histograms</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec08.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/DIsb7yIqaI4" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/07/2/Visualizing_Numerical_Distributions.html">7.2</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/07/3/Overlaid_Graphs.html">7.3</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw03/hw03.ipynb">Homework 3</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 4</td>
+<td class="num">9</td>
+<td>Functions</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec09.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/l5DS6dk3kIA" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/08/Functions_and_Tables.html">Ch. 8</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/08/1/Applying_a_Function_to_a_Column.html">8.1</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lab/lab04/lab04.ipynb">Lab 4 · Functions &amp; visualizations</a></td>
+</tr>
+<tr>
+<td class="num">10</td>
+<td>Groups</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec10.ipynb">Demo</a></td>
+<td><a href="https://www.youtube.com/watch?v=acK3KAagCUc" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/08/2/Classifying_by_One_Variable.html">8.2</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/08/3/Cross-Classifying_by_More_than_One_Variable.html">8.3</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">11</td>
+<td>Pivots and Joins</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec11.ipynb">Demo</a></td>
+<td><a href="https://www.youtube.com/watch?v=ZKsdrPVc61g" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/08/4/Joining_Tables_by_Columns.html">8.4</a></td>
+<td>
+<a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw04/hw04.ipynb">Homework 4</a><br>
+<a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=project/project1/project1.ipynb">Project 1 · World progress</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 5</td>
+<td class="num">12</td>
+<td>Table Examples</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec12.ipynb">Demo</a></td>
+<td><a href="https://www.youtube.com/watch?v=VvzHwI85Lg8" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/08/5/Bike_Sharing_in_the_Bay_Area.html">8.5</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=project/project1/project1.ipynb">Lab · Project 1</a></td>
+</tr>
+<tr>
+<td class="num">13</td>
+<td>Conditionals and Iteration</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec13.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/-UhcNhNFln0" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/09/Randomness.html">Ch. 9</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/09/1/Conditional_Statements.html">9.1</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/09/2/Iteration.html">9.2</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">14</td>
+<td>Chance</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec14.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/Z4PP4wfbeOQ" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/09/3/Simulation.html">9.3</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/09/4/Monty_Hall_Problem.html">9.4</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw05/hw05.ipynb">Homework 5</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 6</td>
+<td class="num">—</td>
+<td class="holiday">Holiday · No class</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lab/lab05/lab05.ipynb">Lab 5 · Conditionals, iteration, tables</a></td>
+</tr>
+<tr>
+<td class="num">15</td>
+<td>Sampling</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec15.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/fD2wGhOo-Ng" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/09/5/Finding_Probabilities.html">9.5</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/10/Sampling_and_Empirical_Distributions.html">Ch. 10</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">16</td>
+<td>Models</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec16.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/kiu3ZStwXY8" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/10/2/Sampling_from_a_Population.html">10.2</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/10/3/Empirical_Distribution_of_a_Statistic.html">10.3</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/10/4/Random_Sampling_in_Python.html">10.4</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw06/hw06.ipynb">Homework 6</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 7</td>
+<td class="num">17</td>
+<td>Comparing Distributions</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec17.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/ondio0efWMo" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/11/1/Assessing_a_Model.html">11.1</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/11/2/Multiple_Categories.html">11.2</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lab/lab06/lab06.ipynb">Lab 6 · Assessing models</a></td>
+</tr>
+<tr>
+<td class="num">18</td>
+<td>Decisions and Uncertainty</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec18.ipynb">Demo</a></td>
+<td><a href="https://www.youtube.com/watch?v=C8EbzXMagtQ" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/11/3/Decisions_and_Uncertainty.html">11.3</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/11/4/Error_Probabilities.html">11.4</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw07/hw07.ipynb">Homework 7</a></td>
+</tr>
+<tr>
+<td class="num">19</td>
+<td>A/B Testing</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec19.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/d-KZHimvbxg" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/11/4/Error_Probabilities.html">11.4</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/12/1/AB_Testing.html">12.1</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 8</td>
+<td class="num">20</td>
+<td>Causality</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec20.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/fD_VNWNIHDk" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/12/2/Causality.html">12.2</a></td>
+<td class="muted">Lab · Midterm review (see course)</td>
+</tr>
+<tr>
+<td class="num">21</td>
+<td>Examples</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec21.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/tjTFPFeg1Hk" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/12/3/Deflategate.html">12.3</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">22</td>
+<td>Midterm Review</td>
+<td class="muted">—</td>
+<td><a href="https://youtu.be/oTwr-hGvAho" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td class="muted">—</td>
+<td><span class="muted">Midterm exam</span></td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 9</td>
+<td class="num">23</td>
+<td>Confidence Intervals</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec23.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/g5ySSjoQESQ" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/13/Estimation.html">Ch. 13</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/13/1/Percentiles.html">13.1</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/13/2/Bootstrap.html">13.2</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lab/lab07/lab07.ipynb">Lab 7 · A/B testing</a></td>
+</tr>
+<tr>
+<td class="num">24</td>
+<td>Interpreting Confidence</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec24.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/XqXoOuXg-74" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/13/3/Confidence_Intervals.html">13.3</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/13/4/Using_Confidence_Intervals.html">13.4</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">25</td>
+<td>Center and Spread</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec25.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/SVAdCdjdRFw" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/14/Why_the_Mean_Matters.html">Ch. 14</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/14/1/Properties_of_the_Mean.html">14.1</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/14/2/Variability.html">14.2</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw08/hw08.ipynb">Homework 8</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 10</td>
+<td class="num">26</td>
+<td>The Normal Distribution</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec26.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/_ztwQ6osfBU" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/14/3/SD_and_the_Normal_Curve.html">14.3</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/14/4/Central_Limit_Theorem.html">14.4</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lab/lab08/lab08.ipynb">Lab 8 · Sample means</a></td>
+</tr>
+<tr>
+<td class="num">27</td>
+<td>Sample Means</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec27.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/rWjKVzWOWBQ" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/14/5/Variability_of_the_Sample_Mean.html">14.5</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">28</td>
+<td>Designing Experiments</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec28.ipynb">Demo</a></td>
+<td><a href="https://www.youtube.com/watch?v=X_I0JdNb18" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/14/6/Choosing_a_Sample_Size.html">14.6</a></td>
+<td>
+<a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw09/hw09.ipynb">Homework 9</a><br>
+<a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=project/project2/project2.ipynb">Project 2 · Climate</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 11</td>
+<td class="num">29</td>
+<td>Correlation</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec29.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/8sX_uQUhPl0" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/15/Prediction.html">Ch. 15</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/15/1/Correlation.html">15.1</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=project/project2/project2.ipynb">Lab · Project 2</a></td>
+</tr>
+<tr>
+<td class="num">30</td>
+<td>Linear Regression</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec30.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/cPJRpfONHhY" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/15/2/Regression_Line.html">15.2</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">31</td>
+<td>Least Squares</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec31.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/ThfdnVkirtE" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/15/3/Method_of_Least_Squares.html">15.3</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/15/4/Least_Squares_Regression.html">15.4</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw10/hw10.ipynb">Homework 10</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 12</td>
+<td class="num">32</td>
+<td>Residuals</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec32.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/kDqq-qMML4I" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/15/5/Visual_Diagnostics.html">15.5</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/15/6/Numerical_Diagnostics.html">15.6</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lab/lab09/lab09.ipynb">Lab 9 · Regression</a></td>
+</tr>
+<tr>
+<td class="num">33</td>
+<td>Regression Inference</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec33.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/BnYXQjJ1wog" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/16/Inference_for_Regression.html">Ch. 16</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">34</td>
+<td>Privacy (Guest Lecture)</td>
+<td class="muted">—</td>
+<td><a href="https://youtu.be/ihc3k5Ov9ec" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td class="muted">—</td>
+<td>
+<a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw11/hw11.ipynb">Homework 11</a><br>
+<a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=project/project3/project3.ipynb">Project 3 · Classifying movies</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="3">Week 13</td>
+<td class="num">35</td>
+<td>Classification</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec35.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/U2LBRcPH1A4" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/17/Classification.html">Ch. 17</a>,
+<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/17/1/Nearest_Neighbors.html">17.1</a>–<a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/17/3/Rows_of_Tables.html">17.3</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=project/project3/project3.ipynb">Lab · Project 3</a></td>
+</tr>
+<tr>
+<td class="num">36</td>
+<td>Classifiers</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec36.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/XwMPGx9LJDU" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/17/4/Implementing_the_Classifier.html">17.4</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">37</td>
+<td>Updating Probabilities</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec37.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/rQkLwLNbNKE" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td><a target="_blank" rel="noopener" href="https://www.inferentialthinking.com/chapters/18/Updating_Predictions.html">Ch. 18</a></td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=hw/hw12/hw12.ipynb">Homework 12</a></td>
+</tr>
+<tr>
+<td class="week" rowspan="4">Week 14</td>
+<td class="num">38</td>
+<td>Case Study: Health</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec38.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/XiLK2al764c" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td class="muted">—</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lab/lab10/lab10.ipynb">Lab 10 · Conditional probability</a></td>
+</tr>
+<tr>
+<td class="num">39</td>
+<td>Case Study: Education</td>
+<td><a target="_blank" rel="noopener" href="http://data8.org/materials-fds-xeus-lite/lab/index.html?path=lectures/lec39.ipynb">Demo</a></td>
+<td><a href="https://youtu.be/zjEe1IJMVIc" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">40</td>
+<td>Conclusion</td>
+<td class="muted">—</td>
+<td><a href="https://youtu.be/rXlh7W5lsiM" target="_blank" rel="noopener noreferrer">Watch</a></td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="num">—</td>
+<td>Final Exam</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+<td><span class="muted">Final exam</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
 ---
 
@@ -2158,18 +2873,38 @@ Source: https://ucb-dsus-adopters.github.io/courses/data8/useful-links/
 
 # Useful Links
 
-- All resources related to Data Science at Berkeley can be found [here](https://data.berkeley.edu/)
-- To see other schools that have a Data Science Program, follow [this link](https://docs.google.com/spreadsheets/d/1ycAN3V9O4lg8MwczpTj8kDgNts7vA61R23LwF1atvRw/edit#gid=1343969407)
-- If you want to learn how to use the datascience package, you can find the documentation [here](http://data8.org/datascience/)
-- The Data Science Education Program hosts an Annual National Workshop on Data Science Education, you can find more information about it [on this website](https://data.berkeley.edu/2024workshop)
+## Course
+
+- **Course site:** [data8.org](http://data8.org), current and past semesters
+- **Textbook:** [Computational and Inferential Thinking](https://www.inferentialthinking.com/chapters/intro)
+  (free online)
+- **Zero to Data 8:** [data8.org/zero-to-data-8](https://data8.org/zero-to-data-8/intro.html),
+  syllabus, lectures, course staff, and context for running Data 8
+- **`datascience` package documentation:** [data8.org/datascience](http://data8.org/datascience/)
+
+## Materials
+
+- **Course calendar:** every lecture, reading, and assignment week by week in the
+  [Data 8 calendar](calendar.md)
+- **Notebooks in your browser:** [Data 8 xeus-lite](http://data8.org/materials-fds-xeus-lite/lab/index.html)
+- **Public student materials:** [ucb-dsus-adopters/materials-fds-v2](https://github.com/ucb-dsus-adopters/materials-fds-v2)
+- **Institutions teaching Data 8:** [Data 8 Inspired Curriculum](inspired.md)
+
+## Data science education
+
+- **Data Science at Berkeley:** [data.berkeley.edu](https://data.berkeley.edu/)
+- **Other schools with data science programs:**
+  [community-maintained list](https://docs.google.com/spreadsheets/d/1ycAN3V9O4lg8MwczpTj8kDgNts7vA61R23LwF1atvRw/edit#gid=1343969407)
+- **National Workshop on Data Science Education:** hosted annually by the Data Science
+  Education Program ([2024 workshop](https://data.berkeley.edu/2024workshop))
 
 ---
 
-Page: Data C88C
+Page: Data C88C › Adoption
 Source: https://ucb-dsus-adopters.github.io/courses/data88c/
 
 <div class="course-hero course-hero--data88c" markdown>
-![Data C88C](../assets/data88c_logo.png){ .hero-logo }
+![Data C88C](../../assets/data88c_logo.png){ .hero-logo }
 # Data C88C: Computational Structures in Data Science
 </div>
 
@@ -2180,10 +2915,10 @@ programming, linked lists and trees, iterators and generators, efficiency, and S
 course is organized as 19 modules of short lecture videos, each with slides, a quiz, and
 (for most modules) a Jupyter lab notebook. The full set of materials is available to adopt.
 
-- Optional textbook: [Composing Programs](https://composingprograms.com/3ed/)
-- Labs as a Jupyter Book: [edx-berkeley.github.io/88C-student](https://edx-berkeley.github.io/88C-student/)
-- Browse notebooks in your browser: [Data C88C xeus-lite](https://ucb-dsus-adopters.github.io/materials-csds/)
-- Public student materials: [ucb-dsus-adopters/materials-csds](https://github.com/ucb-dsus-adopters/materials-csds)
+!!! abstract "Preview the course"
+
+    See every lecture, reading, and lab week by week in the [course calendar](calendar.md), and find the
+    optional textbook and the labs Jupyter Book in [Useful Links](useful-links.md).
 
 !!! tip "Quick start"
 
@@ -2365,26 +3100,717 @@ notebook; if anything fails, check the log file first.
     not redistributed. This protects the integrity of the course materials for every
     adopting institution.
 
-## Explore the materials in your browser
-
-<!-- Shared block: browser-based course calendar (xeus-lite).
-     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
-The full course calendar is also available as an in-browser notebook preview, with links
-to slides, worksheets, and videos where available. It runs the notebooks directly in your
-browser (xeus-lite), so it is handy for previewing the materials. It is not meant for
-active classroom use, but it is a quick way to explore what the course covers.
-
-[Browse Data C88C notebooks in your browser](https://ucb-dsus-adopters.github.io/materials-csds/)
-
 ## License
 
 The Data C88C student materials are licensed under
 [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
-See [Understanding Licenses](../how-to-adopt/licenses.md) for how to read these terms.
+See [Understanding Licenses](../../how-to-adopt/licenses.md) for how to read these terms.
 
 ## Need help?
 
-Email [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu) or see [Support](../how-to-adopt/support.md).
+Email [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu) or see [Support](../../how-to-adopt/support.md).
+
+---
+
+Page: Data C88C › Calendar
+Source: https://ucb-dsus-adopters.github.io/courses/data88c/calendar/
+
+# Data C88C Calendar
+
+All 19 Data C88C modules at a glance. Links open lab notebooks in your browser
+with [xeus-lite](https://github.com/jupyterlite/xeus), so you can preview any material
+without installing anything or signing in. Dates are left out so you can pace the modules
+to fit your own term.
+
+[:material-notebook-outline: Open all Data C88C notebooks in your browser](https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html){ .md-button .md-button--primary target="_blank" rel="noopener" }
+
+<div class="course-calendar-wrap" markdown="0">
+<table class="schedule course-calendar">
+<caption id="schedule-caption">Modules</caption>
+<thead>
+<tr>
+<th scope="col">Section</th>
+<th scope="col">Topic</th>
+<th scope="col">Video</th>
+<th scope="col">Slides</th>
+<th scope="col">Lab</th>
+</tr>
+</thead>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 1</span><span class="mod-title">Introduction</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab00/lab00.ipynb">Lab 00: Getting Started</a></td>
+</tr>
+<tr>
+<td class="num">Intro</td>
+<td>What to Expect in This Course</td>
+<td><a href="https://drive.google.com/file/d/1vnYicRfvEbZpfXd4hV9jMbyCLEqhuw9u/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: What to Expect in This Course (opens in new tab)</span></a></td>
+<td><span class="muted" aria-hidden="true">—</span><span class="sr-only">No slides</span></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">1.1</td>
+<td>Computer Science vs. Data Science</td>
+<td><a href="https://drive.google.com/file/d/1pjiICEkTAg6oz9vufFKZrlbFE5bWpNv2/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 1.1 Computer Science vs. Data Science (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1oDgQ-Ztw-G5jM83tA7Fve1Gbzgc7OmzK/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 1.1 Computer Science vs. Data Science (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 2</span><span class="mod-title">Abstractions and Functions</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab01/lab01.ipynb">Lab 01: Functions</a></td>
+</tr>
+<tr>
+<td class="num">2.1</td>
+<td>Abstraction</td>
+<td><a href="https://drive.google.com/file/d/1hoTafpIfYPgVHqDVcuHdcfWy0jwLuJTl/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 2.1 Abstraction (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1mbfuUII3cWqz5YPpPKLMIpVYCksO32We/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 2.1 Abstraction (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">2.2</td>
+<td>Expressions and Statements</td>
+<td><a href="https://drive.google.com/file/d/12ExhZjcgI0KYqxi-jX0swxPrrzY_AKe7/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 2.2 Expressions and Statements (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1tMBis41bHl4Fv5APEWZ9ruLV23XL7YKU/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 2.2 Expressions and Statements (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">2.3</td>
+<td>Conditionals</td>
+<td><a href="https://drive.google.com/file/d/1gPf0m11YWoEyMwnLMdq5wZgqRX8-U7Ir/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 2.3 Conditionals (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1unFITlMnhhu2AckJ3N4Ebzu6qPd1Mqt0/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 2.3 Conditionals (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">2.4</td>
+<td>Function Definitions</td>
+<td><a href="https://drive.google.com/file/d/17uGy5iEE0NjT2CE9ZIYpk16Vc9HO8bA0/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 2.4 Function Definitions (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1cPmh-DZoOVEnnwSdwZmQ_rgHQ0u_4RwS/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 2.4 Function Definitions (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">2.5</td>
+<td>Functions: Optional Arguments</td>
+<td><a href="https://drive.google.com/file/d/1Pu2CSVOCQSFolqv2g4TLm639Kk6R37Ai/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 2.5 Functions: Optional Arguments (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1MBxT5zBFZ5rEJvhrD9VH-oe3rW8p4Pn8/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 2.5 Functions: Optional Arguments (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">2.6</td>
+<td>Doctests</td>
+<td><a href="https://drive.google.com/file/d/1Lyr3Ow0E8RfORE4vo-yYyd99lOlkqO_s/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 2.6 Doctests (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1523PXfFCJtKniz5cH2Y7Jx9C-PaJzBFk/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 2.6 Doctests (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">2.7</td>
+<td>Python Tutor</td>
+<td><a href="https://drive.google.com/file/d/1EZtcx8ImUonWH-g7vckNomeYINLr0Asz/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 2.7 Python Tutor (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1v6xBVJcF4vmkrhydQajmW0kMWbKzrUqJ/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 2.7 Python Tutor (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 3</span><span class="mod-title">Iteration</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab02/lab02.ipynb">Lab 02: Control</a></td>
+</tr>
+<tr>
+<td class="num">3.1</td>
+<td>Learning Process</td>
+<td><a href="https://drive.google.com/file/d/1E2VnEJGruQOMdSZiEEzWDVM-kvJRFSxI/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 3.1 Learning Process (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/18bMqvtHprqfNRX8SVwEJ5fRgzX7WcEvN/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 3.1 Learning Process (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">3.2</td>
+<td>Iteration with While Loops</td>
+<td><a href="https://drive.google.com/file/d/1I6TW-4DnaQoKSTzsQpKUJhdvcuFS0Svw/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 3.2 Iteration with While Loops (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/13L5v6Pz-gN14pD5jobYAgb2fklZ1JDXV/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 3.2 Iteration with While Loops (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">3.3</td>
+<td>Iteration with For Loops</td>
+<td><a href="https://drive.google.com/file/d/1YuUs_4uqzHTcQZCeIt-ynkkRqR-4_sWl/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 3.3 Iteration with For Loops (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1pFGOQA0UzOCKRV5FU0zt4q6Pwlb20EE_/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 3.3 Iteration with For Loops (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 4</span><span class="mod-title">Sequences and Containers</span></th>
+<td class="lab"><span class="muted">No lab</span></td>
+</tr>
+<tr>
+<td class="num">4.1</td>
+<td>Sequences</td>
+<td><a href="https://drive.google.com/file/d/1NOgNj-wumV0l91nLcIihb7B6peBzKH2s/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 4.1 Sequences (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1CR4jkLZaTjiHSd3Nw5XkK38zcVrns4dY/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 4.1 Sequences (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">4.2</td>
+<td>Lists</td>
+<td><a href="https://drive.google.com/file/d/1fq2Z_Fnfq3RG4Dpe7PpUjAI5auzfYU_G/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 4.2 Lists (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1yWcNPgZ08DU4InSe0VoBZvFRTx07U1q8/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 4.2 Lists (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">4.3</td>
+<td>List Comprehensions</td>
+<td><a href="https://drive.google.com/file/d/1ldM6KsZ3yMS7GSjC3c-h3SRUNavW23OE/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 4.3 List Comprehensions (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1nTfCn1rLfiYnH_qCDOCAqH7llNUhOhRk/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 4.3 List Comprehensions (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">4.4</td>
+<td>Tuples</td>
+<td><a href="https://drive.google.com/file/d/1WNjq_FB-6gxCmBZ9r0TSXKDcoPD3PUOr/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 4.4 Tuples (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1D1aej0lmBSm5KJAzg5qiNJ1xaWWFSf59/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 4.4 Tuples (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 5</span><span class="mod-title">Higher Order Functions</span></th>
+<td class="lab"><span class="muted">No lab</span></td>
+</tr>
+<tr>
+<td class="num">5.1</td>
+<td>Higher Order Functions</td>
+<td><a href="https://drive.google.com/file/d/1QTSws9kdKSPA8G9wznZJvHYcGECPqxZ0/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 5.1 Higher Order Functions (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/170Jo0FUQQ5e8r6RbsPm9B9f3yDJENyyB/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 5.1 Higher Order Functions (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">5.2</td>
+<td>HOFs: Functions That Return Functions</td>
+<td><a href="https://drive.google.com/file/d/1qqc250hkcRbC7N_g6wR95KVOhvtt7fC9/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 5.2 HOFs: Functions That Return Functions (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1mcpMcsCsp6OoA-mFUzUgA7edZlFQviQ5/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 5.2 HOFs: Functions That Return Functions (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">5.3</td>
+<td>Environment Diagrams</td>
+<td><a href="https://drive.google.com/file/d/1ZqBIKm-reLtW_mHnREolWOSiDxhJAitI/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 5.3 Environment Diagrams (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1LQmPcodhJ5f7aughknBR_LH5QBhfU68K/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 5.3 Environment Diagrams (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">5.4</td>
+<td>Environment Diagrams Demo</td>
+<td><a href="https://drive.google.com/file/d/167BHdEa04SKBjqTvNtgv6_Gab4LIpQKN/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 5.4 Environment Diagrams Demo (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1fnpX19n0W1u9xIfBwGWD27IGvjPfAdGZ/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 5.4 Environment Diagrams Demo (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">5.5</td>
+<td>Lambdas</td>
+<td><a href="https://drive.google.com/file/d/1QhuBMLSVnPFQg57fz3RJuGuhOweyTKnJ/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 5.5 Lambdas (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1CRwz3udnzV1Wb-ByIKb2ERS5Es0svAUB/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 5.5 Lambdas (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 6</span><span class="mod-title">Sequences and HOFs</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab03/lab03.ipynb">Lab 03: Higher Order Functions</a></td>
+</tr>
+<tr>
+<td class="num">6.1</td>
+<td>Higher Order Functions Intro</td>
+<td><a href="https://drive.google.com/file/d/1lR3AgU7Hgi1mgkmxW0H8ZwIknlmsul0O/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 6.1 Higher Order Functions Intro (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1E-S9bHEEwS7S9UYcIzui98S39oUIbnRj/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 6.1 Higher Order Functions Intro (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">6.2</td>
+<td>HOFs: Map</td>
+<td><a href="https://drive.google.com/file/d/1K5HIur3pFLnb6JQ44kyfw3FZKDHQPj7B/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 6.2 HOFs: Map (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1McUx_rvN9pcRj00lD8AyMWXHV5gT8Mkw/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 6.2 HOFs: Map (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">6.3</td>
+<td>HOFs: Filter</td>
+<td><a href="https://drive.google.com/file/d/1KwRwwUyFvGPsmzxV0ALD7e3PLN3dykEt/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 6.3 HOFs: Filter (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1k1rVbMVMiMgz4xzWZ-6y2vPVN2DZcV95/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 6.3 HOFs: Filter (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">6.4</td>
+<td>HOFs: Reduce</td>
+<td><a href="https://drive.google.com/file/d/1hlgme-xY8F-Q2DhIgn2fKIjJvLVicJwV/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 6.4 HOFs: Reduce (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/129pPJ5XFwu1PaSsd3tDvcNMJfoYNE1jG/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 6.4 HOFs: Reduce (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">6.5</td>
+<td>HOFs: Acronym</td>
+<td><a href="https://drive.google.com/file/d/1T0a-r357CPRq4VCU0SwQ5-vdvQ88wHB5/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 6.5 HOFs: Acronym (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1g3RJ5w_u6OxZhNZFyrLkIH8nlcbHNzkI/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 6.5 HOFs: Acronym (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">6.6</td>
+<td>HOFs: Wrap Up</td>
+<td><a href="https://drive.google.com/file/d/1_bCP19K2W4K_3X9ASlgEexJ7Vrr9W33V/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 6.6 HOFs: Wrap Up (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1-PhPVL84zEmG9unjYFjvl0TfkqjUGuiH/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 6.6 HOFs: Wrap Up (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 7</span><span class="mod-title">Mutable Data</span></th>
+<td class="lab"><span class="muted">No lab</span></td>
+</tr>
+<tr>
+<td class="num">7.1</td>
+<td>Mutability: Dictionaries</td>
+<td><a href="https://drive.google.com/file/d/1sCiXgu5OX5Cr8u2jR64n1a-ja09wQ3of/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 7.1 Mutability: Dictionaries (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/15BBJ8ebEYBMvelHannV2Vc76wfVmM3IY/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 7.1 Mutability: Dictionaries (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">7.2</td>
+<td>Mutability: Identity</td>
+<td><a href="https://drive.google.com/file/d/1hJMS1ong4m2DatTQeA73j-uHEW4r6CH4/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 7.2 Mutability: Identity (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1TD68baxbUdFoVrk_qQj-s8FlunCPK6Rz/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 7.2 Mutability: Identity (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">7.3</td>
+<td>Mutability: Function Arguments</td>
+<td><a href="https://drive.google.com/file/d/1JPbbKgssblFqW6jo4LVNGRXDDTRD11sM/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 7.3 Mutability: Function Arguments (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1ek6uoQ8mVu-ODqxY0EbzGULJ5D8kxB0q/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 7.3 Mutability: Function Arguments (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">7.4</td>
+<td>Mutability: Functions</td>
+<td><a href="https://drive.google.com/file/d/1I8GZ2SCL74Kst0bl6KuHNRJoJQjRNGT3/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 7.4 Mutability: Functions (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1a3MZd76yve_79NcGXpASqtDfmh7Pwkoi/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 7.4 Mutability: Functions (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 8</span><span class="mod-title">Abstract Data Types</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab04/lab04.ipynb">Lab 04: ADT</a></td>
+</tr>
+<tr>
+<td class="num">8.1</td>
+<td>Abstract Datatypes</td>
+<td><a href="https://drive.google.com/file/d/1JJM_fmBqU-LDWmjCDASrAm8t1zzr7B2b/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 8.1 Abstract Datatypes (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1tuLRrsTPQwP7u7DTDISWhkcqTrKBP32P/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 8.1 Abstract Datatypes (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">8.2</td>
+<td>Point ADT</td>
+<td><a href="https://drive.google.com/file/d/1c14PFLn6LsgDkcjFWQRHWU_-lsgqIuyl/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 8.2 Point ADT (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1tuLRrsTPQwP7u7DTDISWhkcqTrKBP32P/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 8.2 Point ADT (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">8.3</td>
+<td>Example Review: Tic Tac Toe and Phone Book</td>
+<td><a href="https://drive.google.com/file/d/1eGoFdQEn8NPiJvocgkMztklqz5hBypWl/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 8.3 Example Review: Tic Tac Toe and Phone Book (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1tuLRrsTPQwP7u7DTDISWhkcqTrKBP32P/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 8.3 Example Review: Tic Tac Toe and Phone Book (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 9</span><span class="mod-title">Recursion</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab05/lab05.ipynb">Lab 05: Recursion</a></td>
+</tr>
+<tr>
+<td class="num">9.1</td>
+<td>Recursion: Intro</td>
+<td><a href="https://drive.google.com/file/d/1ZW36RWNjhwh7ojR5zFsVJlif1zma0KvC/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 9.1 Recursion: Intro (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1_qplpyHjBhc1ccXN0WSJIZeuFRniLD3E/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 9.1 Recursion: Intro (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">9.2</td>
+<td>Recursion: Countdown</td>
+<td><a href="https://drive.google.com/file/d/1IplRBfNnczbVeQ6I653cZC7Jw2SGCrG0/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 9.2 Recursion: Countdown (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1_qplpyHjBhc1ccXN0WSJIZeuFRniLD3E/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 9.2 Recursion: Countdown (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">9.3</td>
+<td>Recursion: Sum Numbers</td>
+<td><a href="https://drive.google.com/file/d/1anxKuSXVjjfXTk6ht7ZvdFPPOsQxJJGs/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 9.3 Recursion: Sum Numbers (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1_qplpyHjBhc1ccXN0WSJIZeuFRniLD3E/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 9.3 Recursion: Sum Numbers (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">9.4</td>
+<td>Recursion: Palindrome</td>
+<td><a href="https://drive.google.com/file/d/18YCS6OTlcBQOeNduxaooZ76fqkG7xsU4/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 9.4 Recursion: Palindrome (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1_qplpyHjBhc1ccXN0WSJIZeuFRniLD3E/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 9.4 Recursion: Palindrome (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">9.5</td>
+<td>Recursion: Sequences</td>
+<td><a href="https://drive.google.com/file/d/1_iGIfSzNtrJyhuundqZfyyN1G9CS6Dag/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 9.5 Recursion: Sequences (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1_qplpyHjBhc1ccXN0WSJIZeuFRniLD3E/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 9.5 Recursion: Sequences (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">9.6</td>
+<td>Recursion: Wrap Up</td>
+<td><a href="https://drive.google.com/file/d/121dfxOQnKnCsfFS-0yyJQEh6eRrgCG_X/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 9.6 Recursion: Wrap Up (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1_qplpyHjBhc1ccXN0WSJIZeuFRniLD3E/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 9.6 Recursion: Wrap Up (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 10</span><span class="mod-title">Tree Recursion</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab06/lab06.ipynb">Lab 06: Tree Recursion</a></td>
+</tr>
+<tr>
+<td class="num">10.1</td>
+<td>Tree Recursion Intro</td>
+<td><a href="https://drive.google.com/file/d/1hoYLDMNIN5W0jS4RV63yN93FEII0TBO1/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 10.1 Tree Recursion Intro (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1AobSAE8PSzzk3G6sS2PE66QZd0Ys4xUO/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 10.1 Tree Recursion Intro (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">10.2</td>
+<td>The Fibonacci Sequence</td>
+<td><a href="https://drive.google.com/file/d/1XbxX3TKZEIGc1liBzx77Dm217LTb7AsH/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 10.2 The Fibonacci Sequence (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/11LE6qB9zhdF9IQivPe1PHEqsE2UAeA0B/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 10.2 The Fibonacci Sequence (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">10.3</td>
+<td>Count Change</td>
+<td><a href="https://drive.google.com/file/d/1jKbiJ-254pTShOa0s4eBxvyd-wMjSJSZ/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 10.3 Count Change (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/160OpQlHdS-mHM7VEaS4pkgNqFfxVkQv4/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 10.3 Count Change (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">10.4</td>
+<td>Bonus: Quicksort</td>
+<td><a href="https://drive.google.com/file/d/1qfy_GWB3fooEETlYQvbe79i1OI22Oba8/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 10.4 Bonus: Quicksort (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1n7G3Qnb5EDm9XToNhIpHmzjkJaLrnNdt/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 10.4 Bonus: Quicksort (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 11</span><span class="mod-title">Object-Oriented Programming (OOP)</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab07/lab07.ipynb">Lab 07: Object-Oriented Programming</a></td>
+</tr>
+<tr>
+<td class="num">11.1</td>
+<td>Object-Oriented Programming: Introduction</td>
+<td><a href="https://drive.google.com/file/d/1XJU8OxvXo0P8sM-wES4Dg2xiD51iBLMS/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 11.1 Object-Oriented Programming: Introduction (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1fQEnf-abIsJUYAbo82ndQ4rJFc0sAViR/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 11.1 Object-Oriented Programming: Introduction (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">11.2</td>
+<td>The Account Example (self and attributes)</td>
+<td><a href="https://drive.google.com/file/d/1yVruoQ9-2J8XW28zYa3z53Jgvaz3bhj5/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 11.2 The Account Example (self and attributes) (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1fQEnf-abIsJUYAbo82ndQ4rJFc0sAViR/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 11.2 The Account Example (self and attributes) (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">11.3</td>
+<td>Magic Methods</td>
+<td><a href="https://drive.google.com/file/d/1lI1tlX83HjVLZSftctT5cvE746LKYx05/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 11.3 Magic Methods (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1mPAIagdNogWHm6YRrZG3aftTbfSm1i7u/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 11.3 Magic Methods (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">11.4</td>
+<td>Class Attributes</td>
+<td><a href="https://drive.google.com/file/d/1oY6RZDCKHWnryKYg-tPWZud3LCDD2OdE/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 11.4 Class Attributes (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1ttmUp7upGsRtXG6riBZLwf1TPg4Norzb/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 11.4 Class Attributes (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 12</span><span class="mod-title">OOP - Inheritance</span></th>
+<td class="lab"><span class="muted">No lab</span></td>
+</tr>
+<tr>
+<td class="num">12.1</td>
+<td>Inheritance Introduction</td>
+<td><a href="https://drive.google.com/file/d/1yWmaK1-OVDCyTnFd66ua5d8S0GtlytA_/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 12.1 Inheritance Introduction (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1epiTwlWVkL5EF9jWFlE4qj7zrNnRSmxe/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 12.1 Inheritance Introduction (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">12.2</td>
+<td>Checking Account and Savings Account</td>
+<td><a href="https://drive.google.com/file/d/1BXbz83b0igTakx35xYZyJXgTP1IYt-i1/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 12.2 Checking Account and Savings Account (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1epiTwlWVkL5EF9jWFlE4qj7zrNnRSmxe/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 12.2 Checking Account and Savings Account (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 13</span><span class="mod-title">Efficiency and Runtime Analysis</span></th>
+<td class="lab"><span class="muted">No lab</span></td>
+</tr>
+<tr>
+<td class="num">13.1</td>
+<td>Introduction to Analyzing Efficiency</td>
+<td><a href="https://drive.google.com/file/d/1OZv1AX1m4YAb3bfE3KR80MG5G7VdzEVz/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 13.1 Introduction to Analyzing Efficiency (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1K9A0Wx3YJRbfXcy0afnQ8tyfGQygcvLY/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 13.1 Introduction to Analyzing Efficiency (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">13.2</td>
+<td>Working through Examples</td>
+<td><a href="https://drive.google.com/file/d/1TiPssI-6biIejHcdE0O1rHnyt7pYvuU0/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 13.2 Working through Examples (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1K9A0Wx3YJRbfXcy0afnQ8tyfGQygcvLY/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 13.2 Working through Examples (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">13.3</td>
+<td>Improving Efficiency</td>
+<td><a href="https://drive.google.com/file/d/1MOrzPIqfV1oh9Jy-fxbiTkzBmhP-uWse/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 13.3 Improving Efficiency (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1K9A0Wx3YJRbfXcy0afnQ8tyfGQygcvLY/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 13.3 Improving Efficiency (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 14</span><span class="mod-title">Data Structures: Linked Lists</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab08/lab08.ipynb">Lab 08: Linked Lists</a></td>
+</tr>
+<tr>
+<td class="num">14.1</td>
+<td>Linked Lists: Context Setting</td>
+<td><a href="https://drive.google.com/file/d/1TNc-msC7O56zrV1Wro6YpoQfVJ3XXuNf/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 14.1 Linked Lists: Context Setting (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1A3Tmdbqb8PAutih53Mq8qK6Pq9TFr9W-/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 14.1 Linked Lists: Context Setting (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">14.2</td>
+<td>Introduction to Linked Lists</td>
+<td><a href="https://drive.google.com/file/d/10elQVLu0HIfB5kPcreXNGLYSKR2SgVjj/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 14.2 Introduction to Linked Lists (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1A3Tmdbqb8PAutih53Mq8qK6Pq9TFr9W-/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 14.2 Introduction to Linked Lists (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">14.3</td>
+<td>Practice Problems</td>
+<td><a href="https://drive.google.com/file/d/1uLY6W8AeEwZolMELMyM6FLLgC3Q-3fmL/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 14.3 Practice Problems (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1A3Tmdbqb8PAutih53Mq8qK6Pq9TFr9W-/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 14.3 Practice Problems (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">14.4</td>
+<td>Wrap Up</td>
+<td><a href="https://drive.google.com/file/d/1sNS5_bP4d5SJdwfP1sNvk5_cpBkzecx_/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 14.4 Wrap Up (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1A3Tmdbqb8PAutih53Mq8qK6Pq9TFr9W-/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 14.4 Wrap Up (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 15</span><span class="mod-title">Data Structures: Trees</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab09/lab09.ipynb">Lab 09: Trees</a></td>
+</tr>
+<tr>
+<td class="num">15.1</td>
+<td>Introduction to Trees</td>
+<td><a href="https://drive.google.com/file/d/1ywtHzLjRcvvfHTY_bJzguWiBjz0ynbCI/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 15.1 Introduction to Trees (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1zqLsKFwFx_9K0bdAlkH4W3k3LnPqxHJh/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 15.1 Introduction to Trees (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">15.2</td>
+<td>Trees Overview</td>
+<td><a href="https://drive.google.com/file/d/19jlBmawRQT102UADpGHebWPuGKJ9LaWl/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 15.2 Trees Overview (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1zqLsKFwFx_9K0bdAlkH4W3k3LnPqxHJh/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 15.2 Trees Overview (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">15.3</td>
+<td>Counting Nodes</td>
+<td><a href="https://drive.google.com/file/d/1OifCA1sxdLhofMfXlUeufQJKw7B9D2qJ/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 15.3 Counting Nodes (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1zqLsKFwFx_9K0bdAlkH4W3k3LnPqxHJh/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 15.3 Counting Nodes (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">15.4</td>
+<td>Advanced Topics: Searching</td>
+<td><a href="https://drive.google.com/file/d/1NTNAsmPu3AU95mPKhNsi4K649ukW3b4e/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 15.4 Advanced Topics: Searching (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1zqLsKFwFx_9K0bdAlkH4W3k3LnPqxHJh/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 15.4 Advanced Topics: Searching (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 16</span><span class="mod-title">Iterators and Generators</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab10/lab10.ipynb">Lab 10: Iterators and Generators</a></td>
+</tr>
+<tr>
+<td class="num">16.1</td>
+<td>Introduction to Iterators and Generators + Implementing Iterators</td>
+<td><a href="https://drive.google.com/file/d/1CNSYKqL0a3AfG5DnuXb5E4NXG0W7vyx1/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 16.1 Introduction to Iterators and Generators + Implementing Iterators (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1hJJDuL8tt0SW9-MW17r0B1Lchk1lLtgO/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 16.1 Introduction to Iterators and Generators + Implementing Iterators (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">16.2</td>
+<td>Building a Range Iterator</td>
+<td><a href="https://drive.google.com/file/d/1YR2yFg2Id-1QbUeeRBCvf4v7j5JVDIAT/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 16.2 Building a Range Iterator (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1hJJDuL8tt0SW9-MW17r0B1Lchk1lLtgO/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 16.2 Building a Range Iterator (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">16.3</td>
+<td>Generator Expressions</td>
+<td><a href="https://drive.google.com/file/d/1EWIMhMNHT1vZ3LJwA6Yg3-X7tD0ZoDSL/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 16.3 Generator Expressions (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1hJJDuL8tt0SW9-MW17r0B1Lchk1lLtgO/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 16.3 Generator Expressions (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">16.4</td>
+<td>Generator Functions</td>
+<td><a href="https://drive.google.com/file/d/1JCw_I3OuhQf5kvz-nM25oAaTJdCL-ojM/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 16.4 Generator Functions (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1hJJDuL8tt0SW9-MW17r0B1Lchk1lLtgO/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 16.4 Generator Functions (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">16.5</td>
+<td>Type Checking (Optional)</td>
+<td><a href="https://drive.google.com/file/d/1qYgLS8-GbjMJOkOCBLCCN1OjqNp0jk5w/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 16.5 Type Checking (Optional) (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1hJJDuL8tt0SW9-MW17r0B1Lchk1lLtgO/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 16.5 Type Checking (Optional) (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 17</span><span class="mod-title">Programming Paradigms</span></th>
+<td class="lab"><span class="muted">No lab</span></td>
+</tr>
+<tr>
+<td class="num">17.1</td>
+<td>Overview</td>
+<td><a href="https://drive.google.com/file/d/1iVFbk_ItU78aujYHrKBjvCrtrW8qxH-0/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 17.1 Overview (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1A8yU6dBgLhfGilvDRxPGnJMqctqIU7EA/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 17.1 Overview (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">17.2</td>
+<td>Imperative, Functional, and OOP Programming Paradigms</td>
+<td><a href="https://drive.google.com/file/d/1gs9yy-B8mcoObwtpzlHutoyrRplD-ZnZ/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 17.2 Imperative, Functional, and OOP Programming Paradigms (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1A8yU6dBgLhfGilvDRxPGnJMqctqIU7EA/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 17.2 Imperative, Functional, and OOP Programming Paradigms (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">17.3</td>
+<td>Declarative Programming Paradigm</td>
+<td><a href="https://drive.google.com/file/d/1TtCfkxHDa1TztjBdzM3BqsUVO8QmtPGq/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 17.3 Declarative Programming Paradigm (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1A8yU6dBgLhfGilvDRxPGnJMqctqIU7EA/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 17.3 Declarative Programming Paradigm (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 18</span><span class="mod-title">Databases and SQL</span></th>
+<td class="lab"><span class="muted">No lab</span></td>
+</tr>
+<tr>
+<td class="num">18.1</td>
+<td>Databases Overview</td>
+<td><a href="https://drive.google.com/file/d/1yFtqjwGP3g2g_yanpCfIAG7W2HPAxeiU/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 18.1 Databases Overview (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1MVtHqZRouGh_uyJQgm2jVP5eaR9WrC6Q/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 18.1 Databases Overview (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">18.2</td>
+<td>Interacting with a Database</td>
+<td><a href="https://drive.google.com/file/d/1o6_dJ6gwWN17EEhhLBPc2sfbXFGmVsaT/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 18.2 Interacting with a Database (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1UbTGG4h8PXls8-jPc3T88I179Vi9Fwzx/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 18.2 Interacting with a Database (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">18.3</td>
+<td>SQL Introduction</td>
+<td><a href="https://drive.google.com/file/d/1Y86xQVESNP2JLcPbTAexI2UoI3Oxt9dJ/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 18.3 SQL Introduction (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1V8gitVReQzeib83XMfAhK-NGs15UvskT/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 18.3 SQL Introduction (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">18.4</td>
+<td>SQL Filtering</td>
+<td><a href="https://drive.google.com/file/d/1qjwR9kF4DtIlT_W6fN4ov3hbh7hCuE92/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 18.4 SQL Filtering (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1vDA5MmqyJl2zpVFqEQZpiVMT8EQEj5Ug/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 18.4 SQL Filtering (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+<tbody>
+<tr class="module">
+<th scope="rowgroup" colspan="4"><span class="mod-num">Module 19</span><span class="mod-title">SQL Part 2</span></th>
+<td class="lab"><a target="_blank" rel="noopener" href="https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html?path=lab11/lab11.ipynb">Lab 11: SQL</a></td>
+</tr>
+<tr>
+<td class="num">19.1</td>
+<td>Aggregation</td>
+<td><a href="https://drive.google.com/file/d/192KJ0CzOfmj9J0grJY7Ajcwk9KWgTmZz/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 19.1 Aggregation (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1QGiZg0BsUU98_tF8o523y7yJjMb6x-Dr/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 19.1 Aggregation (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">19.2</td>
+<td>JOINS</td>
+<td><a href="https://drive.google.com/file/d/1RN4QSI_4HAOutpzpabliWmVamVF5RjHm/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 19.2 JOINS (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1QGiZg0BsUU98_tF8o523y7yJjMb6x-Dr/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 19.2 JOINS (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">19.3</td>
+<td>Data Manipulation</td>
+<td><a href="https://drive.google.com/file/d/19AjBO9dSAJ4ZbKlp5KzPlfKzY3WdOmU2/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 19.3 Data Manipulation (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1QGiZg0BsUU98_tF8o523y7yJjMb6x-Dr/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 19.3 Data Manipulation (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+<tr>
+<td class="num">19.4</td>
+<td>Summary</td>
+<td><a href="https://drive.google.com/file/d/1tBDnKaqVvof8KK3lQLmH7-20HHktv0cA/view" target="_blank" rel="noopener noreferrer">Video<span class="sr-only">: 19.4 Summary (opens in new tab)</span></a></td>
+<td><a href="https://docs.google.com/presentation/d/1QGiZg0BsUU98_tF8o523y7yJjMb6x-Dr/edit" target="_blank" rel="noopener noreferrer">Slides<span class="sr-only">: 19.4 Summary (opens in new tab)</span></a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+---
+
+Page: Data C88C › Useful Links
+Source: https://ucb-dsus-adopters.github.io/courses/data88c/useful-links/
+
+# Useful Links
+
+## Course
+
+- **Optional textbook:** [Composing Programs](https://composingprograms.com/3ed/)
+- **Labs as a Jupyter Book:**
+  [edx-berkeley.github.io/88C-student](https://edx-berkeley.github.io/88C-student/)
+
+## Materials
+
+- **Course calendar:** every module's videos, slides, and labs in the
+  [Data C88C calendar](calendar.md)
+- **Notebooks in your browser:** [Data C88C xeus-lite](https://ucb-dsus-adopters.github.io/materials-csds/lab/index.html)
+- **Public student materials:** [ucb-dsus-adopters/materials-csds](https://github.com/ucb-dsus-adopters/materials-csds)
 
 ---
 
@@ -2426,11 +3852,11 @@ Interested in adopting Data 100? Complete the
 
 ---
 
-Page: ECC CSCI 9
+Page: ECC CSCI 9 › Overview
 Source: https://ucb-dsus-adopters.github.io/courses/csci9/
 
 <div class="course-hero course-hero--ecc" markdown>
-![El Camino College](../assets/ecc.png){ .hero-logo }
+![El Camino College](../../assets/ecc.png){ .hero-logo }
 # El Camino College CSCI 9: Practical Data Science
 </div>
 
@@ -2446,7 +3872,7 @@ Source: https://ucb-dsus-adopters.github.io/courses/csci9/
 
     A full adoption package is actively being developed. Public student materials and
     instructor resources are available now; the standardized
-    [adoption workflow](../how-to-adopt/index.md) will apply once the package is complete.
+    [adoption workflow](../../how-to-adopt/index.md) will apply once the package is complete.
 
 ## Materials
 
@@ -2454,30 +3880,198 @@ Source: https://ucb-dsus-adopters.github.io/courses/csci9/
   [ds-modules.github.io/ecc-cs9-textbook](https://ds-modules.github.io/ecc-cs9-textbook/)
 - **Data Science Modules:**
   [ds-modules.github.io/ecc-textbook](https://ds-modules.github.io/ecc-textbook/ecc-calenviroscreen/)
-- **Browse notebooks in your browser:**
-  [El Camino College CSCI 9: Practical Data Science xeus-lite](https://ds-modules.github.io/cs9-xeus-lite/)
+- **Course calendar:** every lecture, demo, reading, and lab week by week in the
+  [CSCI 9 calendar](calendar.md)
 - **Public student materials:**
   [eccdatascience/csci9-sp26-student](https://github.com/eccdatascience/csci9-sp26-student)
 - **Private instructor repo** (solutions and course-development materials):
   [ds-modules/cs-9-dev](https://github.com/ds-modules/cs-9-dev). To request access, complete the
   [CSCI 9 Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLScla1CwVQoBl17eVJjnf5sWLq4bKYIZeiA6Ra_HNZD-o95_JA/viewform).
 
-## Explore the materials in your browser
-
-<!-- Shared block: browser-based course calendar (xeus-lite).
-     Host page selects a course into `c` (e.g. c = courses.data8) before including. -->
-The full course calendar is also available as an in-browser notebook preview, with links
-to slides, worksheets, and videos where available. It runs the notebooks directly in your
-browser (xeus-lite), so it is handy for previewing the materials. It is not meant for
-active classroom use, but it is a quick way to explore what the course covers.
-
-[Browse El Camino College CSCI 9: Practical Data Science notebooks in your browser](https://ds-modules.github.io/cs9-xeus-lite/)
-
 ## Get notified
 
 Interested in adopting this course? Complete the
 [CSCI 9 Instructor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLScla1CwVQoBl17eVJjnf5sWLq4bKYIZeiA6Ra_HNZD-o95_JA/viewform) or email
 [ds-help@berkeley.edu](mailto:ds-help@berkeley.edu) and we'll help you get started.
+
+---
+
+Page: ECC CSCI 9 › Calendar
+Source: https://ucb-dsus-adopters.github.io/courses/csci9/calendar/
+
+# CSCI 9 Calendar
+
+The full CSCI 9 term at a glance. Links open lecture and lab notebooks in your browser
+with [xeus-lite](https://github.com/jupyterlite/xeus), so you can preview any material
+without installing anything or signing in. Dates are left out so you can map the weeks
+onto your own term.
+
+[:material-notebook-outline: Open all CSCI 9 notebooks in your browser](https://ds-modules.github.io/cs9-xeus-lite/lab/index.html){ .md-button .md-button--primary target="_blank" rel="noopener" }
+
+<div class="course-calendar-wrap" markdown="0">
+<table class="schedule course-calendar">
+<caption>Course schedule</caption>
+<thead>
+<tr>
+<th scope="col">Week</th>
+<th scope="col">Title</th>
+<th scope="col">Lecture</th>
+<th scope="col">Demo</th>
+<th scope="col">Textbook</th>
+<th scope="col">Lab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="week">1</td>
+<td class="title">Intro / CSCI-8 Review</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/14YmT7rsjsh2Omo9qWPJmC4ZqaRGb-wOkOmWfQLskcuk/edit">Lecture</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/intro/intro.ipynb">intro</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/intro/">intro</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lab/lab01/lab01.ipynb">Lab 01: Data Types and Arrays</a></td>
+</tr>
+<tr>
+<td class="week">2</td>
+<td class="title">Pandas I</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1lsWRU-dWpaVsmrNPY58jE-P4TCYwIBi1p7eDCFT5U9w/edit">Lecture</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/pandas_1/pandas_1.ipynb">pandas_1</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/pandas-i/">pandas-i</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lab/lab02/lab02.ipynb">Lab 02: Jupyter, NumPy, and Matplotlib</a></td>
+</tr>
+<tr>
+<td class="week">3</td>
+<td class="title">Pandas II</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1P_R3J10w4QicGfyXKB4tztsJjiVLg2iWe3Sy9F8QIDU/edit">Lecture</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/pandas_2/pandas_2.ipynb">pandas_2</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/pandas-ii/">pandas-ii</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="week">4</td>
+<td class="title">Pandas III</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/146X-rFLnjtDITzEDgUzPvP6QL95s3CoVDmiBaAHzu3A/edit">Lecture</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/pandas_3/pandas_3.ipynb">pandas_3</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/pandas-iii/">pandas-iii</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lab/lab03A/lab03A.ipynb">Lab 03A: Pandas Overview I</a></td>
+</tr>
+<tr>
+<td class="week">5</td>
+<td class="title">Exploratory Data Analysis</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1rCmtGJ4gnDMKx1EFgPTYHha7xvPs3kiYLrktIBhZPj0/edit">Lecture</a></td>
+<td class="muted">—</td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/eda/">eda</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lab/lab03B/lab03B.ipynb">Lab 03B: Pandas Overview II</a></td>
+</tr>
+<tr>
+<td class="week">5</td>
+<td class="title">Text Wrangling and Regex</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1wja9GN0MExL901QyunLytr1QBY1BEYdrUqdw_vskc1w/edit">Lecture</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/text_wrangling_regex/text_wrangling_regex.ipynb">text_wrangling_regex</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/text-wrangling-regex/">text-wrangling-regex</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lab/lab04/lab04.ipynb">Lab 04: EDA, Regex</a></td>
+</tr>
+<tr>
+<td class="week">6</td>
+<td class="title">Visualization I</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1nlZrjEDs99uL_Ff_gnMCa50d9aisnYUj_szMPNBprek/edit">Lecture</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/visualization_1/visualization_1.ipynb">visualization_1</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/visualization-i/">visualization-i</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="week">7</td>
+<td class="title">Visualization II</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1rJLeu1qTyhjxnKzLAk64qxR4elKY6HPHmdEGWfo1e8/edit">Lecture</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/visualization_2/visualization_2.ipynb">visualization_2</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/visualization-ii/">visualization-ii</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lab/lab06/lab06.ipynb">Lab 06: CalEnviroScreen — Environmental Justice</a></td>
+</tr>
+<tr>
+<td class="week">8</td>
+<td class="title">Guest Speaker</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="week">9</td>
+<td class="title">Sampling</td>
+<td class="lecture-links">
+<a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1zfUAKGIiYrI1KX2i9vcw5OKyPojzXerXxZNd8AOfQYU/edit">Lecture 1</a>
+<a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1_HFA6HwP6qILG70U0mHj3n4FD7CSslHsxhS02KoyySw/edit">Lecture 2</a>
+</td>
+<td class="muted">—</td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/sampling/">sampling</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lab/lab05/lab05.ipynb">Lab 05: Visualization, Transformations, and KDEs</a></td>
+</tr>
+<tr>
+<td class="week">10</td>
+<td class="title">Modeling I: Simple Linear Regression</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1Y0tQ4XQy1pOcV3uDcPqvRuCxA9yUnt8-q7RsyRRPS9g/edit">Lecture</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/modeling_1/modeling_1.ipynb">modeling_1</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/modeling-i/">modeling-i</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="week">11</td>
+<td class="title">Modeling II: Feature Engineering</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1pRqfY_TcwjIOeAbMbQ8SHvRrT9cEi3evzF5CqBkluiU/edit">Lecture</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/modeling_2/modeling_2.ipynb">modeling_2</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/modeling-ii/">modeling-ii</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lab/lab07/lab07.ipynb">Lab 07: Linear Regression Modeling and Sklearn</a></td>
+</tr>
+<tr>
+<td class="week">12</td>
+<td class="title">Modeling III: Standardization, Multicollinearity, and Generalization</td>
+<td class="muted">—</td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/modeling_3/modeling_3.ipynb">modeling_3</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/modeling-iii/">modeling-iii</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="week">13</td>
+<td class="title">Modeling III: Hyperparameters and Cross-Validation</td>
+<td class="muted">—</td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/modeling_3/modeling_3.ipynb">modeling_3</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/modeling-iii/">modeling-iii</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="week">14</td>
+<td class="title">Small Group Presentations</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="week">15</td>
+<td class="title">Modeling IV: Decision Trees and Random Forests</td>
+<td class="muted">—</td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lecture/modeling_4/modeling_4.ipynb">modeling_4</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/modeling-iv/">modeling-iv</a></td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/cs9-xeus-lite/lab/index.html?path=lab/lab08/lab08.ipynb">Lab 08: Stanford Open Policing Project</a></td>
+</tr>
+<tr>
+<td class="week">16</td>
+<td class="title">SQL I</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1LmImTSHiGooUrdxqIw5E3jUYH5DaG3eRIJNzGNx04fg/edit">Lecture</a></td>
+<td class="muted">—</td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/sql-i/">sql-i</a></td>
+<td class="muted">—</td>
+</tr>
+<tr>
+<td class="week">16</td>
+<td class="title">SQL II</td>
+<td><a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1Xa-h5jFcqDGZnbQMkiUNJMiRcnsNMJh6Vr3_hHFeXKs/edit">Lecture</a></td>
+<td class="muted">—</td>
+<td><a target="_blank" rel="noopener" href="https://ds-modules.github.io/ecc-cs9-textbook/sql-ii/">sql-ii</a></td>
+<td class="muted">—</td>
+</tr>
+</tbody>
+</table>
+</div>
 
 ---
 

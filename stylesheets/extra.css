@@ -1447,3 +1447,131 @@
   color: var(--md-default-fg-color--light);
   margin: 0.75rem;
 }
+
+/* Course calendars copied from each course's xeus-lite site. */
+.md-typeset .course-calendar-wrap {
+  margin: 1.5em 0;
+  overflow-x: auto;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.4rem;
+}
+
+.md-typeset table.course-calendar {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.72rem;
+  line-height: 1.45;
+}
+
+.md-typeset table.course-calendar caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.md-typeset table.course-calendar th,
+.md-typeset table.course-calendar td {
+  padding: 0.5rem 0.7rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  text-align: left;
+  vertical-align: top;
+}
+
+.md-typeset table.course-calendar thead th {
+  background: var(--ucb-blue);
+  color: #ffffff;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.md-typeset table.course-calendar tbody tr:hover > td {
+  background: rgba(59, 126, 161, 0.08);
+}
+
+.md-typeset table.course-calendar td.week {
+  min-width: 5.5rem;
+  max-width: 9rem;
+  font-weight: 700;
+  background: rgba(59, 126, 161, 0.08);
+}
+
+.md-typeset table.course-calendar a {
+  display: inline-block;
+  padding: 0.15rem 0;
+}
+
+.md-typeset table.course-calendar td.num {
+  color: var(--md-default-fg-color--light);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.md-typeset table.course-calendar tr.wk-alt td:not(.week) {
+  background: rgba(59, 126, 161, 0.04);
+}
+
+.md-typeset table.course-calendar .muted,
+.md-typeset table.course-calendar .holiday {
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset table.course-calendar .holiday {
+  font-style: italic;
+}
+
+[data-md-color-scheme="slate"] .md-typeset table.course-calendar .muted,
+[data-md-color-scheme="slate"] .md-typeset table.course-calendar .holiday {
+  color: #b4b7bf;
+}
+
+.md-typeset table.course-calendar .quiz {
+  font-weight: 600;
+}
+
+.md-typeset table.course-calendar tr.module th,
+.md-typeset table.course-calendar tr.module td {
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
+  border-top: 2px solid var(--ucb-gold);
+  background: rgba(253, 181, 21, 0.1);
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.md-typeset table.course-calendar .mod-num {
+  display: inline-block;
+  min-width: 5.5rem;
+  margin-right: 0.5rem;
+  color: inherit;
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.md-typeset table.course-calendar td.lab {
+  white-space: nowrap;
+}
+
+.md-typeset table.course-calendar td.title {
+  min-width: 10rem;
+}
+
+.md-typeset table.course-calendar .lecture-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.6rem;
+}
+
+.md-typeset table.course-calendar .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
