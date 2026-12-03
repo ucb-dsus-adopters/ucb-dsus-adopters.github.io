@@ -6,7 +6,7 @@ course:
 ---
 {% set c = courses.data88c %}
 <div class="course-hero course-hero--data88c" markdown>
-![Data C88C](../assets/data88c_logo.png){ .hero-logo }
+![Data C88C](../../assets/data88c_logo.png){ .hero-logo }
 # Data C88C: Computational Structures in Data Science
 </div>
 
@@ -17,10 +17,10 @@ programming, linked lists and trees, iterators and generators, efficiency, and S
 course is organized as 19 modules of short lecture videos, each with slides, a quiz, and
 (for most modules) a Jupyter lab notebook. The full set of materials is available to adopt.
 
-- Optional textbook: [Composing Programs](https://composingprograms.com/3ed/)
-- Labs as a Jupyter Book: [edx-berkeley.github.io/88C-student](https://edx-berkeley.github.io/88C-student/)
-- Browse notebooks in your browser: [{{ c.title }} xeus-lite]({{ c.xeus_lite }})
-- Public student materials: [{{ c.materials_repo_name }}]({{ c.materials_repo }})
+!!! abstract "Preview the course"
+
+    See every lecture, reading, and lab week by week in the [course calendar](calendar.md), and find the
+    optional textbook and the labs Jupyter Book in [Useful Links](useful-links.md).
 
 !!! tip "Quick start"
 
@@ -81,16 +81,12 @@ opens in JupyterHub.
 
 {% include 'github-access.md' %}
 
-## Explore the materials in your browser
-
-{% include 'in-browser-notebooks.md' %}
-
 ## License
 
 The Data C88C student materials are licensed under
 [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
-See [Understanding Licenses](../how-to-adopt/licenses.md) for how to read these terms.
+See [Understanding Licenses](../../how-to-adopt/licenses.md) for how to read these terms.
 
 ## Need help?
 
-Email [{{ support_email }}](mailto:{{ support_email }}) or see [Support](../how-to-adopt/support.md).
+Email [{{ support_email }}](mailto:{{ support_email }}) or see [Support](../../how-to-adopt/support.md).

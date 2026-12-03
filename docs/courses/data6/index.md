@@ -6,7 +6,7 @@ course:
 ---
 {% set c = courses.data6 %}
 <div class="course-hero course-hero--data6" markdown>
-![Data 6](../assets/data6_logo.png){ .hero-logo }
+![Data 6](../../assets/data6_logo.png){ .hero-logo }
 # Data 6: Computational Thinking with Data Science and Society
 </div>
 
@@ -16,12 +16,10 @@ computer science, and social science to give students a practical introduction t
 computational thinking and exploratory data analysis. The full set of materials is
 available to adopt.
 
-- Curriculum and modular adoption: [dubois-ctds.github.io](https://dubois-ctds.github.io/)
-- Course notes: [data6.org/notes](https://data6.org/notes/)
-- Zero to Data 6 guide: [data6.org/zero-to-data-6](http://data6.org/zero-to-data-6/) -
-  context and resources for running Data 6
-- Browse notebooks in your browser: [{{ c.title }} xeus-lite]({{ c.xeus_lite }})
-- Public student materials: [{{ c.materials_repo_name }}]({{ c.materials_repo }})
+!!! abstract "Preview the course"
+
+    See every lecture, reading, and lab week by week in the [course calendar](calendar.md), and find the
+    course notes, the Zero to Data 6 guide, and related sites in [Useful Links](useful-links.md).
 
 !!! tip "Quick start"
 
@@ -80,16 +78,12 @@ The [Data 6 course notes](https://data6.org/notes/) serve as lecture notes for t
 (source: [data-6-berkeley/notes](https://github.com/data-6-berkeley/notes)). They complement
 each topic but should be supplemented with foundational texts linked within the notes.
 
-## Explore the materials in your browser
-
-{% include 'in-browser-notebooks.md' %}
-
 ## License
 
 The Data 6 course notes are licensed under
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC-BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 Under ShareAlike, if you adapt the notes you must release your version under the same
-license. See [Understanding Licenses](../how-to-adopt/licenses.md) for how to read these
+license. See [Understanding Licenses](../../how-to-adopt/licenses.md) for how to read these
 terms.
 
 ## Acknowledgments
@@ -103,4 +97,4 @@ Learning Lab. Learn more about the DUBOIS project at
 
 ## Need help?
 
-Email [{{ support_email }}](mailto:{{ support_email }}) or see [Support](../how-to-adopt/support.md).
+Email [{{ support_email }}](mailto:{{ support_email }}) or see [Support](../../how-to-adopt/support.md).

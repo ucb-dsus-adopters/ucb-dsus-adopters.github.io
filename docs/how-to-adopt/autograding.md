@@ -5,7 +5,7 @@ You have four ways to grade them; **Otter Service** (in your browser or as the h
 Standalone service) needs no local installation.
 
 For the exact private solutions repository and any pinned otter-grader version, see your
-course page, [Data 8](../courses/data8/adoption.md) or [Data 6](../courses/data6.md).
+course page, [Data 8](../courses/data8/adoption.md) or [Data 6](../courses/data6/index.md).
 
 ## Option 1: Otter Service In-Browser
 

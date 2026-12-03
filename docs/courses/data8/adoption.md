@@ -15,13 +15,11 @@ It combines inference, computing, and statistics (hypothesis testing, modeling,
 visualization, and more) into a single introductory course. The full set of materials
 used at Berkeley is available to adopt.
 
-- Course site: [data8.org](http://data8.org) · Textbook:
-  [inferentialthinking.com](https://www.inferentialthinking.com/chapters/intro)
-- Zero to Data 8 guide: [data8.org/zero-to-data-8](https://data8.org/zero-to-data-8/intro.html) -
-  syllabus, lectures, course staff, and context for running Data 8
-- Browse notebooks in your browser: [{{ c.title }} xeus-lite]({{ c.xeus_lite }})
-- Public student materials: [{{ c.materials_repo_name }}]({{ c.materials_repo }})
-- Institutions using Data 8: [Data 8 Inspired Curriculum](inspired.md)
+!!! abstract "Preview the course"
+
+    See every lecture, reading, and lab week by week in the [course calendar](calendar.md), see the
+    [institutions teaching Data 8](inspired.md), and find the textbook, course site, and
+    Zero to Data 8 guide in [Useful Links](useful-links.md).
 
 !!! tip "Quick start"
 
@@ -105,10 +103,6 @@ you adapt or redistribute:
   integrity; request access via the [instructor interest form]({{ c.interest_form }}).
 
 See [Understanding Licenses](../../how-to-adopt/licenses.md) for how to read these terms.
-
-## Explore the materials in your browser
-
-{% include 'in-browser-notebooks.md' %}
 
 ## Need help?
 

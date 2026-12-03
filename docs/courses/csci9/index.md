@@ -8,7 +8,7 @@ course:
 ---
 {% set c = courses.data9 %}
 <div class="course-hero course-hero--ecc" markdown>
-![El Camino College](../assets/ecc.png){ .hero-logo }
+![El Camino College](../../assets/ecc.png){ .hero-logo }
 # El Camino College CSCI 9: Practical Data Science
 </div>
 
@@ -24,7 +24,7 @@ course:
 
     A full adoption package is actively being developed. Public student materials and
     instructor resources are available now; the standardized
-    [adoption workflow](../how-to-adopt/index.md) will apply once the package is complete.
+    [adoption workflow](../../how-to-adopt/index.md) will apply once the package is complete.
 
 ## Materials
 
@@ -32,17 +32,13 @@ course:
   [ds-modules.github.io/ecc-cs9-textbook](https://ds-modules.github.io/ecc-cs9-textbook/)
 - **Data Science Modules:**
   [ds-modules.github.io/ecc-textbook](https://ds-modules.github.io/ecc-textbook/ecc-calenviroscreen/)
-- **Browse notebooks in your browser:**
-  [{{ c.title }} xeus-lite]({{ c.xeus_lite }})
+- **Course calendar:** every lecture, demo, reading, and lab week by week in the
+  [CSCI 9 calendar](calendar.md)
 - **Public student materials:**
   [{{ c.materials_repo_name }}]({{ c.materials_repo }})
 - **Private instructor repo** (solutions and course-development materials):
   [{{ c.solutions_repo_name }}]({{ c.solutions_repo }}). To request access, complete the
   [CSCI 9 Instructor Interest Form]({{ c.interest_form }}).
-
-## Explore the materials in your browser
-
-{% include 'in-browser-notebooks.md' %}
 
 ## Get notified
 

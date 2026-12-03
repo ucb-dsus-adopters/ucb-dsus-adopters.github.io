@@ -17,7 +17,7 @@ course-specific notes.
 
 <div class="grid cards cards-2x2" markdown>
 
--   ![Data 6](../assets/data6_logo.png){ .card-logo } **[Data 6: Computational Thinking with Data Science and Society](data6.md)**
+-   ![Data 6](../assets/data6_logo.png){ .card-logo } **[Data 6: Computational Thinking with Data Science and Society](data6/index.md)**
 
     ---
 
@@ -34,7 +34,7 @@ course-specific notes.
     Inference, computing, and statistics for first-year students.
     Two adoption versions; split textbook / materials licensing.
 
--   ![Data C88C](../assets/data88c_logo.png){ .card-logo } **[Data C88C: Computational Structures in Data Science](data88c.md)**
+-   ![Data C88C](../assets/data88c_logo.png){ .card-logo } **[Data C88C: Computational Structures in Data Science](data88c/index.md)**
 
     ---
 
@@ -62,7 +62,7 @@ adoption workflow.
 
 <div class="grid cards cards-2x2" markdown>
 
--   ![El Camino College](../assets/ecc.png){ .card-logo } **[El Camino College CSCI 9: Practical Data Science](csci9.md)**
+-   ![El Camino College](../assets/ecc.png){ .card-logo } **[El Camino College CSCI 9: Practical Data Science](csci9/index.md)**
 
     ---
 

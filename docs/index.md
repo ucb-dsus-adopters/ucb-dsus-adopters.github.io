@@ -29,7 +29,7 @@ provision a hub independently of curriculum adoption.
 
     Interdisciplinary introduction with course notes and grading infrastructure.
 
-    [:octicons-arrow-right-24: Adopt Data 6](courses/data6.md)
+    [:octicons-arrow-right-24: Adopt Data 6](courses/data6/index.md)
 
 -   ![Data 8](assets/data8logo.png){ .card-logo } **Data 8: Foundations of Data Science**
 
@@ -50,7 +50,7 @@ provision a hub independently of curriculum adoption.
 
     Programming, data structures, and SQL through video modules and labs.
 
-    [:octicons-arrow-right-24: Adopt Data C88C](courses/data88c.md)
+    [:octicons-arrow-right-24: Adopt Data C88C](courses/data88c/index.md)
 
 -   ![Data 100](assets/data100_logo.png){ .card-logo } **Data 100: Principles and Techniques of Data Science**
 
@@ -108,6 +108,6 @@ adoption workflow.
     A collaboration with UC Berkeley Data Science Modules. Course resources are available
     now.
 
-    [:octicons-arrow-right-24: CSCI 9 resources](courses/csci9.md)
+    [:octicons-arrow-right-24: CSCI 9 resources](courses/csci9/index.md)
 
 </div>

@@ -33,7 +33,6 @@ theme:
         name: Switch to light mode
   features:
     - navigation.tabs
-    - navigation.indexes
     - navigation.top
     - navigation.footer
     - content.code.copy
@@ -102,9 +101,13 @@ nav:
       - Support: how-to-adopt/support.md
   - Courses:
       - Overview: courses/index.md
-      - Data 6: courses/data6.md
+      - Data 6:
+          - Adoption: courses/data6/index.md
+          - Calendar: courses/data6/calendar.md
+          - Useful Links: courses/data6/useful-links.md
       - Data 8:
           - Adoption: courses/data8/adoption.md
+          - Calendar: courses/data8/calendar.md
           - Inspired Curriculum: courses/data8/inspired.md
           - Pedagogy Guide: courses/data8/pedagogy.md
           - Syllabus & Lectures:
@@ -138,9 +141,14 @@ nav:
               - Tutors & Office Hours: courses/data8/labs/tutors.md
           - Connectors & Modules: courses/data8/connectors-modules.md
           - Useful Links: courses/data8/useful-links.md
-      - Data C88C: courses/data88c.md
+      - Data C88C:
+          - Adoption: courses/data88c/index.md
+          - Calendar: courses/data88c/calendar.md
+          - Useful Links: courses/data88c/useful-links.md
       - Data 100: courses/data100.md
-      - ECC CSCI 9: courses/csci9.md
+      - ECC CSCI 9:
+          - Overview: courses/csci9/index.md
+          - Calendar: courses/csci9/calendar.md
   - Modules:
       - Overview: modules/index.md
       - Cal-ICOR: modules/cal-icor.md
