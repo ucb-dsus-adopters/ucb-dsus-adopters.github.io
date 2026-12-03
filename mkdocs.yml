@@ -1,4 +1,4 @@
-site_name: Data Science Curriculum Adoption
+site_name: UC Berkeley Data Science Curriculum Adoption
 site_description: >-
   Courses, modules, and computing infrastructure for data science adoption.
   Developed by UC Berkeley and partner institutions, with standardized setup,
@@ -15,7 +15,7 @@ theme:
   favicon: assets/favicon.ico
   font:
     text: Source Sans 3
-    code: Source Code Prothe
+    code: Source Code Pro
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -49,6 +49,12 @@ extra_javascript:
   - javascripts/a11y.js
   - javascripts/inspired-map.js
   - javascripts/lite-youtube.js
+
+hooks:
+  - hooks.py
+
+watch:
+  - hooks.py
 
 plugins:
   - search

@@ -1,3 +1,6 @@
+---
+description: "Data science courses to adopt: UC Berkeley Data 6, Data 8, Data C88C, and Data 100, plus El Camino College CSCI 9, with notebooks and Canvas templates."
+---
 <div class="hero--section" markdown>
 
 # Courses
@@ -18,27 +21,35 @@ course-specific notes.
 
     ---
 
-    Full adoption package. Interdisciplinary introduction with course notes and grading infrastructure.
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Interdisciplinary introduction with course notes and grading infrastructure.
 
 -   ![Data 8](../assets/data8logo.png){ .card-logo } **[Data 8: Foundations of Data Science](data8/adoption.md)**
 
     ---
 
-    Full adoption package. Inference, computing, and statistics for first-year students.
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Inference, computing, and statistics for first-year students.
     Two adoption versions; split textbook / materials licensing.
 
 -   ![Data C88C](../assets/data88c_logo.png){ .card-logo } **[Data C88C: Computational Structures in Data Science](data88c.md)**
 
     ---
 
-    Full adoption package. Programming, data structures, and SQL through video modules
-    and labs.
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Programming, data structures, and SQL through video modules and labs.
 
 -   ![Data 100](../assets/data100_logo.png){ .card-logo } **[Data 100: Principles and Techniques of Data Science](data100.md)**
 
     ---
 
-    Adoption materials in progress. Existing resources available now.
+    <span class="card-tag card-tag--progress">In progress</span>
+
+    The data science lifecycle, modeling, and machine learning, building on Data 8. Course
+    resources are available now while adoption materials are developed.
 
 </div>
 
@@ -51,11 +62,13 @@ adoption workflow.
 
 <div class="grid cards cards-2x2" markdown>
 
--   ![El Camino College](../assets/ecc.jpeg){ .card-logo } **[El Camino College CSCI 9: Practical Data Science](csci9.md)**
+-   ![El Camino College](../assets/ecc.png){ .card-logo } **[El Camino College CSCI 9: Practical Data Science](csci9.md)**
 
     ---
 
-    *Not a UC Berkeley course.* A collaboration with UC Berkeley Data Science Modules.
-    Adoption materials in progress. Existing resources available now.
+    <span class="card-tag card-tag--partner">Partner course</span> <span class="card-tag card-tag--progress">In progress</span>
+
+    A collaboration with UC Berkeley Data Science Modules. Course resources are available
+    now.
 
 </div>

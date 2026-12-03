@@ -1,5 +1,9 @@
 ---
 template: home.html
+description: >-
+  Courses, modules, and computing infrastructure for data science adoption, developed by
+  UC Berkeley and partner institutions: Jupyter notebooks, Canvas templates, JupyterHub
+  setup, and Otter autograding.
 hide:
   - navigation
   - toc
@@ -21,8 +25,9 @@ provision a hub independently of curriculum adoption.
 
     ---
 
-    Interdisciplinary introduction with course notes and grading infrastructure. Full
-    adoption package.
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Interdisciplinary introduction with course notes and grading infrastructure.
 
     [:octicons-arrow-right-24: Adopt Data 6](courses/data6.md)
 
@@ -30,8 +35,10 @@ provision a hub independently of curriculum adoption.
 
     ---
 
-    Inference, computing, and statistics for first-year students. Full adoption package
-    with two versions.
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Inference, computing, and statistics for first-year students. Available in two
+    versions.
 
     [:octicons-arrow-right-24: Adopt Data 8](courses/data8/adoption.md)
 
@@ -39,8 +46,9 @@ provision a hub independently of curriculum adoption.
 
     ---
 
-    Programming, data structures, and SQL through video modules and labs. Full adoption
-    package.
+    <span class="card-tag card-tag--ready">Full adoption package</span>
+
+    Programming, data structures, and SQL through video modules and labs.
 
     [:octicons-arrow-right-24: Adopt Data C88C](courses/data88c.md)
 
@@ -48,7 +56,10 @@ provision a hub independently of curriculum adoption.
 
     ---
 
-    Adoption materials are in progress, resources are available now.
+    <span class="card-tag card-tag--progress">In progress</span>
+
+    The data science lifecycle, modeling, and machine learning, building on Data 8. Course
+    resources are available now while adoption materials are developed.
 
     [:octicons-arrow-right-24: Data 100 resources](courses/data100.md)
 
@@ -61,7 +72,7 @@ required.
 
 <div class="grid cards cards-2x2" markdown>
 
--   ![Cal-ICOR](assets/cal-icor.png){ .card-logo } **Cal-ICOR Modules**
+-   ![Cal-ICOR](assets/cal-icor-mark.png#only-light){ .card-logo }![Cal-ICOR](assets/cal-icor-mark-dark.png#only-dark){ .card-logo } **Cal-ICOR Modules**
 
     ---
 
@@ -88,12 +99,14 @@ adoption workflow.
 
 <div class="grid cards cards-2x2" markdown>
 
--   ![El Camino College](assets/ecc.jpeg){ .card-logo } **El Camino College CSCI 9: Practical Data Science**
+-   ![El Camino College](assets/ecc.png){ .card-logo } **El Camino College CSCI 9: Practical Data Science**
 
     ---
 
-    A collaboration with UC Berkeley Data Science Modules. Adoption materials are in
-    progress, resources are available now.
+    <span class="card-tag card-tag--partner">Partner course</span> <span class="card-tag card-tag--progress">In progress</span>
+
+    A collaboration with UC Berkeley Data Science Modules. Course resources are available
+    now.
 
     [:octicons-arrow-right-24: CSCI 9 resources](courses/csci9.md)
 

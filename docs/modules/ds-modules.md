@@ -1,3 +1,6 @@
+---
+description: "UC Berkeley Data Science Modules: multidisciplinary Jupyter notebooks for any subject, developed with El Camino College and UC Berkeley CDSS."
+---
 <div class="course-hero course-hero--ds-modules" markdown>
 ![Data Science Modules](../assets/dsus_modules.png){ .hero-logo }
 # Data Science Modules

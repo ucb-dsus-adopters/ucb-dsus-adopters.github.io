@@ -1,6 +1,14 @@
+---
+description: >-
+  El Camino College CSCI 9: Practical Data Science, a partner course built with UC Berkeley
+  Data Science Modules. Textbook, student materials, and instructor resources.
+course:
+  name: "El Camino College CSCI 9: Practical Data Science"
+  provider: el-camino
+---
 {% set c = courses.data9 %}
 <div class="course-hero course-hero--ecc" markdown>
-![El Camino College](../assets/ecc.jpeg){ .hero-logo }
+![El Camino College](../assets/ecc.png){ .hero-logo }
 # El Camino College CSCI 9: Practical Data Science
 </div>
 

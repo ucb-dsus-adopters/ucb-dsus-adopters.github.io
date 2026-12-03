@@ -1,5 +1,8 @@
+---
+description: "Cal-ICOR (California Interactive Computing Open Resource): Jupyter notebook modules for courses across California higher education, including calculus."
+---
 <div class="course-hero course-hero--cal-icor" markdown>
-![Cal-ICOR](../assets/cal-icor-dark-mode.png){ .hero-logo }
+![Cal-ICOR](../assets/cal-icor-mark-dark.png){ .hero-logo }
 # Cal-ICOR Modules
 </div>
 

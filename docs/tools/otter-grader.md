@@ -1,3 +1,6 @@
+---
+description: "Grade Otter-autograded Jupyter notebooks in your browser: upload autograder.zip and student notebooks, download a grades CSV. No login, no server uploads."
+---
 # Otter Service In-Browser
 
 The in-browser version of [Otter Service Standalone]({{ grader_url }}). Upload an

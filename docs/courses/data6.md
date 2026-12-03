@@ -1,3 +1,9 @@
+---
+description: "Adopt UC Berkeley Data 6, an interdisciplinary intro to computational thinking and data science, with Jupyter notebooks, course notes, and autograding."
+course:
+  name: "Data 6: Computational Thinking with Data Science and Society"
+  provider: berkeley
+---
 {% set c = courses.data6 %}
 <div class="course-hero course-hero--data6" markdown>
 ![Data 6](../assets/data6_logo.png){ .hero-logo }

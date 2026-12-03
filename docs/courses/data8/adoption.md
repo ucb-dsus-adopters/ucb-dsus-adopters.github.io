@@ -1,3 +1,9 @@
+---
+description: "Adopt UC Berkeley Data 8, Foundations of Data Science: inference, computing, and statistics for first-year students, with notebooks, textbook, and autograding."
+course:
+  name: "Data 8: Foundations of Data Science"
+  provider: berkeley
+---
 {% set c = courses.data8 %}
 <div class="course-hero course-hero--data8" markdown>
 ![Data 8](../../assets/data8logo.png){ .hero-logo }

@@ -1,3 +1,9 @@
+---
+description: "Adopt UC Berkeley Data C88C: programming, recursion, data structures, OOP, and SQL for data science, taught in 19 video modules with Jupyter labs."
+course:
+  name: "Data C88C: Computational Structures in Data Science"
+  provider: berkeley
+---
 {% set c = courses.data88c %}
 <div class="course-hero course-hero--data88c" markdown>
 ![Data C88C](../assets/data88c_logo.png){ .hero-logo }

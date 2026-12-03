@@ -685,9 +685,54 @@
    wrapped text stays beside the logo instead of dropping below it. */
 .md-typeset .grid.cards img.card-logo {
   height: 2rem;
-  width: auto;
+  width: 2.5rem;
+  object-fit: contain;
   float: left;
   margin: 0.15rem 0.5rem 0.25rem 0;
+}
+
+/* Status tags on course cards. */
+.md-typeset .card-tag {
+  display: inline-block;
+  margin: 0 0.3rem 0.2rem 0;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.md-typeset .card-tag--ready {
+  background: #e3f2e7;
+  color: #1b6331;
+}
+
+.md-typeset .card-tag--progress {
+  background: #fff1cc;
+  color: #6e4b00;
+}
+
+.md-typeset .card-tag--partner {
+  background: #e2ebf4;
+  color: #003262;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .card-tag--ready {
+  background: rgba(76, 175, 80, 0.18);
+  color: #9ad8a8;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .card-tag--progress {
+  background: rgba(253, 181, 21, 0.18);
+  color: #fdd36b;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .card-tag--partner {
+  background: rgba(59, 126, 161, 0.28);
+  color: #b4d3e6;
 }
 
 /* Force a 2x2 layout (collapses to a single column on small screens). */
@@ -834,18 +879,21 @@
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
 }
 
-/* The logo sits in a clean white badge so transparent logos keep contrast on
-   the colored band. object-fit keeps the aspect ratio (no compression). */
+/* Transparent logo directly on the colored band. object-fit keeps the aspect
+   ratio (no compression). */
 .md-typeset .course-hero img.hero-logo {
   height: 4.5rem;
   width: 4.5rem;
   max-width: none;
   flex: 0 0 auto;
   object-fit: contain;
-  background: #ffffff;
-  border-radius: 0.5rem;
-  padding: 0.5rem;
-  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.3));
+}
+
+/* The DS mark is blue on a blue band; a thin white glow keeps it legible. */
+.md-typeset .course-hero--ds-modules img.hero-logo {
+  filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.9))
+    drop-shadow(0 0 2px rgba(255, 255, 255, 0.7));
 }
 
 @media screen and (max-width: 44.9375em) {
@@ -1141,7 +1189,6 @@
   object-fit: contain;
   padding: 0.25rem;
   box-sizing: border-box;
-  background: #ffffff;
 }
 
 .inspired-partner-avatar--initials {
@@ -1302,8 +1349,8 @@
   display: none !important;
 }
 
-[data-md-color-scheme="slate"] .inspired-partner-avatar {
-  background: rgba(255, 255, 255, 0.06);
+[data-md-color-scheme="slate"] .inspired-partner-avatar:not(.inspired-partner-avatar--initials) {
+  background: #e8eaed;
 }
 
 [data-md-color-scheme="slate"] .inspired-partner-item:hover {

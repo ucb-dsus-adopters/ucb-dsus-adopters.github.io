@@ -1,3 +1,6 @@
+---
+description: "Step-by-step guide to adopting a UC Berkeley data science course: GitHub access, forking materials, Canvas import, JupyterHub setup, and Otter autograding."
+---
 <div class="hero--section" markdown>
 
 # How to Adopt

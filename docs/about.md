@@ -1,3 +1,6 @@
+---
+description: "About the UC Berkeley data science adoption program: NSF-funded courses, modules, and computing infrastructure for instructors and institutions everywhere."
+---
 <div class="hero--section" markdown>
 
 # About

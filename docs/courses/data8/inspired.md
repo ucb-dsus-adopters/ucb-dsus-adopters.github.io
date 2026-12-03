@@ -1,6 +1,7 @@
 ---
 hide:
   - toc
+description: "Map of colleges and universities worldwide that have adopted or adapted the UC Berkeley Data 8 Foundations of Data Science curriculum."
 ---
 {% set c = courses.data8 %}
 # Data 8 Inspired Curriculum

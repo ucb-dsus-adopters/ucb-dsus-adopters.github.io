@@ -1,3 +1,6 @@
+---
+description: "Rewrite JupyterHub and GitHub repository links in a Canvas course export (.imscc) before importing. Runs entirely in your browser; nothing is uploaded."
+---
 # Canvas JupyterHub Rewriter
 
 Upload a Canvas common-cartridge export (`.imscc` or `.zip`) and rewrite JupyterHub and

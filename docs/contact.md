@@ -1,3 +1,6 @@
+---
+description: "Contact the UC Berkeley data science adoption team at ds-help@berkeley.edu for help with courses, modules, JupyterHub infrastructure, or autograding."
+---
 <div class="hero--section" markdown>
 
 # Contact
@@ -15,7 +18,7 @@ person. For common issues, see [Support](how-to-adopt/support.md) and the
 <div class="team-grid" markdown>
 
 <div class="team-member" markdown>
-![Eric Van Dusen](assets/staff/eric.png){ .team-avatar }
+![Eric Van Dusen](assets/staff/eric.jpg){ .team-avatar }
 
 **Eric Van Dusen**
 
@@ -28,7 +31,7 @@ Program lead, outreach & overall direction
 </div>
 
 <div class="team-member" markdown>
-![Kseniya Usovich](assets/staff/kseniya.png){ .team-avatar }
+![Kseniya Usovich](assets/staff/kseniya.jpg){ .team-avatar }
 
 **Kseniya Usovich**
 
@@ -42,7 +45,7 @@ California Data Science outreach & promotion
 </div>
 
 <div class="team-member" markdown>
-![Edwin Vargas Navarro](assets/staff/edwin.png){ .team-avatar }
+![Edwin Vargas Navarro](assets/staff/edwin.jpg){ .team-avatar }
 
 **Edwin Vargas Navarro**
 
@@ -55,7 +58,7 @@ Adoption materials, tooling & autograder support
 </div>
 
 <div class="team-member" markdown>
-![Sean Morris](assets/staff/sean.png){ .team-avatar }
+![Sean Morris](assets/staff/sean.jpg){ .team-avatar }
 
 **Sean Morris**
 

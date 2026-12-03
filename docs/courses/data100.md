@@ -1,3 +1,9 @@
+---
+description: "UC Berkeley Data 100, Principles and Techniques of Data Science: the data science lifecycle, modeling, and machine learning, with materials for instructors."
+course:
+  name: "Data 100: Principles and Techniques of Data Science"
+  provider: berkeley
+---
 {% set c = courses.data100 %}
 <div class="course-hero course-hero--data100" markdown>
 ![Data 100](../assets/data100_logo.png){ .hero-logo }

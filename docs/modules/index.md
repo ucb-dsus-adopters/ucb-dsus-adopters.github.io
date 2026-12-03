@@ -1,3 +1,6 @@
+---
+description: "Standalone Jupyter notebook modules for any course: Cal-ICOR and UC Berkeley Data Science Modules on ethnic studies, AI, calculus, chemistry, and more."
+---
 <div class="hero--section" markdown>
 
 # Modules
@@ -12,7 +15,7 @@ discipline.
 
 <div class="grid cards cards-2x2" markdown>
 
--   ![Cal-ICOR](../assets/cal-icor.png){ .card-logo } **[Cal-ICOR Modules](cal-icor.md)**
+-   ![Cal-ICOR](../assets/cal-icor-mark.png#only-light){ .card-logo }![Cal-ICOR](../assets/cal-icor-mark-dark.png#only-dark){ .card-logo } **[Cal-ICOR Modules](cal-icor.md)**
 
     ---
 
